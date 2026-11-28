@@ -1,126 +1,134 @@
 /* eslint-disable no-console */
-import fs from 'fs'
+import fs from 'node:fs'
+import path from 'node:path'
+import { createRequire } from 'node:module'
 import c from 'ansis'
 import { toZhuyin } from '@hankit/tools'
-import _polyphones from '../src/data/polyphones.json'
 import { normalizePinyin } from './utils'
 import { getWordInfoFromZDict } from './zdict'
 
-const polyphones = _polyphones as Record<string, string>
-const idioms = new Set(fs.readFileSync('src/data/idioms.txt', 'utf8').split('\n').map(i => i.trim()).filter(Boolean))
-const newOnes = new Set(fs.readFileSync('src/data/new.txt', 'utf8').split('\n').map(i => i.trim()).filter(Boolean))
-const unknown = new Set(
-  fs.existsSync('src/data/unknown.txt')
-    ? fs.readFileSync('src/data/unknown.txt', 'utf8').split('\n').map(i => i.trim()).filter(Boolean)
-    : [],
-)
+const require = createRequire(import.meta.url)
+const CONTENT_ROOT = path.resolve(process.env.CONTENT_ROOT || '../k12-chinese-poetry')
+const LEXICON = path.join(CONTENT_ROOT, 'lexicon')
+const INBOX = path.join(LEXICON, 'inbox')
 
-async function getPinyinWeb(word: string) {
-  // eslint-disable-next-line @typescript-eslint/no-var-requires
-  const pinyin = require('pinyin/lib/web-pinyin.js') as typeof import('pinyin')
-  return pinyin(word, { style: pinyin.STYLE_TONE2 }).map((i: any) => i[0]).join(' ')
+function fenced(pathname: string, language: string) {
+  const text = fs.readFileSync(pathname, 'utf8')
+  const match = new RegExp('```' + language + '\\s*\\n([\\s\\S]*?)\\n```').exec(text)
+  if (!match) throw new Error(`缺少 ${language} 内容块：${pathname}`)
+  return match[1]
 }
 
-function validPinyin(word: string, pinyin: string) {
-  if (!pinyin.match(/^[a-z0-9 ]+$/))
-    return console.log(c.red(`[${word}] invalid char`), c.yellow(pinyin))
-  if (!pinyin.match(/[0-9]/))
-    return console.log(c.red(`[${word}] invalid tone`), c.magenta(pinyin))
-  const parts = pinyin.split(/\s+/g)
+function replaceFenced(pathname: string, language: string, value: string) {
+  const text = fs.readFileSync(pathname, 'utf8')
+  const pattern = new RegExp('(```' + language + '\\s*\\n)[\\s\\S]*?(\\n```)')
+  if (!pattern.test(text)) throw new Error(`缺少 ${language} 内容块：${pathname}`)
+  fs.writeFileSync(pathname, text.replace(pattern, (_match, start: string, end: string) => start + value + end), 'utf8')
+}
+
+function readQueue(name: string) {
+  const file = path.join(INBOX, name)
+  if (!fs.existsSync(file)) return []
+  return fs.readFileSync(file, 'utf8').split(/\r?\n/).map(item => item.trim()).filter(Boolean)
+}
+
+function writeQueue(name: string, values: Set<string>) {
+  fs.mkdirSync(INBOX, { recursive: true })
+  fs.writeFileSync(path.join(INBOX, name), [...values].join('\n'), 'utf8')
+}
+
+const polyphones = JSON.parse(fenced(path.join(LEXICON, 'polyphones.md'), 'json')) as Record<string, string>
+const idioms = new Set(fenced(path.join(LEXICON, 'idioms.md'), 'text').split(/\r?\n/).map(item => item.trim()).filter(Boolean))
+const newOnes = new Set(readQueue('new.txt'))
+const unknown = new Set(readQueue('unknown.txt'))
+
+async function getPinyinWeb(word: string) {
+  const pinyin = require('pinyin/lib/web-pinyin.js') as typeof import('pinyin')
+  return pinyin(word, { style: pinyin.STYLE_TONE2 }).map((item: any) => item[0]).join(' ')
+}
+
+async function validPinyin(word: string, value: string) {
+  if (!value.match(/^[a-z0-9 ]+$/))
+    return console.log(c.red(`[${word}] invalid char`), c.yellow(value))
+  if (!value.match(/[0-9]/))
+    return console.log(c.red(`[${word}] invalid tone`), c.magenta(value))
+  const parts = value.split(/\s+/g)
   if (parts.length !== 4)
-    return console.log(c.red(`[${word}] invalid length`), c.blue(pinyin))
-  parts.forEach(async (i, idx) => {
-    const match = i.match(/^([a-z]+)([0-4])?$/)
-    if (!match)
-      return console.error(c.red(`[${word}] invalid pinyin [${idx}]:`), c.blue(i), '->', c.green(await getPinyinWeb(word[idx])))
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    const [full, body, tone] = match
-    if (!toZhuyin(body))
-      console.error(c.red(`[${word}] invalid pinyin [${idx}]:`), c.blue(i), '->', c.green(await getPinyinWeb(word[idx])))
-  //   if (!tone)
-  //     console.error(c.red(`[${word}] no tone [${idx}]:`), c.blue(i), '->', c.green(await getPinyinWeb(word[idx])))
-  })
+    return console.log(c.red(`[${word}] invalid length`), c.blue(parts.length))
+  for (const [index, part] of parts.entries()) {
+    const match = /^([a-z]+)([0-4])?$/.exec(part)
+    if (!match) {
+      console.error(c.red(`[${word}] invalid pinyin [${index}]`), c.blue(part), '->', c.green(await getPinyinWeb(word[index])))
+      continue
+    }
+    if (!toZhuyin(match[1]))
+      console.error(c.red(`[${word}] invalid pinyin [${index}]`), c.blue(part), '->', c.green(await getPinyinWeb(word[index])))
+  }
+}
+
+async function getPinyinZDict(word: string) {
+  console.log(`\n[${word}] fetching`)
+  const data = await getWordInfoFromZDict(word)
+  const value = normalizePinyin(data?.pinyin || '')
+  console.log(value ? `[${word}] got ${value}` : `[${word}] missed`)
+  return value
+}
+
+function save() {
+  console.log('\n---SAVING CONTENT SOURCE---')
+  const sortedPolyphones = Object.fromEntries(Object.entries(polyphones).sort(([a], [b]) => a.localeCompare(b)))
+  replaceFenced(path.join(LEXICON, 'polyphones.md'), 'json', JSON.stringify(sortedPolyphones, null, 2))
+  replaceFenced(path.join(LEXICON, 'idioms.md'), 'text', [...idioms].sort().join('\n'))
+  writeQueue('new.txt', newOnes)
+  writeQueue('unknown.txt', unknown)
 }
 
 async function run() {
-  const polyphonesKeys = Object.keys(polyphones)
-
   console.log(newOnes.size, 'new items')
-  console.log(polyphonesKeys.length, 'polyphones')
+  console.log(Object.keys(polyphones).length, 'polyphones')
   console.log(idioms.size, 'idioms')
 
   for (const word of Object.keys(polyphones)) {
-    if (!polyphones[word])
-      polyphones[word] = await getPinyinZDict(word)
-    const pinyingComputed = await getPinyinWeb(word)
-    if (!polyphones[word] || pinyingComputed === polyphones[word]) {
+    if (!polyphones[word]) polyphones[word] = await getPinyinZDict(word)
+    const computed = await getPinyinWeb(word)
+    if (!polyphones[word] || computed === polyphones[word]) {
       console.log(`\n[${word}] removed from polyphones`)
       delete polyphones[word]
       idioms.add(word)
-    }
-    else {
-      validPinyin(word, polyphones[word])
+    } else {
+      await validPinyin(word, polyphones[word])
       idioms.delete(word)
     }
   }
 
-  const items = Array.from(newOnes)
-  const len = items.length
-  for (let idx = 0; idx < len; idx++) {
-    const word = items[idx]
-
+  const items = [...newOnes]
+  for (const [index, word] of items.entries()) {
     if (!unknown.has(word)) {
       delete polyphones[word]
-      const pinyinZDict = await getPinyinZDict(word)
-
+      const value = await getPinyinZDict(word)
       newOnes.delete(word)
-
-      if (pinyinZDict) {
-        const pinyingComputed = await getPinyinWeb(word)
-        if (!pinyinZDict || pinyingComputed === pinyinZDict) {
+      if (value) {
+        const computed = await getPinyinWeb(word)
+        if (!value || computed === value) {
           delete polyphones[word]
           idioms.add(word)
+        } else {
+          console.log(`[${word}] Polyphones! ${computed} -> ${value}`)
+          polyphones[word] = value
         }
-        else {
-          console.log(`[${word}] Polyphones! ${pinyingComputed} -> ${pinyinZDict}`)
-          polyphones[word] = pinyinZDict
-        }
-      }
-      else {
+      } else {
         unknown.add(word)
       }
     }
-
-    if (idx && idx % 10 === 0) {
+    if (index && index % 10 === 0) {
       save()
-      console.log(`${idx + 1} / ${len} ${((idx + 1) / len * 100).toFixed(1)}%`)
+      console.log(`${index + 1} / ${items.length} (${((index + 1) / items.length * 100).toFixed(1)}%)`)
     }
   }
 
   save()
-
-  if (unknown.size)
-    console.log(unknown.size, 'missed items, please check manually')
-}
-
-function save() {
-  console.log('\n---SAVING---')
-  fs.writeFileSync('src/data/polyphones.json', JSON.stringify(Object.fromEntries(Object.entries(polyphones).sort((a, b) => a[0].localeCompare(b[0]))), null, 2), 'utf8')
-  fs.writeFileSync('src/data/idioms.txt', Array.from(new Set(idioms)).sort().join('\n'), 'utf8')
-  fs.writeFileSync('src/data/new.txt', Array.from(newOnes).join('\n'), 'utf8')
-  fs.writeFileSync('src/data/unknown.txt', Array.from(unknown).join('\n'), 'utf8')
+  if (unknown.size) console.log(unknown.size, 'missed items, please check manually')
+  console.log('内容仓 Markdown 已更新；请在内容仓运行 npm run build，再在站点仓运行 npm run sync:lexicon。')
 }
 
 run()
-
-async function getPinyinZDict(i: string) {
-  console.log(`\n[${i}] fetching`)
-  const data = await getWordInfoFromZDict(i)
-  const pinyinZDict = normalizePinyin(data?.pinyin || '')
-  if (pinyinZDict)
-    console.log(`[${i}] got ${pinyinZDict}`)
-  else
-    console.log(`[${i}] missed`)
-
-  return pinyinZDict
-}

@@ -10,6 +10,7 @@ import readingsJson from '../src/data/verse-readings.json'
 import fixJson from '../src/data/verse-fix.json'
 import sourceJson from '../src/data/poems-verse.json'
 import snapshotJson from '../src/data/poems-snapshot.json'
+import sourceFixesJson from '../src/data/verse-source-fixes.json'
 
 const poem = (id: string, title: string, form: string, lines: string[]) => ({
   id, title, author: '作者', dynasty: '唐', form, stage: '小学', grade: 3, volume: '', lines,
@@ -26,8 +27,8 @@ describe('拆联', () => {
         poem('c', '咏鹅', '五言', ['鹅鹅鹅曲项向天歌']),
       ],
     })
-    expect(pools.wuyan.map(e => e.word)).toEqual(['大漠孤烟直', '长河落日圆'])
-    expect(pools.qiyan.map(e => e.word)).toEqual(['两个黄鹂鸣翠柳', '一行白鹭上青天'])
+    expect((pools.wuyan as any[]).map(e => e.word)).toEqual(['大漠孤烟直', '长河落日圆'])
+    expect((pools.qiyan as any[]).map(e => e.word)).toEqual(['两个黄鹂鸣翠柳', '一行白鹭上青天'])
     expect(skipped).toHaveLength(1)
     expect(dupes).toBe(0)
   })
@@ -43,7 +44,7 @@ describe('拆联', () => {
     })
     expect(pools.wuyan).toHaveLength(2)
     expect(dupes).toBe(2)
-    expect(pools.wuyan[0].poemId).toBe('a')
+    expect((pools.wuyan as any[])[0].poemId).toBe('a')
   })
 })
 
@@ -56,7 +57,7 @@ describe('词库只追加', () => {
       { word: '长河落日圆', source: '唐·王维《使至塞上》', poemId: 'a' },
     ], 'wuyan')
     expect(merged[0].source).toBe('唐·王维《使至塞上》')
-    expect(appended.map(e => e.word)).toEqual(['长河落日圆'])
+    expect(appended.map((e: { word: string }) => e.word)).toEqual(['长河落日圆'])
   })
 
   it('前缀被动过就拒绝构建——这条是「昨天的答案今天不变」的唯一保障', () => {
@@ -75,6 +76,7 @@ describe('已提交产物', () => {
       pool: poolJson as any,
       readings: readingsJson as any,
       fix: fixJson as any,
+      sourceFixes: sourceFixesJson as any,
     })
     expect(problems).toEqual([])
   })

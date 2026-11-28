@@ -21,22 +21,19 @@ const KINDS = [
   { kind: 'qiyan', len: 7, label: '七言' },
 ]
 
-// 底部标签栏应有几项：断言与成功文案读同一个数。
-// 之前成功文案里硬写着「5 项」，加了一项后检查改成 6、文案还在说 5 ——
-// 「通过」这句话本身在撒谎。加入口时只改这一处。（v4.1 起六项：月冕/大作战只在顶部菜单）
-const TAB_COUNT = 6
+// 底部标签栏七项，与核心 sites.json 一致。
+const TAB_COUNT = 7
 
-// 全站互相链接的域名：底部标签栏六项（core/tabbar.json 单源；moon/ink 走顶部菜单，不在底栏）
-const SITE_LINKS = ['diuci.com', 'k12.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'handle.diuci.com']
-// 顶栏八个乐园：六个外链 + 回主站的「首页」+ 本站那一项（汉兜，href 是 /，带 aria-current）。
-// 顶栏不再挂开源仓库：那是给开发者找源码的，孩子用不上，页脚里有。
-const NAV_LINKS = ['k12.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'moon.diuci.com', 'ink.diuci.com']
+// 全站互相链接的域名：底部标签栏七项。
+const SITE_LINKS = ['diuci.com', 'k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'handle.diuci.com']
+// 顶栏七个普通站：首页 + 五个外站 + 本站。
+const NAV_LINKS = ['k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com']
 // 顶栏第一项是回主站的「首页」，href 必须精确等于这个，不能用 includes 判
 // ——k12.diuci.com 里也含着 diuci.com，includes 会假通过。
 const HOME_LINK = 'https://diuci.com/'
 // 八项乐园的名字与顺序：六站顶栏与页脚都该是这一串（core/parks.json 单源）。
 // v3 起页脚也含「首页」；内容仓库是页脚独有的末位，不是乐园。
-const PARK_LABELS = ['首页', '学古诗', '画甲骨', '连词', '猜谜', '汉兜', '月冕', '大作战', 'hi@diuci.com']
+const PARK_LABELS = ['首页', '学古诗', '好词好句', '画甲骨', '连词', '猜谜', '汉兜', '版权与免责', 'hi@diuci.com']
 
 function findChrome() {
   const cands = process.platform === 'win32'
@@ -178,7 +175,7 @@ export async function runSmoke(puppeteer, url) {
     const navLinks = await page.$$eval('.dc-nav-links a', els => els.map(e => e.getAttribute('href')))
       .catch(() => [])
     if (navLinks.length !== NAV_LINKS.length + 2)
-      problems.push('顶栏入口有 ' + navLinks.length + ' 项，应为 ' + (NAV_LINKS.length + 2) + ' 项（首页 + 四个乐园 + 本站）')
+      problems.push('顶栏入口有 ' + navLinks.length + ' 项，应为 ' + (NAV_LINKS.length + 2) + ' 项（七个普通站）')
     else {
       for (const need of NAV_LINKS) {
         if (!navLinks.some(h => (h || '').includes(need)))

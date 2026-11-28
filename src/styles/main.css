@@ -1,12 +1,12 @@
-/*
-   汉兜 · 丢词夺理复刻站样式
-   颜色一律取自本站那份令牌副本（与正本字节一致）；语义色怎么映射归本站决定（规范 §1）。
-   改任何一个值之前先想清楚：这四个站共用一套视觉语言，不一致比难看更糟。
-*/
+@import '../../vendor/diuci-core/styles/tokens.css';
 
-/* 设计令牌正本：本站存一份字节一样的副本（tools/check-ui.mjs 比对 sha256）。
-   本站不得再定义同名令牌，也不得把正本色抄成字面量（规范 §1）。 */
-@import './tokens.css';
+/* 无 JS / 爬虫可见的静态首页正文；Vue 挂载后由游戏界面替换。 */
+.seo-shell{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.9}
+.seo-shell h1{font-family:var(--round);font-size:30px;margin:0 0 8px}
+.seo-shell h2{font-family:var(--round);font-size:20px;margin:24px 0 6px}
+.seo-shell p{margin:8px 0;color:var(--ink-soft)}
+.seo-shell a{color:var(--cinnabar)}
+/* 汉兜业务样式：颜色取自 vendor 核心令牌，语义色映射归本站决定。 */
 
 /* 本站语义色：名字是本站的，值一律 var() 指向正本（规范 §1：正本不替各站决定主色）。
    汉兜主色朱砂；色彩增强模式那段（往下找 .colorblind）把主色与「对」色换成靛青。 */

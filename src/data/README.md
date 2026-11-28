@@ -1,12 +1,9 @@
 # Sources
 
-## `idioms.txt` / `polyphones.json`
+## `idioms.txt` / `polyphones.json` / `t2s.json`
 
-Processed from https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json
-
-## `t2s.json`
-
-Processed from https://github.com/mollykannn/translate-big5-gbk.git
+由 `tools/sync-lexicon.mjs` 从 `k12-chinese-poetry/data/lexicon.json` 派生；不要直接编辑。
+来源与权利状态见内容仓 `lexicon/*.md` 和 `data/lexicon.json`。
 
 ## `extra.json`
 

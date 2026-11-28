@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 // 只禁「冒充上游」的那几个串。github.com/antfu/handle 是必须保留的署名，不能一起禁掉，
 // 否则这条检查每次都对合规署名报错，久而久之就没人看它的输出了。
 const FORBIDDEN = ['handle.antfu.me', 'antfu7', 'tiger.svg', 'netlify']
-const REQUIRED = ['index.html', 'CNAME', 'favicon.svg', 'og.png', 'robots.txt']
+const REQUIRED = ['index.html', 'CNAME', 'favicon.svg', 'og.png', 'robots.txt', 'sitemap.xml']
 const SIZE_CAP = 4 * 1024 * 1024
 
 export function checkBuild(dist) {
@@ -99,6 +99,7 @@ function selftest() {
     fs.writeFileSync(path.join(dir, 'favicon.svg'), '<svg xmlns="http://www.w3.org/2000/svg"/>')
     fs.writeFileSync(path.join(dir, 'og.png'), 'png')
     fs.writeFileSync(path.join(dir, 'robots.txt'), 'User-agent: *\n')
+    fs.writeFileSync(path.join(dir, 'sitemap.xml'), '<urlset/>\n')
     fs.writeFileSync(path.join(dir, 'assets/a.css'), ':root{--paper:#f4ede0}')
     fs.writeFileSync(path.join(dir, 'assets/a.js'), 'console.log(1);const x=[{poemId:"a"}]')
 

@@ -1,11 +1,11 @@
 {
   "contentVersion": "2026.10.03",
-  "sha256": "f6a5f4a3bf6256daffe4d3c8fd83226fa52feae142f14db0dc307aeae57fdf27",
+  "sha256": "4a43ba2b0afd3cfbc87f6e703668f23a91aa05099f8aa65617ce3f31c0b4609d",
   "forms": [
     "五言",
     "七言"
   ],
-  "poems": 133,
-  "lines": 321,
-  "splittable": 320
+  "poems": 156,
+  "lines": 401,
+  "splittable": 400
 }

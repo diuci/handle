@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { isDark, kind, showHelp, showVariants, useMask } from '~/state'
+import { kind, showHelp, showVariants, toggleTheme, useMask } from '~/state'
 import { initialized, inputMode } from '~/storage'
 import { t } from '~/i18n'
 
@@ -29,7 +29,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 <template>
   <div p="x5 y10" flex="~ col gap-2 y-center" relative>
     <div absolute top-4 right-4 flex="~ gap-3">
-      <button v-if="!initialized" icon-btn @click="isDark = !isDark">
+      <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
         <div i-carbon-sun dark:i-carbon-moon />
       </button>
       <button v-else icon-btn @click="start()">
@@ -124,15 +124,13 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <span op40>同一批课文的其他玩法：</span>
       <a op50 hover:op80 href="https://k12.diuci.com/">学古诗</a>
       <span op40> · </span>
+      <a op50 hover:op80 href="https://ciju.diuci.com/">好词好句</a>
+      <span op40> · </span>
       <a op50 hover:op80 href="https://jiagu.diuci.com/">画甲骨</a>
       <span op40> · </span>
       <a op50 hover:op80 href="https://lian.diuci.com/">连词</a>
       <span op40> · </span>
       <a op50 hover:op80 href="https://zimi.diuci.com/">猜谜</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://ink.diuci.com/">大作战</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://moon.diuci.com/">月冕</a>
     </div>
     <div>
       <a op50 hover:op80 href="https://k12.diuci.com/legal/">{{ t('legal-link') }}</a>

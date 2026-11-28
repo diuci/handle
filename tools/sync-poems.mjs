@@ -30,7 +30,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DATA = path.join(ROOT, 'src', 'data')
 const OUT = path.join(DATA, 'poems-verse.json')
 const SNAPSHOT = path.join(DATA, 'poems-snapshot.json')
-const LOCAL_CONTENT = path.resolve(ROOT, '..', 'k12-chinese-poetry')
+const LOCAL_CONTENT = process.env.CONTENT_ROOT ? path.resolve(process.env.CONTENT_ROOT) : path.resolve(ROOT, '..', 'k12-chinese-poetry')
 const REMOTE_REPO = 'https://github.com/diuci/k12-chinese-poetry.git'
 
 /** 玩法收的体裁。放宽或收紧只改这一行。 */

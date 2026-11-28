@@ -3,45 +3,21 @@ import type { MatchType, ParsedChar } from './logic'
 import { KIND_LENGTH, KIND_TRIES, START_DATE, type Kind, checkPass, getHint, isDstObserved, isKind, parseWord as _parseWord, testAnswer as _testAnswer } from './logic'
 import { useNumberTone as _useNumberTone, inputMode, meta, spMode, tries } from './storage'
 import { getAnswerOfDay } from './answers'
+import { currentTheme, setTheme } from '../vendor/diuci-core/runtime/theme.mjs'
 
 export const isIOS = /iPad|iPhone|iPod/.test(navigator.platform) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
 export const isMobile = isIOS || /iPad|iPhone|iPod|Android|Phone|webOS/i.test(navigator.userAgent)
 export const breakpoints = useBreakpoints(breakpointsTailwind)
 
-export const now = useNow({ interval: 1000 })
-// 主题存 cookie（domain=.diuci.com）：主站切到暗色，进汉兜仍是暗色（v4 跨站一致）。
-// 上游用 useDark()，它读写的是 'vueuse-color-scheme'，与本站首帧脚本的键不是一个。
-// localStorage 子域不共享，只读一次作老用户迁移。
-const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false
-function writeThemeCookie(v: 'light' | 'dark') {
-  document.cookie = 'dc-theme=' + v + ';domain=.diuci.com;path=/;max-age=31536000;SameSite=Lax'
-}
-function readThemeCookie(): 'light' | 'dark' {
-  const hit = document.cookie.split(/;\s*/).find(c => c.startsWith('dc-theme='))
-  const v = hit ? hit.slice('dc-theme='.length) : null
-  if (v === 'dark' || v === 'light') return v
-  try {
-    const s = localStorage.getItem('dc-theme')
-    if (s === 'dark' || s === 'light') { writeThemeCookie(s); return s }
-  }
-  catch {}
-  const d: 'light' | 'dark' = prefersDark ? 'dark' : 'light'
-  writeThemeCookie(d)
-  return d
-}
-export const theme = ref<'light' | 'dark'>(readThemeCookie())
+export const now = useNow()
+// 主题运行时由统一核心管理；业务状态只保留响应式镜像。
+export const theme = ref<'light' | 'dark'>(currentTheme())
 export const isDark = computed(() => theme.value === 'dark')
 export function toggleTheme() {
-  theme.value = isDark.value ? 'light' : 'dark'
-  writeThemeCookie(theme.value)
+  theme.value = setTheme(theme.value === 'dark' ? 'light' : 'dark')
 }
 watchEffect(() => {
-  const dark = isDark.value
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-  document.documentElement.classList.toggle('dark', dark)
-  const meta = document.getElementById('metaTheme')
-  if (meta)
-    meta.setAttribute('content', dark ? '#17140f' : '#f4ede0')
+  setTheme(isDark.value ? 'dark' : 'light')
 })
 export const showHint = ref(false)
 export const showSettings = ref(false)

@@ -5,13 +5,19 @@
   "packageManager": "npm@11.17.0",
   "scripts": {
     "dev": "vite --port 4444",
-    "build": "vite build",
+    "prebuild": "npm run check:core && npm run sync:core && npm run sync:lexicon && npm run sync:poems",
+    "build": "node tools/seo.mjs && vite build && node tools/seo.mjs --check",
+    "typecheck": "tsc --noEmit",
+    "sync:core": "node ../diuci-core/tools/sync.mjs --target .",
+    "check:seo": "node tools/seo.mjs --check",
     "preview": "vite preview",
     "update": "TEST=true vite-node tools/update.ts",
     "test": "vitest --run",
     "test:watch": "vitest",
     "check:build": "node tools/check-build.mjs",
     "sync:poems": "node tools/sync-poems.mjs",
+    "sync:lexicon": "node tools/sync-lexicon.mjs",
+    "check:lexicon": "node tools/sync-lexicon.mjs --check",
     "build:verse": "node tools/build-verse.mjs",
     "audit:verse": "node tools/audit-verse.mjs",
     "check:verse": "node tools/check-verse.mjs",
@@ -19,8 +25,9 @@
     "smoke": "node tools/smoke-handle.mjs",
     "check:legal": "node tools/check-legal.mjs",
     "check:ui": "node tools/check-ui.mjs",
-    "selftest": "node tools/check-legal.mjs --selftest && node tools/check-build.mjs --selftest && node tools/check-theme.mjs --selftest && node tools/smoke-handle.mjs --selftest && node tools/verse-lib.mjs --selftest && node tools/sync-poems.mjs --selftest && node tools/build-verse.mjs --selftest && node tools/audit-verse.mjs --selftest && node tools/check-verse.mjs --selftest && node tools/check-ui.mjs --selftest && node tools/check-core.mjs --selftest",
-    "check:core": "node tools/check-core.mjs"
+    "selftest": "node tools/check-legal.mjs --selftest && node tools/check-build.mjs --selftest && node tools/check-theme.mjs --selftest && node tools/smoke-handle.mjs --selftest && node tools/verse-lib.mjs --selftest && node tools/sync-poems.mjs --selftest && node tools/sync-lexicon.mjs --selftest && node tools/build-verse.mjs --selftest && node tools/audit-verse.mjs --selftest && node tools/check-verse.mjs --selftest && node tools/check-ui.mjs --selftest && node tools/check-core.mjs --selftest",
+    "check:core": "node tools/check-core.mjs",
+    "verify": "npm run check:core && npm run selftest && npm test && npm run typecheck && npm run check:lexicon && node tools/sync-poems.mjs --check && npm run check:verse && npm run audit:verse -- --check && npm run build && npm run check:build && npm run check:legal && npm run check:ui && npm run check:theme && npm run check:core && npm run check:seo"
   },
   "dependencies": {
     "@vueuse/core": "^15.0.0",
@@ -45,7 +52,6 @@
     "@vitejs/plugin-vue": "^6.0.9",
     "ansis": "^4.4.0",
     "cheerio": "^1.2.0",
-    "ohmyfetch": "^0.4.21",
     "typescript": "^5.6.0",
     "unbuild": "^3.6.1",
     "unocss": "^66.10.5",
@@ -58,5 +64,8 @@
   },
   "engines": {
     "node": ">=20.19.0"
+  },
+  "overrides": {
+    "tar": "8.0.2"
   }
 }

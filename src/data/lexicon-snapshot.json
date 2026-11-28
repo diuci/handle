@@ -1,0 +1,18 @@
+{
+  "contentVersion": "handle-lexicon-md-v1",
+  "sourceSha256": "8e5bdb766265bf7b51858b5ad854c5caee6f47c660cbb270d9e4cc1720b5bcbd",
+  "counts": {
+    "idioms": 26359,
+    "polyphones": 3401,
+    "t2s": 2899
+  },
+  "rights": {
+    "note": "源仓库未随数据提供逐条许可证明",
+    "status": "unverified"
+  },
+  "sources": {
+    "idioms": "https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json",
+    "polyphones": "https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json",
+    "t2s": "https://github.com/mollykannn/translate-big5-gbk.git"
+  }
+}

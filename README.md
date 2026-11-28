@@ -33,17 +33,22 @@ npm run test     # vitest --run
 
 加 `?dev=hey` 可以翻看任意一天的题目，用于自测。
 
-## 成语勘误
+## 成语与词库
 
-成语数据库储存于：
+唯一真源在 [diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry) 的 `lexicon/`：
 
-- [./src/data/idioms.txt](./src/data/idioms.txt) — 已知的成语列表
-- [./src/data/polyphones.json](./src/data/polyphones.json) — 特殊发音的成语列表
+- `idioms.md`：成语列表；
+- `polyphones.md`：特殊发音；
+- `t2s.md`：繁体输入归一词典。
 
-二者互不包含。
+本站只保存派生快照：
 
-如遇成语缺失或发音错误，编辑 [./src/data/new.txt](./src/data/new.txt)，一行一词，然后执行 `npm run update`，
-脚本会自动抓取[汉典](https://www.zdic.net/)的数据更新数据库。汉典也缺失的成语会留在 `new.txt` 里，需要人工判断。
+```bash
+npm run sync:lexicon   # 从 ../k12-chinese-poetry/data/lexicon.json 同步
+npm run check:lexicon  # CI 漂移检查
+```
+
+不要直接编辑 `src/data/idioms.txt`、`polyphones.json` 或 `t2s.json`；内容变更应提交到内容仓。
 
 ## 五言 / 七言
 

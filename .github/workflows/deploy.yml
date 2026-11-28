@@ -17,9 +17,29 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      CONTENT_ROOT: ${{ github.workspace }}/content
     steps:
       - name: 检出
         uses: actions/checkout@v5
+
+      - name: 检出文本内容仓
+        uses: actions/checkout@v5
+        with:
+          repository: diuci/k12-chinese-poetry
+          path: content
+
+      - name: 检出统一核心
+        uses: actions/checkout@v5
+        with:
+          repository: diuci/diuci-core
+          path: _diuci-core
+
+      - name: 将核心放到同步脚本约定位置
+        run: mv _diuci-core ../diuci-core
+
+      - name: 校验已提交 vendor 与锁
+        run: npm run check:core
 
       - name: 设置 Node
         uses: actions/setup-node@v4
@@ -39,6 +59,7 @@ jobs:
           node tools/smoke-handle.mjs --selftest
           node tools/verse-lib.mjs --selftest
           node tools/sync-poems.mjs --selftest
+          node tools/sync-lexicon.mjs --selftest
           node tools/build-verse.mjs --selftest
           node tools/audit-verse.mjs --selftest
           node tools/check-verse.mjs --selftest
@@ -51,6 +72,13 @@ jobs:
         run: |
           npm run check:verse
           npm run audit:verse -- --check
+
+      - name: 同步内容仓快照
+        run: |
+          npm run sync:poems
+          npm run sync:lexicon
+          npm run check:lexicon
+          node tools/sync-poems.mjs --check
 
       - name: 构建
         run: npm run build

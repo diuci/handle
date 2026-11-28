@@ -2,7 +2,8 @@ import type { SpMode } from '@hankit/tools'
 import { preferZhuyin, t } from './i18n'
 import { dayNo, kind } from './state'
 import type { InputMode, TriesMeta } from './logic'
-import { emptyHistory, isLegacyHistory, migrateHistory } from './logic/history'
+import { isLegacyHistory, migrateHistory } from './logic/history'
+import type { HistoryMap } from './logic/history'
 
 export const legacyTries = useStorage<Record<number, string[]>>('handle-tries', {})
 

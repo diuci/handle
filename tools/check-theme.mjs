@@ -13,8 +13,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
-// 盯哪几个色、值是多少，不在这里写死：从本站那份令牌副本（src/styles/tokens.css）当场读。
-// 写死的色值会与正本各说各话——正本改了，这道闸门还在替旧配色说话。
+// 从 vendor 核心令牌当场读取，不再维护本站副本。
 const WATCH = ['--paper', '--ink', '--cinnabar', '--celadon', '--gold', '--line', '--on-accent']
 function blockOf(raw, sel) {
   const i = raw.indexOf(sel)
@@ -25,17 +24,17 @@ function blockOf(raw, sel) {
   return raw.slice(o + 1, k - 1)
 }
 function readTokens() {
-  const p = path.join(ROOT, 'src', 'styles', 'tokens.css')
-  if (!fs.existsSync(p)) return { light: null, dark: null, problems: ['本站没有 src/styles/tokens.css：四站共用一套令牌，副本没了这道闸门就没依据'] }
+  const p = path.join(ROOT, 'vendor', 'diuci-core', 'styles', 'tokens.css')
+  if (!fs.existsSync(p)) return { light: null, dark: null, problems: ['缺少 vendor/diuci-core/styles/tokens.css：先运行 npm run sync:core'] }
   const raw = fs.readFileSync(p, 'utf8')
   const light = blockOf(raw, ':root{')
   const dark = blockOf(raw, ':root[data-theme="dark"]')
   const problems = []
-  if (light === null) problems.push('令牌副本里没有 :root{ 块')
-  if (dark === null) problems.push('令牌副本里没有 :root[data-theme="dark"] 块')
+  if (light === null) problems.push('令牌快照里没有 :root{ 块')
+  if (dark === null) problems.push('令牌快照里没有 :root[data-theme="dark"] 块')
   const pick = (block) => WATCH.map(n => {
     const m = block && block.match(new RegExp('\\' + n + '\\s*:\\s*([^;]+);'))
-    if (!m) { problems.push('令牌副本里找不到 ' + n); return null }
+    if (!m) { problems.push('令牌快照里找不到 ' + n); return null }
     return n + ':' + m[1].trim()
   }).filter(Boolean)
   return { light: light ? pick(light) : [], dark: dark ? pick(dark) : [], problems }

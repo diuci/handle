@@ -1,5 +1,5 @@
 <template>
-  <!-- 牌子 DOM 契约走 core/chrome.css（PLAN-全站统一-v3）：dc-seal 40px 渐变印章 + 两行站名 -->
+  <!-- 欢迎页与分享图的业务品牌；全站顶栏外壳仍使用核心 SiteHeader。 -->
   <div class="dc-brand">
     <span class="dc-seal">兜</span>
     <span class="dc-brand-tx">

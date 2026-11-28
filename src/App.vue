@@ -1,10 +1,19 @@
 <script setup lang="ts">
 import '~/init'
-import { answer, dayNo, daySince, isDev, wordLength } from '~/state'
-import { colorblind } from '~/storage'
+import { answer, dayNo, daySince, isDev, showDashboard, showHelp, showSettings, useMask, wordLength } from '~/state'
+import { colorblind, gamesCount } from '~/storage'
 import { DAYS_PLAY_BACK } from '~/logic/constants'
+import SiteHeader from '../vendor/diuci-core/components/SiteHeader.vue'
+import SiteFooter from '../vendor/diuci-core/components/SiteFooter.vue'
+import MobileTabBar from '../vendor/diuci-core/components/MobileTabBar.vue'
 
 const { height, width } = useWindowSize()
+const toggleSettings = useToggle(showSettings)
+const toggleDashboard = useToggle(showDashboard)
+function openHelp() {
+  showHelp.value = true
+  useMask.value = false
+}
 
 watchEffect(() => {
   document.documentElement.style.setProperty('--vh', `` + (height.value / 100) + `px`)
@@ -32,7 +41,15 @@ watchEffect(() => {
 <template>
   <main class="dc-main" text="center" select-none :class="{ colorblind }">
     <NotTodayBanner v-if="dayNo < daySince" />
-    <Navbar />
+    <SiteHeader current-site="handle">
+      <template #tools>
+        <div class="dc-nav-btns dc-nav-tools">
+          <button icon-btn title="玩法说明" aria-label="玩法说明" @click="openHelp()"><div i-carbon-help /></button>
+          <button v-if="gamesCount" icon-btn title="战绩" aria-label="战绩" @click="toggleDashboard()"><div i-carbon-catalog /></button>
+          <button icon-btn title="设置" aria-label="设置" @click="toggleSettings()"><div i-carbon-settings /></button>
+        </div>
+      </template>
+    </SiteHeader>
     <div p="4">
       <NoQuizToday v-if="!answer.word" />
       <NoFuturePlay v-else-if="dayNo > daySince && !isDev" />
@@ -41,9 +58,9 @@ watchEffect(() => {
     </div>
     <ModalsLayer />
     <Confetti />
-    <TabBar />
+    <MobileTabBar current-site="handle" />
   </main>
   <!-- 页脚在 .dc-main 之外：main 是 100% 高的应用外壳，
        棋盘那几个 absolute 层铺满整屏，页脚放在里面会被棋盘盖住。 -->
-  <SiteFooter />
+  <SiteFooter current-site="handle" left-html='<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 诗句取自内容仓课文 · 成语库沿用上游 · 注释 CC BY 4.0 · 代码 MIT' />
 </template>

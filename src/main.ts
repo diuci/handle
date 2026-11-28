@@ -4,7 +4,7 @@ import App from './App.vue'
 
 import '@unocss/reset/tailwind.css'
 import './styles/main.css'
-import '../core/chrome.css'
+import '../vendor/diuci-core/styles/chrome.css'
 import 'uno.css'
 
 const app = createApp(App)

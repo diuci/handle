@@ -1,4 +1,3 @@
-import { fetch } from 'ohmyfetch'
 import { load } from 'cheerio'
 
 export async function getWordInfoFromZDict(word: string) {

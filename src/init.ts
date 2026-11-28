@@ -1,13 +1,11 @@
 import { initialized, markEnd, markStart, meta, pauseTimer } from './storage'
 import { answer, dayNo, daySince, isDev, isFinished, isPassed, kind, showCheatSheet, showHelp } from './state'
-import { t } from './i18n'
 import { answers } from './answers/list'
 import { START_DATE } from './logic/constants'
 import { tryFixAnswer } from './logic/answer-fix'
 
-// 浏览器标签上的标题。上游这里是「汉兜 - 汉字 Wordle」，会把站点身份覆盖掉：
-// index.html 里写好的「… | 丢词夺理」在 JS 跑起来之后就被替换了。
-useTitle(computed(() => `${t('name')} - ${t('description')} | ${t('site')}`))
+// 浏览器标签标题与静态 SEO 模板保持一致，避免挂载后被上游文案覆盖。
+useTitle('汉兜 · 汉字 Wordle | 丢词夺理')
 
 if (!initialized.value)
   showHelp.value = true
