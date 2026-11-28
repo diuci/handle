@@ -27,7 +27,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 </script>
 
 <template>
-  <div p="x5 y10" flex="~ col gap-2 y-center" relative>
+  <div p="x5 y6" flex="~ col gap-2 y-center" relative>
     <div absolute top-4 right-4 flex="~ gap-3">
       <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
         <div i-carbon-sun dark:i-carbon-moon />

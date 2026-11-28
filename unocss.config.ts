@@ -4,9 +4,9 @@ import { defineConfig, presetAttributify, presetIcons, presetWind3 } from 'unocs
 export default defineConfig({
   shortcuts: [
     {
-      'btn': 'px-4 py-1 rounded inline-block bg-primary text-[var(--on-accent)] cursor-pointer tracking-wide op90 hover:op100 disabled:cursor-default disabled:bg-[var(--ink-faint)] disabled:!op50 disabled:pointer-events-none',
-      'icon-btn': 'text-1.2em cursor-pointer select-none opacity-75 transition duration-200 ease-in-out hover:opacity-100 hover:text-primary disabled:pointer-events-none',
-      'square-btn': 'flex flex-gap-2 items-center border border-base px2 py1 relative !outline-none rounded-[var(--radius)]',
+      'btn': 'min-h-11 px-4 py-2 rounded-full inline-flex items-center justify-center bg-primary text-[var(--on-accent)] cursor-pointer tracking-wide op90 hover:op100 disabled:cursor-default disabled:bg-[var(--ink-faint)] disabled:!op50 disabled:pointer-events-none',
+      'icon-btn': 'min-w-11 min-h-11 inline-flex items-center justify-center text-1.2em cursor-pointer select-none opacity-75 transition duration-200 ease-in-out hover:opacity-100 hover:text-primary disabled:pointer-events-none',
+      'square-btn': 'min-h-11 flex flex-gap-2 items-center border border-base px3 py2 relative !outline-none rounded-[var(--radius)]',
       'square-btn-mark': 'absolute h-2 w-2 bg-primary -right-0.2rem -top-0.2rem',
 
       'bg-base': 'bg-[var(--paper)]',

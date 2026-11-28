@@ -17,7 +17,8 @@
   --c-mis:var(--gold);
 }
 
-html,body,#app{height:100%;margin:0;padding:0}
+html,body,#app{height:100%;margin:0;padding:0;scrollbar-width:none}
+body::-webkit-scrollbar,.dc-modal::-webkit-scrollbar{display:none}
 
 body{
   font-family:var(--serif);
@@ -69,6 +70,8 @@ ul{list-style:disc}
 .fade-out-leave-to,.fade-in-enter-from{transform:translateY(10px);opacity:0}
 
 /* 抽屉面板：贴边那一侧保持直角，另一侧收圆角 */
+.dc-modal{scrollbar-width:none}
+.dc-modal::-webkit-scrollbar{display:none}
 .dc-modal.border-b{border-bottom-left-radius:var(--radius);border-bottom-right-radius:var(--radius)}
 .dc-modal.border-t{border-top-left-radius:var(--radius);border-top-right-radius:var(--radius)}
 .dc-modal.border-l{border-top-right-radius:var(--radius);border-bottom-right-radius:var(--radius)}

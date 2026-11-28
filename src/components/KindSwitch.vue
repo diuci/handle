@@ -48,8 +48,7 @@ function pick(k: Kind) {
   font: inherit;
   font-size: 0.95rem;
   letter-spacing: 1px;
-  padding: 4px 12px;
-  border-radius: 8px;
+  min-height:36px;padding:6px 14px;border-radius:10px;
   cursor: pointer;
   transition: background-color .2s ease, color .2s ease;
 }

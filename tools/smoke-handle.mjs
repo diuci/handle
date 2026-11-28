@@ -31,9 +31,8 @@ const NAV_LINKS = ['k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.d
 // 顶栏第一项是回主站的「首页」，href 必须精确等于这个，不能用 includes 判
 // ——k12.diuci.com 里也含着 diuci.com，includes 会假通过。
 const HOME_LINK = 'https://diuci.com/'
-// 八项乐园的名字与顺序：六站顶栏与页脚都该是这一串（core/parks.json 单源）。
-// v3 起页脚也含「首页」；内容仓库是页脚独有的末位，不是乐园。
-const PARK_LABELS = ['首页', '学古诗', '好词好句', '画甲骨', '连词', '猜谜', '汉兜', '版权与免责', 'hi@diuci.com']
+// 页脚八项：七个普通站与法律页，不展示明文邮箱。
+const PARK_LABELS = ['首页', '学古诗', '好词好句', '画甲骨', '连词', '猜谜', '汉兜', '版权与免责']
 
 function findChrome() {
   const cands = process.platform === 'win32'
@@ -205,6 +204,8 @@ export async function runSmoke(puppeteer, url) {
     const footLegal = await page.$$eval('.dc-foot a[href*="/legal"]', els => els.length).catch(() => 0)
     if (!footLegal)
       problems.push('页脚没有指向法律页的链接')
+    if (await page.$('.dc-foot a[href^="mailto:"]'))
+      problems.push('页脚不得展示明文邮箱')
 
     const attribution = await page.evaluate(() => document.body.innerText)
     if (!attribution.includes('汉兜 Handle'))
