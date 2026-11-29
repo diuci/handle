@@ -62,5 +62,5 @@ watchEffect(() => {
   </main>
   <!-- 页脚在 .dc-main 之外：main 是 100% 高的应用外壳，
        棋盘那几个 absolute 层铺满整屏，页脚放在里面会被棋盘盖住。 -->
-  <SiteFooter current-site="handle" left-html='<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 诗句取自内容仓课文 · 成语库沿用上游 · 注释 CC BY 4.0 · 代码 MIT' />
+  <SiteFooter />
 </template>

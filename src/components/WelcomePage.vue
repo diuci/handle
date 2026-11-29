@@ -133,8 +133,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <a op50 hover:op80 href="https://zimi.diuci.com/">猜谜</a>
     </div>
     <div>
-      <a op50 hover:op80 href="https://k12.diuci.com/legal/">{{ t('legal-link') }}</a>
-      <span op40> · <a op50 hover:op80 href="mailto:hi@diuci.com">hi@diuci.com</a></span>
+      <a op50 hover:op80 href="https://diuci.com/legal/">{{ t('legal-link') }}</a>
     </div>
     <a href="https://github.com/diuci/handle" target="_blank" flex="~ center gap-1" op50 hover:op80>
       <div i-carbon-logo-github />

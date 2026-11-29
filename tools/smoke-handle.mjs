@@ -109,8 +109,8 @@ async function playRound(page, logs, base, spec, problems, day) {
   if (overflow.length)
     problems.push(spec.kind + '：在 ' + (await page.viewport()).width + 'px 宽下格子行溢出：' + overflow.join(', '))
 
-  await page.click('input')
-  await page.type('input', word, { delay: 30 })
+  await page.click('input[type=text]')
+  await page.type('input[type=text]', word, { delay: 30 })
   await page.keyboard.press('Enter')
   await new Promise(r => setTimeout(r, 2000))
 
