@@ -21,18 +21,18 @@ const KINDS = [
   { kind: 'qiyan', len: 7, label: '七言' },
 ]
 
-// 底部标签栏七项，与核心 sites.json 一致。
-const TAB_COUNT = 7
+// 底部标签栏八项，与核心 sites.json 一致。
+const TAB_COUNT = 8
 
-// 全站互相链接的域名：底部标签栏七项。
-const SITE_LINKS = ['diuci.com', 'k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'handle.diuci.com']
+// 全站互相链接的域名：底部标签栏八项。
+const SITE_LINKS = ['diuci.com', 'k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'handle.diuci.com', 'play.diuci.com']
 // 顶栏七个普通站：首页 + 五个外站 + 本站。
-const NAV_LINKS = ['k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com']
+const NAV_LINKS = ['k12.diuci.com', 'ciju.diuci.com', 'jiagu.diuci.com', 'lian.diuci.com', 'zimi.diuci.com', 'play.diuci.com']
 // 顶栏第一项是回主站的「首页」，href 必须精确等于这个，不能用 includes 判
 // ——k12.diuci.com 里也含着 diuci.com，includes 会假通过。
 const HOME_LINK = 'https://diuci.com/'
-// 页脚八项：七个普通站与法律页，不展示明文邮箱。
-const PARK_LABELS = ['首页', '学古诗', '好词好句', '画甲骨', '连词', '猜谜', '汉兜', '版权与免责']
+// 页脚九项：七个普通站与法律页，不展示明文邮箱。
+const PARK_LABELS = ['首页', '学古诗', '好词好句', '画甲骨', '连词', '猜谜', '汉兜', '游戏', '版权与免责']
 
 function findChrome() {
   const cands = process.platform === 'win32'
