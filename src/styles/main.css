@@ -46,7 +46,7 @@ body::after{
 }
 
 /* 内容层压在纹理之上 */
-.dc-main{position:relative;z-index:1;min-height:100%}
+.dc-main{position:relative;z-index:1;min-height:100%;max-width:var(--dc-container);margin:0 auto}
 
 /* ── 顶栏/底部标签栏：样式单源 core/chrome.css（PLAN-全站统一-v3）──
    dc-nav / dc-nav-in / seal / brand-* / dc-nav-links / dc-theme-btn /

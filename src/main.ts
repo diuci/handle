@@ -6,6 +6,7 @@ import '@unocss/reset/tailwind.css'
 import './styles/main.css'
 import '../vendor/diuci-core/styles/chrome.css'
 import 'uno.css'
+import '../vendor/diuci-core/styles/ui.css'
 
 const app = createApp(App)
 app.mount('#app')
