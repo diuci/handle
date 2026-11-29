@@ -1,16 +1,13 @@
 <script setup lang="ts">
-import { kind, showHelp, showVariants, toggleTheme, useMask } from '~/state'
+import { kind, showHelp, toggleTheme, useMask } from '~/state'
 import { initialized, inputMode } from '~/storage'
 import { t } from '~/i18n'
+import KindSwitch from './KindSwitch.vue'
 
 function start() {
   showHelp.value = false
   useMask.value = false
   initialized.value = true
-}
-
-function variantButton() {
-  showVariants.value = true
 }
 
 const final = computed(() => ({ py: 'uo', zy: 'ㄨㄛ', sp: 'o' }[inputMode.value]))
@@ -43,6 +40,8 @@ const verseDemo = computed(() => kind.value === 'qiyan'
     </div>
 
     <div h-1px w-10 border="b base" m4 />
+
+    <KindSwitch class="mb2" />
 
     <p text-xl font-serif mb4>
       <b>{{ t('rule') }}</b>
@@ -103,41 +102,9 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 
     <div h-1px w-10 border="b base" m4 />
 
-    <div h-1px w-10 border="b base" m4 />
-    <button text-primary op80 hover:op100 @click="variantButton()">
-      {{ t('other-variants') }}
-    </button>
-    <div>
-      <span op40>玩法与词库来自 </span>
-      <a op50 hover:op80 href="https://github.com/antfu/handle" target="_blank">汉兜 Handle</a>
-      <span op40> · Anthony Fu &amp; Inès · MIT</span>
+    <div op40 text-sm text-center max-w-130 leading-6>
+      玩法与词库来自 <a op70 hover:op100 href="https://github.com/antfu/handle" target="_blank" rel="noopener">汉兜 Handle</a>（Anthony Fu &amp; Inès，MIT）；<br>
+      诗句词库来自 <a op70 hover:op100 href="https://github.com/diuci/k12-chinese-poetry" target="_blank" rel="noopener">k12-chinese-poetry</a>（CC BY 4.0）
     </div>
-    <div>
-      <span op40>{{ t('verse-attribution') }}</span>
-    </div>
-    <div>
-      <span op40>本站是 </span>
-      <a op50 hover:op80 href="https://diuci.com/">丢词夺理</a>
-      <span op40> 的非官方复刻，与上游无关联</span>
-    </div>
-    <div>
-      <span op40>同一批课文的其他玩法：</span>
-      <a op50 hover:op80 href="https://k12.diuci.com/">学古诗</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://ciju.diuci.com/">好词好句</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://jiagu.diuci.com/">画甲骨</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://lian.diuci.com/">连词</a>
-      <span op40> · </span>
-      <a op50 hover:op80 href="https://zimi.diuci.com/">猜谜</a>
-    </div>
-    <div>
-      <a op50 hover:op80 href="https://diuci.com/legal/">{{ t('legal-link') }}</a>
-    </div>
-    <a href="https://github.com/diuci/handle" target="_blank" flex="~ center gap-1" op50 hover:op80>
-      <div i-carbon-logo-github />
-      {{ t('source-code') }}
-    </a>
   </div>
 </template>

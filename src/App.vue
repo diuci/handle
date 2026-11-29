@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import '~/init'
-import { answer, dayNo, daySince, isDev, showDashboard, showHelp, showSettings, useMask, wordLength } from '~/state'
+import { answer, dayNo, dayNoHanzi, daySince, isDev, showDashboard, showHelp, showSettings, useMask, wordLength } from '~/state'
 import { colorblind, gamesCount } from '~/storage'
 import { DAYS_PLAY_BACK } from '~/logic/constants'
 import SiteHeader from '../vendor/diuci-core/components/SiteHeader.vue'
@@ -41,15 +41,15 @@ watchEffect(() => {
 <template>
   <main class="dc-main" text="center" select-none :class="{ colorblind }">
     <NotTodayBanner v-if="dayNo < daySince" />
-    <SiteHeader current-site="handle">
-      <template #tools>
-        <div class="dc-nav-btns dc-nav-tools">
-          <button icon-btn title="玩法说明" aria-label="玩法说明" @click="openHelp()"><div i-carbon-help /></button>
-          <button v-if="gamesCount" icon-btn title="战绩" aria-label="战绩" @click="toggleDashboard()"><div i-carbon-catalog /></button>
-          <button icon-btn title="设置" aria-label="设置" @click="toggleSettings()"><div i-carbon-settings /></button>
-        </div>
-      </template>
-    </SiteHeader>
+    <SiteHeader current-site="handle" />
+    <div class="handle-toolbar">
+      <div class="handle-tools" aria-label="游戏工具">
+        <button type="button" @click="openHelp()">玩法说明</button>
+        <button v-if="gamesCount" type="button" @click="toggleDashboard()">战绩</button>
+        <button type="button" @click="toggleSettings()">设置</button>
+      </div>
+      <span class="handle-day">{{ dayNoHanzi }}</span>
+    </div>
     <div p="3">
       <NoQuizToday v-if="!answer.word" />
       <NoFuturePlay v-else-if="dayNo > daySince && !isDev" />
@@ -64,3 +64,21 @@ watchEffect(() => {
        棋盘那几个 absolute 层铺满整屏，页脚放在里面会被棋盘盖住。 -->
   <SiteFooter />
 </template>
+
+<style scoped>
+.handle-toolbar{
+  max-width:760px;margin:12px auto 0;padding:0 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px
+}
+.handle-tools{display:flex;flex-wrap:wrap;gap:8px}
+.handle-tools button{
+  min-height:40px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface-hi);color:var(--ink-soft);font-family:var(--round);font-size:14px;cursor:pointer
+}
+.handle-tools button:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
+.handle-day{color:var(--ink-faint);font-size:13px;white-space:nowrap}
+@media(max-width:480px){
+  .handle-toolbar{align-items:flex-start;flex-direction:column;gap:6px}
+  .handle-day{padding-left:2px}
+}
+</style>

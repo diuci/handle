@@ -11,4 +11,4 @@
 - **成语词库**：整理自 pwxcoo/chinese-xinhua（MIT）等，逐条见 src/data/README.md。
 - **汉字读音**：Unicode Unihan kMandarin，Unicode License（unicode.org/license.txt）。
 - **本站相对上游改了什么**：见 [docs/changes-from-upstream.md](docs/changes-from-upstream.md)。
-- **侵权通知**：hi@diuci.com。完整版权与免责说明见 <https://k12.diuci.com/legal/>。
+- **侵权通知**：hi@diuci.com。完整版权与免责说明见 <https://diuci.com/legal/>。

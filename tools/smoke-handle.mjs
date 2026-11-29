@@ -16,9 +16,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 const KINDS = [
-  { kind: 'idiom', len: 4, label: '成语' },
-  { kind: 'wuyan', len: 5, label: '五言' },
-  { kind: 'qiyan', len: 7, label: '七言' },
+  { kind: 'idiom', len: 4, label: '四字词' },
+  { kind: 'wuyan', len: 5, label: '五言诗' },
+  { kind: 'qiyan', len: 7, label: '七言诗' },
 ]
 
 // 底部标签栏八项，与核心 sites.json 一致。
@@ -212,10 +212,10 @@ export async function runSmoke(puppeteer, url) {
       problems.push('页面上看不到上游署名「汉兜 Handle」')
 
     // 玩法开关：三个按钮、标签对得上
-    const btns = await page.$$eval('.kind-btn', els => els.map(e => e.textContent.trim()))
+    const btns = await page.$$eval('.kind-btn', els => els.filter(e => !e.closest('.dc-modal')).map(e => e.textContent.trim()))
       .catch(() => [])
     if (btns.length !== 3)
-      problems.push('玩法切换有 ' + btns.length + ' 个按钮，应为 3 个（成语 / 五言 / 七言）')
+      problems.push('玩法切换有 ' + btns.length + ' 个按钮，应为 3 个（四字词 / 五言诗 / 七言诗）')
     else {
       for (const spec of KINDS) {
         if (!btns.includes(spec.label))
