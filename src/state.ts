@@ -25,7 +25,6 @@ export const showHelp = ref(false)
 export const showShare = ref(false)
 export const showFailed = ref(false)
 export const showDashboard = ref(false)
-export const showVariants = ref(false)
 export const showCheatSheet = ref(false)
 export const showShareDialog = ref(false)
 export const useMask = ref(false)
@@ -66,13 +65,15 @@ export const dayNo = ref(+(params.get('d') || daySince.value))
 export const dayNoHanzi = computed(() => `第 ` + dayNo.value + ` 期`)
 
 /**
- * ?word= 是调试用的强制答案。长度必须等于当前玩法的长度，
- * 否则「大漠孤烟直」打到成语玩法上就是 5 个格子对 4 个格子，整页错位。
+ * ?word= 是调试用的强制答案，只能本地 dev 生效：线上一条链接就能剧透当日题。
+ * 长度必须等于当前玩法的长度，否则「大漠孤烟直」打到成语玩法上就是 5 个格子对 4 个格子。
  */
 export const answer = computed(() => {
-  const forced = params.get('word')
-  if (forced && Array.from(forced).length === KIND_LENGTH[kind.value])
-    return { word: forced, hint: getHint(forced) }
+  if (isDev) {
+    const forced = params.get('word')
+    if (forced && Array.from(forced).length === KIND_LENGTH[kind.value])
+      return { word: forced, hint: getHint(forced) }
+  }
   return getAnswerOfDay(dayNo.value, kind.value)
 })
 

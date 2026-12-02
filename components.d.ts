@@ -39,7 +39,6 @@ declare module 'vue' {
     Toast: typeof import('./src/components/Toast.vue')['default']
     ToggleMask: typeof import('./src/components/ToggleMask.vue')['default']
     ToneSymbol: typeof import('./src/components/ToneSymbol.vue')['default']
-    VariantLinks: typeof import('./src/components/VariantLinks.vue')['default']
     VDots: typeof import('./src/components/VDots.vue')['default']
     WelcomePage: typeof import('./src/components/WelcomePage.vue')['default']
     WordBlocks: typeof import('./src/components/WordBlocks.vue')['default']

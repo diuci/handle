@@ -88,8 +88,8 @@ watchEffect(() => {
 
 <template>
   <div>
-    <div flex="~ col" pt4 items-center>
-      <KindSwitch @change="onKindChange()" />
+    <div id="play-kind-panel" flex="~ col" pt4 items-center>
+      <KindSwitch controls="play-kind-panel" @change="onKindChange()" />
 
       <WordBlocks v-for="w, i of tries" :key="i" :word="w" :revealed="true" @click="focus()" />
 

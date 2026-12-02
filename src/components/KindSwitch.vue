@@ -7,23 +7,53 @@ import { t } from '~/i18n'
 const emit = defineEmits<{
   (e: 'change'): void
 }>()
+const props = defineProps<{
+  // 对应的 tabpanel id；两处用法（游戏区 / 规则页）各有各的面板。
+  controls?: string
+}>()
+
+const btnEls = ref<HTMLButtonElement[]>([])
+function setBtn(el: unknown, i: number) {
+  if (el instanceof HTMLElement)
+    btnEls.value[i] = el as HTMLButtonElement
+}
 
 function pick(k: Kind) {
   if (kind.value === k)
     return
   kind.value = k
+  // URL 与本地记忆一起走，刷新或分享链接都不会退回旧玩法。
+  const url = new URL(window.location.href)
+  url.searchParams.set('mode', k)
+  history.replaceState(history.state, '', url.pathname + url.search + url.hash)
   emit('change')
+}
+
+/** 原生 tablist：左右方向键切换并移动焦点，Tab 只进出整个组。 */
+function move(delta: number) {
+  const next = KINDS[(KINDS.indexOf(kind.value) + delta + KINDS.length) % KINDS.length]
+  pick(next)
+  nextTick(() => btnEls.value[KINDS.indexOf(next)]?.focus())
 }
 </script>
 
 <template>
-  <div class="kind-switch" role="tablist" :aria-label="t('kind-switch')">
+  <div
+    class="kind-switch"
+    role="tablist"
+    :aria-label="t('kind-switch')"
+    @keydown.left.prevent="move(-1)"
+    @keydown.right.prevent="move(1)"
+  >
     <button
-      v-for="k of KINDS" :key="k"
+      v-for="(k, i) of KINDS" :key="k"
+      :ref="(el) => setBtn(el, i)"
       class="kind-btn"
       :class="{ on: kind === k }"
       role="tab"
       :aria-selected="kind === k"
+      :aria-controls="props.controls"
+      :tabindex="kind === k ? 0 : -1"
       @click="pick(k)"
     >
       {{ t(KIND_LABEL_KEY[k]) }}

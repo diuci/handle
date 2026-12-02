@@ -24,7 +24,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 </script>
 
 <template>
-  <div p="x5 y6" flex="~ col gap-2 y-center" relative>
+  <div id="welcome-kind-panel" p="x5 y6" flex="~ col gap-2 y-center" relative>
     <div absolute top-4 right-4 flex="~ gap-3">
       <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
         <div i-carbon-sun dark:i-carbon-moon />
@@ -41,7 +41,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 
     <div h-1px w-10 border="b base" m4 />
 
-    <KindSwitch class="mb2" />
+    <KindSwitch class="mb2" controls="welcome-kind-panel" />
 
     <p text-xl font-serif mb4>
       <b>{{ t('rule') }}</b>
