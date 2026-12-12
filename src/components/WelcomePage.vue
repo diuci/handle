@@ -104,7 +104,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 
     <div op40 text-sm text-center max-w-130 leading-6>
       玩法与词库来自 <a op70 hover:op100 href="https://github.com/antfu/handle" target="_blank" rel="noopener">汉兜 Handle</a>（Anthony Fu &amp; Inès，MIT）；<br>
-      诗句词库来自 <a op70 hover:op100 href="https://github.com/diuci/k12-chinese-poetry" target="_blank" rel="noopener">k12-chinese-poetry</a>（CC BY 4.0）
+      诗句词库来自 <a op70 hover:op100 href="https://github.com/diuci/chinese-language-k12" target="_blank" rel="noopener">chinese-language-k12</a>（CC BY 4.0）
     </div>
   </div>
 </template>

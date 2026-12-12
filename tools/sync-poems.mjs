@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 从内容仓 diuci/k12-chinese-poetry 同步诗库，产出本站五言 / 七言玩法的词库源。
+ * 从内容仓 diuci/chinese-language-k12 同步诗库，产出本站五言 / 七言玩法的词库源。
  *
  * 内容仓是诗文内容的唯一事实源；本站只留一份**最小抽取**的快照：
  * 只取 form 为五言 / 七言 的篇目，只取玩法要用的字段。
@@ -13,7 +13,7 @@
  *     → tools/build-verse.mjs           → src/data/verse-pool.json + src/data/verse-readings.json
  *
  * 用法：
- *   node tools/sync-poems.mjs              从 ../k12-chinese-poetry 同步
+ *   node tools/sync-poems.mjs              从 ../chinese-language-k12 同步
  *   node tools/sync-poems.mjs --remote     从 GitHub 拉取内容仓
  *   node tools/sync-poems.mjs --check      只比对快照与来源是否一致（CI 用，不写文件）
  *   node tools/sync-poems.mjs --selftest   自检：这个脚本自己能不能发现问题
@@ -30,8 +30,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DATA = path.join(ROOT, 'src', 'data')
 const OUT = path.join(DATA, 'poems-verse.json')
 const SNAPSHOT = path.join(DATA, 'poems-snapshot.json')
-const LOCAL_CONTENT = process.env.CONTENT_ROOT ? path.resolve(process.env.CONTENT_ROOT) : path.resolve(ROOT, '..', 'k12-chinese-poetry')
-const REMOTE_REPO = 'https://github.com/diuci/k12-chinese-poetry.git'
+const LOCAL_CONTENT = process.env.CONTENT_ROOT ? path.resolve(process.env.CONTENT_ROOT) : path.resolve(ROOT, '..', 'chinese-language-k12')
+const REMOTE_REPO = 'https://github.com/diuci/chinese-language-k12.git'
 
 /** 玩法收的体裁。放宽或收紧只改这一行。 */
 export const FORMS = ['五言', '七言']
@@ -45,6 +45,12 @@ function die(msg) {
 
 function sha256(buf) {
   return crypto.createHash('sha256').update(buf).digest('hex')
+}
+
+// 内容仓提交侧被 .gitattributes 规范成 LF，但 Windows 本地重跑构建链可能留下 CRLF。
+// 哈希前统一按 LF 规范化，快照才不随机器行尾漂移（历史教训：handle 快照曾冻在 CRLF 哈希上）。
+function sha256Text(buf) {
+  return sha256(Buffer.from(buf.toString('utf8').replace(/\r\n/g, '\n'), 'utf8'))
 }
 
 function readUpstreamPoems(useRemote) {
@@ -67,7 +73,8 @@ function readUpstreamPoems(useRemote) {
   const p = path.join(LOCAL_CONTENT, 'data', 'poems.json')
   if (!fs.existsSync(p))
     die('找不到内容仓 ' + LOCAL_CONTENT + '\n用 --remote 从 GitHub 拉取')
-  return { raw: fs.readFileSync(p), from: 'local:' + LOCAL_CONTENT }
+  // source 只记仓库名，不记机器绝对路径——否则换一台机器快照就“漂移”一次
+  return { raw: fs.readFileSync(p), from: 'local:' + path.basename(LOCAL_CONTENT) }
 }
 
 const isHan = s => Array.from(s).every(c => /\p{Script=Han}/u.test(c))
@@ -173,7 +180,7 @@ if (!poems)
 
 const extracted = extract(poems)
 const s = stats(extracted)
-const sum = sha256(raw)
+const sum = sha256Text(raw)
 
 if (check) {
   if (!fs.existsSync(SNAPSHOT))

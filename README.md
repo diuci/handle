@@ -7,7 +7,7 @@
 汉字版 [Wordle](https://www.powerlanguage.co.uk/wordle/)：每天一个成语，用声母、韵母、声调的颜色提示，十次机会猜出来。
 
 本站在成语之外还有两个玩法：**五言**（五个字的诗句）与**七言**（七个字的诗句），
-题目取自[丢词夺理 K12 诗词库](https://github.com/diuci/k12-chinese-poetry)。页面顶部切换玩法，
+题目取自[丢词夺理 K12 诗词库](https://github.com/diuci/chinese-language-k12)。页面顶部切换玩法，
 也可以用 `?mode=wuyan` / `?mode=qiyan` 直接进入。
 
 本站是 [丢词夺理](https://diuci.com/) 的**非官方复刻**，玩法与词库来自开源项目
@@ -35,7 +35,7 @@ npm run test     # vitest --run
 
 ## 成语与词库
 
-唯一真源在 [diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry) 的 `lexicon/`：
+唯一真源在 [diuci/chinese-language-k12](https://github.com/diuci/chinese-language-k12) 的 `lexicon/`：
 
 - `idioms.md`：成语列表；
 - `polyphones.md`：特殊发音；
@@ -44,7 +44,7 @@ npm run test     # vitest --run
 本站只保存派生快照：
 
 ```bash
-npm run sync:lexicon   # 从 ../k12-chinese-poetry/data/lexicon.json 同步
+npm run sync:lexicon   # 从 ../chinese-language-k12/data/lexicon.json 同步
 npm run check:lexicon  # CI 漂移检查
 ```
 
@@ -52,11 +52,11 @@ npm run check:lexicon  # CI 漂移检查
 
 ## 五言 / 七言
 
-题目来自内容仓 [diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry)，
+题目来自内容仓 [diuci/chinese-language-k12](https://github.com/diuci/chinese-language-k12)，
 本站只带快照，不带上游仓库：
 
 `bash
-npm run sync:poems    # 从本地 ../k12-chinese-poetry 抽取（--remote 则现拉内容仓）
+npm run sync:poems    # 从本地 ../chinese-language-k12 抽取（--remote 则现拉内容仓）
 npm run build:verse   # 拆联 → 去重 → 追加进词库 → 生成钉死读音
 npm run audit:verse   # 多音字裁决进度（--report 写报告，--check 供 CI）
 npm run check:verse   # 已提交产物的自洽体检，含「历史答案没被动过」
@@ -80,4 +80,4 @@ npm run check:verse   # 已提交产物的自洽体检，含「历史答案没�
 - 上游代码：[MIT](./LICENSE) © 2021-PRESENT [Anthony Fu](https://github.com/antfu)
 - 本站的改动与站点内容：同样按 MIT 分发，署名与来源见 [NOTICE](./NOTICE)
 - 五言 / 七言的题目内容：诗文原文属公有领域；选篇编排与注音来自
-  [k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权
+  [chinese-language-k12](https://github.com/diuci/chinese-language-k12)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权

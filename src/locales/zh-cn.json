@@ -114,7 +114,7 @@
   "used-words-verse": "句子使用",
   "valid-words-rate": "成语比例",
   "valid-words-rate-verse": "诗句比例",
-  "verse-attribution": "五言、七言的题目取自丢词夺理诗词库 diuci/k12-chinese-poetry；诗文本身属于公有领域，选目与注音按 CC BY 4.0 授权",
+  "verse-attribution": "五言、七言的题目取自丢词夺理诗词库 diuci/chinese-language-k12；诗文本身属于公有领域，选目与注音按 CC BY 4.0 授权",
   "verse-rule-1": "青色表示这个字在答案里、而且位置就对；橙色表示它在答案里，但不在这一格。",
   "verse-rule-2": "灰色也不是一无是处：一个字的汉字是灰色、韵母却是橙色，说明答案里有个同韵的字不在这一格。以此类推。",
   "verse-source": "出处",

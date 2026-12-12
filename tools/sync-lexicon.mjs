@@ -4,7 +4,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const CONTENT_ROOT = path.resolve(process.env.CONTENT_ROOT || path.join(ROOT, '..', 'k12-chinese-poetry'))
+const CONTENT_ROOT = path.resolve(process.env.CONTENT_ROOT || path.join(ROOT, '..', 'chinese-language-k12'))
 const SOURCE = path.join(CONTENT_ROOT, 'data', 'lexicon.json')
 const DATA = path.join(ROOT, 'src', 'data')
 const SNAPSHOT = path.join(DATA, 'lexicon-snapshot.json')
@@ -12,6 +12,12 @@ const EXPECTED = { idioms: 26359, polyphones: 3401, t2s: 2899 }
 
 function sha256(buffer) {
   return crypto.createHash('sha256').update(buffer).digest('hex')
+}
+
+// 哈希前按 LF 规范化：内容仓提交侧是 LF，Windows 本地重跑可能留 CRLF，
+// 不规范化则快照哈希随机器行尾漂移。
+function sha256Text(buffer) {
+  return sha256(Buffer.from(buffer.toString('utf8').replace(/\r\n/g, '\n'), 'utf8'))
 }
 
 function readSource() {
@@ -23,7 +29,7 @@ function readSource() {
     if (actual !== count) throw new Error(`${key} 数量应为 ${count}，实得 ${actual}`)
   }
   if (!Array.isArray(data.idioms) || !data.idioms.every(item => typeof item === 'string' && item.trim())) throw new Error('idioms 格式错误')
-  return { data, raw, hash: sha256(raw) }
+  return { data, raw, hash: sha256Text(raw) }
 }
 
 function outputs(data) {

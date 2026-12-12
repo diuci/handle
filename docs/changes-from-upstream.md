@@ -28,7 +28,7 @@
 
 ## 五言 / 七言玩法（本站新增，与上游无关）
 
-- 内容来源：[diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry)，
+- 内容来源：[diuci/chinese-language-k12](https://github.com/diuci/chinese-language-k12)，
   经 `tools/sync-poems.mjs` 抽取，`src/data/poems-snapshot.json` 留下来源指纹（sha256 + contentVersion）。
 - 上游没有的东西：诗句词库、拆联规则（十字联拆两个五言、十四字联拆两个七言）、
   钉死读音表 `verse-readings.json` 与勘误表 `verse-fix.json`、按玩法分开的每日答案与战绩。
@@ -39,7 +39,7 @@
 
 - 设置里的「繁体 / 简体」开关是上游的，原来只换界面词（127 个词条双语），
   答案字形与诗句出处仍是简体。本站补的是内容侧。
-- 派生机只有一台：内容仓 `diuci/k12-chinese-poetry/tools/build-traditional.py`。
+- 派生机只有一台：内容仓 `diuci/chinese-language-k12/tools/build-traditional.py`。
   本站的 `tools/build-traditional.py` import 它，不写第二套繁简转换——
   否则本站的「繁体」与 k12.diuci.com 繁体版会长成分叉的两套字。
 - 644 句五言 / 七言里 640 句的繁体形**不查表**：从内容仓已经派生好的繁体正文里按

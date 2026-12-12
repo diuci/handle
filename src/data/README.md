@@ -2,7 +2,7 @@
 
 ## `idioms.txt` / `polyphones.json` / `t2s.json`
 
-由 `tools/sync-lexicon.mjs` 从 `k12-chinese-poetry/data/lexicon.json` 派生；不要直接编辑。
+由 `tools/sync-lexicon.mjs` 从 `chinese-language-k12/data/lexicon.json` 派生；不要直接编辑。
 来源与权利状态见内容仓 `lexicon/*.md` 和 `data/lexicon.json`。
 
 ## `extra.json`
@@ -44,5 +44,5 @@ From users' input
 ### 许可
 
 诗文原文属公有领域。选篇编排、拆联、注音与勘误来自
-[diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry)，
+[diuci/chinese-language-k12](https://github.com/diuci/chinese-language-k12)，
 按 CC BY 4.0 授权，署名方式见仓库根目录 `NOTICE` 与页面底部。

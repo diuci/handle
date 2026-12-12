@@ -8,7 +8,7 @@ import { normalizePinyin } from './utils'
 import { getWordInfoFromZDict } from './zdict'
 
 const require = createRequire(import.meta.url)
-const CONTENT_ROOT = path.resolve(process.env.CONTENT_ROOT || '../k12-chinese-poetry')
+const CONTENT_ROOT = path.resolve(process.env.CONTENT_ROOT || '../chinese-language-k12')
 const LEXICON = path.join(CONTENT_ROOT, 'lexicon')
 const INBOX = path.join(LEXICON, 'inbox')
 

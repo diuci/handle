@@ -1,7 +1,7 @@
 /**
  * 五言 / 七言词库与钉死读音。
  *
- * 数据由 tools/build-verse.mjs 从内容仓 diuci/k12-chinese-poetry 生成：
+ * 数据由 tools/build-verse.mjs 从内容仓 diuci/chinese-language-k12 生成：
  *   src/data/verse-pool.json      有序词库（只追加不重排，带 frozen 校验）
  *   src/data/verse-readings.json  每条答案的钉死读音
  *   src/data/verse-fix.json       人工裁决的多音字勘误（构建时合并进上面）
