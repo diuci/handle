@@ -8,7 +8,8 @@
 - **五言 / 七言玩法的内容**：来自 [diuci/k12-chinese-poetry](https://github.com/diuci/k12-chinese-poetry)。
   诗文原文属公有领域；选篇、拆联、注音与勘误按 CC BY 4.0 授权，
   署名「来源：k12-chinese-poetry / 丢词大作战」。
-- **成语词库**：整理自 pwxcoo/chinese-xinhua（MIT）等，逐条见 src/data/README.md。
+- **成语词库**：词形与读音整理自 pwxcoo/chinese-xinhua；该仓库代码为 MIT，但 README 声明数据抓取自网络、无商业目的，逐条数据权利无法核验。已降级为不展示释义的猜词词形 / 读音提示，并列入后续替换池（详见内容仓 `docs/dictionary-license-review.md`）。
+- **繁简转换表**：数据源 `tongwentang/tongwen-dict`（MIT License）。
 - **汉字读音**：Unicode Unihan kMandarin，Unicode License（unicode.org/license.txt）。
 - **本站相对上游改了什么**：见 [docs/changes-from-upstream.md](docs/changes-from-upstream.md)。
 - **侵权通知**：hi@diuci.com。完整版权与免责说明见 <https://diuci.com/legal/>。
