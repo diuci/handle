@@ -29,7 +29,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
         <div i-carbon-sun dark:i-carbon-moon />
       </button>
-      <button v-else icon-btn @click="start()">
+      <button v-else icon-btn aria-label="关闭" @click="start()">
         <div i-carbon-close />
       </button>
     </div>

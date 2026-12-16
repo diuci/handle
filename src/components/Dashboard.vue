@@ -48,7 +48,7 @@ const validWords = computed(() => allWords.value.filter(i =>
 <template>
   <div p5 flex="~ col center" relative>
     <div absolute top-4 right-4 flex="~ gap-3">
-      <button icon-btn @click="close">
+      <button icon-btn aria-label="关闭" @click="close">
         <div i-carbon-close />
       </button>
     </div>

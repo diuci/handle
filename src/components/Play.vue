@@ -122,6 +122,7 @@ watchEffect(() => {
               type="text"
               autocomplete="false"
               :placeholder="t('input-placeholder-' + kind)"
+              :aria-label="t('input-placeholder-' + kind)"
               :disabled="isFinished"
               :class="{ shake }"
               @input="handleInput"
