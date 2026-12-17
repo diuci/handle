@@ -25,10 +25,9 @@ import { t } from '~/i18n'
     </a>
     <a
       square-btn mx2 flex-gap-1
-      href="https://github.com/diuci/handle/issues"
-      target="_blank"
+      href="mailto:hi@diuci.com"
     >
-      <div i-carbon-logo-github />
+      <div i-carbon-email />
       {{ t('report-issue') }}
     </a>
   </div>
