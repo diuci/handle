@@ -61,7 +61,7 @@ const validWords = computed(() => allWords.value.filter(i =>
         {{ t('guess-dist') }}
       </p>
       <div v-for="i of triesMax" :key="i" flex="~" items-center gap-2>
-        <div w-4 flex-none text-right op50>
+        <div w-4 flex-none text-right op80>
           {{ i === 10 ? '10+' : i }}
         </div>
         <div bg-primary h-5 text-white text-right flex justify-end :style="{ width: triesMap.get(i) ? `${triesMap.get(i)! / tiresMaxCount * 100}%` : '1%' }">

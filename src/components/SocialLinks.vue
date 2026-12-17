@@ -3,7 +3,7 @@ import { t } from '~/i18n'
 </script>
 
 <template>
-  <div p4 mt2 op50>
+  <div p4 mt2 op80>
     {{ t('join-community') }}
   </div>
   <div flex>

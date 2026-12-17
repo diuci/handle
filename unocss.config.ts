@@ -16,7 +16,7 @@ export default defineConfig({
       'bg-hover': 'bg-[var(--tag-bg)]',
       'border-base': 'border-[var(--line)]',
 
-      'tab-button': 'font-light op50 hover:op80 h-full px-4',
+      'tab-button': 'font-light op80 hover:op100 h-full px-4',
       'tab-button-active': 'op100 bg-[var(--tag-bg)]',
     },
     [/^(flex|grid)-center/g, () => 'justify-center items-center'],

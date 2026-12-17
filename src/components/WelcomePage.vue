@@ -35,7 +35,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
     </div>
 
     <AppName h="2.5rem" />
-    <div mt--1 op50 text-sm>
+    <div mt--1 op80 text-sm>
       {{ t('description') }}
     </div>
 
@@ -66,7 +66,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <WordBlocks my2 :word="t('example-3')" :revealed="true" answer="桥它拖 " />
       <p max-w-130>
         {{ t('intro-10') }} <b>{{ t('intro-11') }}</b> {{ t('intro-12') }}
-        {{ t('intro-13') }} <b>{{ t('intro-14') }}</b> {{ t('intro-15') }} <b op50>{{ t('intro-14') }}</b> {{ t('intro-16') }}
+        {{ t('intro-13') }} <b>{{ t('intro-14') }}</b> {{ t('intro-15') }} <b op80>{{ t('intro-14') }}</b> {{ t('intro-16') }}
         {{ t('intro-17') }} <b text-mis>{{ final }}</b> {{ t('intro-19') }}
       </p>
 
@@ -91,8 +91,8 @@ const verseDemo = computed(() => kind.value === 'qiyan'
     <button btn p="x4 y2" @click="start()">
       <span tracking-1 pl1>{{ t('start') }}</span>
     </button>
-    <!-- 辅助说明只有一档字号：这句与上面那句副标题同为 op50 text-sm（规范 §5） -->
-    <div op50 text-sm>
+    <!-- 辅助说明只有一档字号：这句与上面那句副标题同为 op80 text-sm（规范 §5） -->
+    <div op80 text-sm>
       {{ t('update-tip') }}
     </div>
 

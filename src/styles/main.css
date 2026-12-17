@@ -14,8 +14,9 @@
   --c-primary:var(--cinnabar);
   --c-primary-deep:var(--cinnabar-deep);
   --c-ok:var(--celadon);
-  --c-mis:var(--gold);
+  --c-mis:#7b5312;
 }
+:root[data-theme="dark"]{--c-mis:var(--gold)}
 
 html,body,#app{height:100%;margin:0;padding:0;scrollbar-width:none}
 body::-webkit-scrollbar,.dc-modal::-webkit-scrollbar{display:none}
@@ -60,7 +61,7 @@ ul{list-style:disc}
 /* 色彩增强模式：青瓷/哑金对红绿色盲不友好，换成靛青/哑金（蓝黄对比） */
 .colorblind{
   --c-ok:var(--indigo);
-  --c-mis:var(--gold);
+  --c-mis:#7b5312;
   --c-primary:var(--indigo);
 }
 

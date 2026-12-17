@@ -1,5 +1,8 @@
 import { expect, it } from 'vitest'
 import { parseChar, parseWord, testAnswer } from '../src/logic'
+import { ensureTestData } from './load-data'
+
+ensureTestData()
 
 it('parseChar', () => {
   expect(parseChar('虎')).toMatchSnapshot()

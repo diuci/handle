@@ -39,7 +39,7 @@ watchEffect(() => {
 </script>
 
 <template>
-  <main class="dc-main" text="center" select-none :class="{ colorblind }">
+  <main class="dc-main" id="main-content" tabindex="-1" text="center" select-none :class="{ colorblind }">
     <h1 class="sr-only">汉兜 · 汉字 Wordle</h1>
     <NotTodayBanner v-if="dayNo < daySince" />
     <SiteHeader current-site="handle" />

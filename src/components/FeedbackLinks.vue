@@ -3,7 +3,7 @@ import { t } from '~/i18n'
 </script>
 
 <template>
-  <div pb2 op50>
+  <div pb2 op80>
     {{ t('feedback') }}
   </div>
   <div flex>

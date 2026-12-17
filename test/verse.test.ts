@@ -11,6 +11,9 @@ import fixJson from '../src/data/verse-fix.json'
 import sourceJson from '../src/data/poems-verse.json'
 import snapshotJson from '../src/data/poems-snapshot.json'
 import sourceFixesJson from '../src/data/verse-source-fixes.json'
+import { ensureTestData } from './load-data'
+
+ensureTestData()
 
 const poem = (id: string, title: string, form: string, lines: string[]) => ({
   id, title, author: '作者', dynasty: '唐', form, stage: '小学', grade: 3, volume: '', lines,

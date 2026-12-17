@@ -1,20 +1,17 @@
 import { getPinyinRaw, toSimplified } from '@hankit/tools'
-import PolyphonesRaw from '../data/polyphones.json'
-import IdiomsRaw from '../data/idioms.txt?raw'
+import { hasIdiom, runtimeData } from './data'
 import { getVerseReading } from './verse'
-
-export const IdiomsList = IdiomsRaw.split('\n').map(i => i.trim()).filter(Boolean)
-export const Polyphones = PolyphonesRaw as Record<string, string>
 
 export function getIdiom(word: string): [string, string | undefined] | undefined {
   const simplified = toSimplified(word)
-  if (Polyphones[word])
-    return [word, Polyphones[word]]
-  if (Polyphones[simplified])
-    return [word, Polyphones[simplified]]
-  if (IdiomsList.includes(word))
+  const polyphones = runtimeData.polyphones
+  if (polyphones[word])
+    return [word, polyphones[word]]
+  if (polyphones[simplified])
+    return [word, polyphones[simplified]]
+  if (hasIdiom(word))
     return [word, undefined]
-  if (IdiomsList.includes(simplified))
+  if (hasIdiom(simplified))
     return [simplified, undefined]
   return undefined
 }
