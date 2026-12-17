@@ -1,0 +1,4713 @@
+{
+ "contentVersion": "handle-cards-2026-12-17",
+ "license": "cc-by-4.0",
+ "sources": [
+  "chinese-language-k12/data/lexicon.json",
+  "cjkvi-ids",
+  "chinese-language-k12/data/poems.json"
+ ],
+ "polyphoneCards": [
+  {
+   "id": "py-001",
+   "phrase": "不见不散",
+   "pinyin": "bu2 jian4 bu2 san4",
+   "char": "不",
+   "reading": "bu2",
+   "allReadings": "bu4、bu2、fou3、bu3",
+   "note": "「不」是多音字，可读 bu4、bu2、fou3、bu3；在「不见不散」中读 bu2，注意别读错。"
+  },
+  {
+   "id": "py-002",
+   "phrase": "不讳之朝",
+   "pinyin": "bu4 hui4 zhi1 chao2",
+   "char": "之",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、hua1",
+   "note": "「之」是多音字，可读 zhi1、zhi4、hua1；在「不讳之朝」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-003",
+   "phrase": "不了了之",
+   "pinyin": "bu4 liao3 liao3 zhi1",
+   "char": "之",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、hua1",
+   "note": "「之」是多音字，可读 zhi1、zhi4、hua1；在「不了了之」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-004",
+   "phrase": "不根之谈",
+   "pinyin": "bu4 gan1 zhi1 tan2",
+   "char": "之",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、hua1",
+   "note": "「之」是多音字，可读 zhi1、zhi4、hua1；在「不根之谈」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-005",
+   "phrase": "不了不当",
+   "pinyin": "bu4 liao3 bu4 dang4",
+   "char": "不",
+   "reading": "bu4",
+   "allReadings": "bu4、bu2、fou3、bu3",
+   "note": "「不」是多音字，可读 bu4、bu2、fou3、bu3；在「不了不当」中读 bu4，注意别读错。"
+  },
+  {
+   "id": "py-006",
+   "phrase": "不矜不伐",
+   "pinyin": "bu4 jin1 bu4 fa2",
+   "char": "不",
+   "reading": "bu4",
+   "allReadings": "bu4、bu2、fou3、bu3",
+   "note": "「不」是多音字，可读 bu4、bu2、fou3、bu3；在「不矜不伐」中读 bu4，注意别读错。"
+  },
+  {
+   "id": "py-007",
+   "phrase": "自以为是",
+   "pinyin": "zi4 yi3 wei2 shi4",
+   "char": "为",
+   "reading": "wei2",
+   "allReadings": "wei2、wei4",
+   "note": "「为」是多音字，可读 wei2、wei4；在「自以为是」中读 wei2，注意别读错。"
+  },
+  {
+   "id": "py-008",
+   "phrase": "合而为一",
+   "pinyin": "he2 er2 wei2 yi1",
+   "char": "为",
+   "reading": "wei2",
+   "allReadings": "wei2、wei4",
+   "note": "「为」是多音字，可读 wei2、wei4；在「合而为一」中读 wei2，注意别读错。"
+  },
+  {
+   "id": "py-009",
+   "phrase": "以人为本",
+   "pinyin": "yi3 ren2 wei2 ben3",
+   "char": "人",
+   "reading": "ren2",
+   "allReadings": "ren2、ren4",
+   "note": "「人」是多音字，可读 ren2、ren4；在「以人为本」中读 ren2，注意别读错。"
+  },
+  {
+   "id": "py-010",
+   "phrase": "以人为镜",
+   "pinyin": "yi3 ren2 wei2 jing4",
+   "char": "人",
+   "reading": "ren2",
+   "allReadings": "ren2、ren4",
+   "note": "「人」是多音字，可读 ren2、ren4；在「以人为镜」中读 ren2，注意别读错。"
+  },
+  {
+   "id": "py-011",
+   "phrase": "春风风人",
+   "pinyin": "chun1 feng1 feng4 ren2",
+   "char": "人",
+   "reading": "ren2",
+   "allReadings": "ren2、ren4",
+   "note": "「人」是多音字，可读 ren2、ren4；在「春风风人」中读 ren2，注意别读错。"
+  },
+  {
+   "id": "py-012",
+   "phrase": "一哄而上",
+   "pinyin": "yi1 hong1 er2 shang4",
+   "char": "一",
+   "reading": "yi1",
+   "allReadings": "yi1、yi4、yi2",
+   "note": "「一」是多音字，可读 yi1、yi4、yi2；在「一哄而上」中读 yi1，注意别读错。"
+  },
+  {
+   "id": "py-013",
+   "phrase": "风行一时",
+   "pinyin": "feng1 xing2 yi1 shi1",
+   "char": "一",
+   "reading": "yi1",
+   "allReadings": "yi1、yi4、yi2",
+   "note": "「一」是多音字，可读 yi1、yi4、yi2；在「风行一时」中读 yi1，注意别读错。"
+  },
+  {
+   "id": "py-014",
+   "phrase": "一言一行",
+   "pinyin": "yi1 yan2 yi1 xing2",
+   "char": "一",
+   "reading": "yi1",
+   "allReadings": "yi1、yi4、yi2",
+   "note": "「一」是多音字，可读 yi1、yi4、yi2；在「一言一行」中读 yi1，注意别读错。"
+  },
+  {
+   "id": "py-015",
+   "phrase": "自行其是",
+   "pinyin": "zi4 xing2 qi2 shi4",
+   "char": "其",
+   "reading": "qi2",
+   "allReadings": "qi2、qi4",
+   "note": "「其」是多音字，可读 qi2、qi4；在「自行其是」中读 qi2，注意别读错。"
+  },
+  {
+   "id": "py-016",
+   "phrase": "无为而治",
+   "pinyin": "wu2 wei2 er2 zhi4",
+   "char": "无",
+   "reading": "wu2",
+   "allReadings": "wu2、wu1",
+   "note": "「无」是多音字，可读 wu2、wu1；在「无为而治」中读 wu2，注意别读错。"
+  },
+  {
+   "id": "py-017",
+   "phrase": "大有可为",
+   "pinyin": "da4 you3 ke3 wei2",
+   "char": "有",
+   "reading": "you3",
+   "allReadings": "you3、fu2、you4",
+   "note": "「有」是多音字，可读 you3、fu2、you4；在「大有可为」中读 you3，注意别读错。"
+  },
+  {
+   "id": "py-018",
+   "phrase": "独行其是",
+   "pinyin": "du2 xing2 qi2 shi4",
+   "char": "其",
+   "reading": "qi2",
+   "allReadings": "qi2、qi4",
+   "note": "「其」是多音字，可读 qi2、qi4；在「独行其是」中读 qi2，注意别读错。"
+  },
+  {
+   "id": "py-019",
+   "phrase": "大而无当",
+   "pinyin": "da4 er2 wu2 dang4",
+   "char": "无",
+   "reading": "wu2",
+   "allReadings": "wu2、wu1",
+   "note": "「无」是多音字，可读 wu2、wu1；在「大而无当」中读 wu2，注意别读错。"
+  },
+  {
+   "id": "py-020",
+   "phrase": "一言为定",
+   "pinyin": "yi1 yan2 wei2 ding4",
+   "char": "为",
+   "reading": "wei2",
+   "allReadings": "wei2、wei4",
+   "note": "「为」是多音字，可读 wei2、wei4；在「一言为定」中读 wei2，注意别读错。"
+  },
+  {
+   "id": "py-021",
+   "phrase": "无间是非",
+   "pinyin": "wu2 jian4 shi4 fei1",
+   "char": "无",
+   "reading": "wu2",
+   "allReadings": "wu2、wu1",
+   "note": "「无」是多音字，可读 wu2、wu1；在「无间是非」中读 wu2，注意别读错。"
+  },
+  {
+   "id": "py-022",
+   "phrase": "各行其是",
+   "pinyin": "ge4 xing2 qi2 shi4",
+   "char": "其",
+   "reading": "qi2",
+   "allReadings": "qi2、qi4",
+   "note": "「其」是多音字，可读 qi2、qi4；在「各行其是」中读 qi2，注意别读错。"
+  },
+  {
+   "id": "py-023",
+   "phrase": "有以善处",
+   "pinyin": "you3 yi3 shan4 chu3",
+   "char": "有",
+   "reading": "you3",
+   "allReadings": "you3、fu2、you4",
+   "note": "「有」是多音字，可读 you3、fu2、you4；在「有以善处」中读 you3，注意别读错。"
+  },
+  {
+   "id": "py-024",
+   "phrase": "应有尽有",
+   "pinyin": "ying1 you3 jin4 you3",
+   "char": "有",
+   "reading": "you3",
+   "allReadings": "you3、fu2、you4",
+   "note": "「有」是多音字，可读 you3、fu2、you4；在「应有尽有」中读 you3，注意别读错。"
+  },
+  {
+   "id": "py-025",
+   "phrase": "月晕而风",
+   "pinyin": "yue4 yun4 er2 feng1",
+   "char": "风",
+   "reading": "feng1",
+   "allReadings": "feng1、feng4",
+   "note": "「风」是多音字，可读 feng1、feng4；在「月晕而风」中读 feng1，注意别读错。"
+  },
+  {
+   "id": "py-026",
+   "phrase": "相时而动",
+   "pinyin": "xiang4 shi2 er2 dong4",
+   "char": "相",
+   "reading": "xiang4",
+   "allReadings": "xiang4、xiang1、xing1",
+   "note": "「相」是多音字，可读 xiang4、xiang1、xing1；在「相时而动」中读 xiang4，注意别读错。"
+  },
+  {
+   "id": "py-027",
+   "phrase": "三思而行",
+   "pinyin": "san1 si1 er2 xing2",
+   "char": "行",
+   "reading": "xing2",
+   "allReadings": "xing2、hang2",
+   "note": "「行」是多音字，可读 xing2、hang2；在「三思而行」中读 xing2，注意别读错。"
+  },
+  {
+   "id": "py-028",
+   "phrase": "风行水上",
+   "pinyin": "feng1 xing2 shui3 shang4",
+   "char": "风",
+   "reading": "feng1",
+   "allReadings": "feng1、feng4",
+   "note": "「风」是多音字，可读 feng1、feng4；在「风行水上」中读 feng1，注意别读错。"
+  },
+  {
+   "id": "py-029",
+   "phrase": "自刽以下",
+   "pinyin": "zi4 kuai4 yi3 xia4",
+   "char": "自",
+   "reading": "zi4",
+   "allReadings": "zi4、zhi4",
+   "note": "「自」是多音字，可读 zi4、zhi4；在「自刽以下」中读 zi4，注意别读错。"
+  },
+  {
+   "id": "py-030",
+   "phrase": "重见天日",
+   "pinyin": "chong2 jian4 tian1 ri4",
+   "char": "天",
+   "reading": "tian1",
+   "allReadings": "tian1、shan1",
+   "note": "「天」是多音字，可读 tian1、shan1；在「重见天日」中读 tian1，注意别读错。"
+  },
+  {
+   "id": "py-031",
+   "phrase": "相辅而行",
+   "pinyin": "xiang1 fu3 er2 xing2",
+   "char": "相",
+   "reading": "xiang1",
+   "allReadings": "xiang4、xiang1、xing1",
+   "note": "「相」是多音字，可读 xiang4、xiang1、xing1；在「相辅而行」中读 xiang1，注意别读错。"
+  },
+  {
+   "id": "py-032",
+   "phrase": "天兵天将",
+   "pinyin": "tian1 bing1 tian1 jiang4",
+   "char": "天",
+   "reading": "tian1",
+   "allReadings": "tian1、shan1",
+   "note": "「天」是多音字，可读 tian1、shan1；在「天兵天将」中读 tian1，注意别读错。"
+  },
+  {
+   "id": "py-033",
+   "phrase": "以水济水",
+   "pinyin": "yi3 shui3 ji3 shui3",
+   "char": "水",
+   "reading": "shui3",
+   "allReadings": "shui3、shu3、qiu1、bing1",
+   "note": "「水」是多音字，可读 shui3、shu3、qiu1、bing1；在「以水济水」中读 shui3，注意别读错。"
+  },
+  {
+   "id": "py-034",
+   "phrase": "见机而行",
+   "pinyin": "jian4 ji1 er2 xing2",
+   "char": "见",
+   "reading": "jian4",
+   "allReadings": "jian4、xian4、chu1",
+   "note": "「见」是多音字，可读 jian4、xian4、chu1；在「见机而行」中读 jian4，注意别读错。"
+  },
+  {
+   "id": "py-035",
+   "phrase": "古是今非",
+   "pinyin": "gu3 shi4 jing1 fei1",
+   "char": "今",
+   "reading": "jing1",
+   "allReadings": "jin1、jing1",
+   "note": "「今」是多音字，可读 jin1、jing1；在「古是今非」中读 jing1，注意别读错。"
+  },
+  {
+   "id": "py-036",
+   "phrase": "强而后可",
+   "pinyin": "qiang3 er2 hou4 ke3",
+   "char": "强",
+   "reading": "qiang3",
+   "allReadings": "qiang3、qiang2、jiang4",
+   "note": "「强」是多音字，可读 qiang3、qiang2、jiang4；在「强而后可」中读 qiang3，注意别读错。"
+  },
+  {
+   "id": "py-037",
+   "phrase": "诗云子曰",
+   "pinyin": "shi1 yun2 zi3 yue4",
+   "char": "子",
+   "reading": "zi3",
+   "allReadings": "zi3、zi",
+   "note": "「子」是多音字，可读 zi3、zi；在「诗云子曰」中读 zi3，注意别读错。"
+  },
+  {
+   "id": "py-038",
+   "phrase": "子曰诗云",
+   "pinyin": "zi3 yue4 shi1 yun2",
+   "char": "子",
+   "reading": "zi3",
+   "allReadings": "zi3、zi",
+   "note": "「子」是多音字，可读 zi3、zi；在「子曰诗云」中读 zi3，注意别读错。"
+  },
+  {
+   "id": "py-039",
+   "phrase": "直道而行",
+   "pinyin": "zhi2 dao4 er2 xing2",
+   "char": "行",
+   "reading": "xing2",
+   "allReadings": "xing2、hang2",
+   "note": "「行」是多音字，可读 xing2、hang2；在「直道而行」中读 xing2，注意别读错。"
+  },
+  {
+   "id": "py-040",
+   "phrase": "见几而作",
+   "pinyin": "jian4 ji1 er2 zuo4",
+   "char": "见",
+   "reading": "jian4",
+   "allReadings": "jian4、xian4、chu1",
+   "note": "「见」是多音字，可读 jian4、xian4、chu1；在「见几而作」中读 jian4，注意别读错。"
+  },
+  {
+   "id": "py-041",
+   "phrase": "天行时气",
+   "pinyin": "tian1 xing2 shi2 qi4",
+   "char": "天",
+   "reading": "tian1",
+   "allReadings": "tian1、shan1",
+   "note": "「天」是多音字，可读 tian1、shan1；在「天行时气」中读 tian1，注意别读错。"
+  },
+  {
+   "id": "py-042",
+   "phrase": "随风而靡",
+   "pinyin": "sui2 feng1 er2 mi3",
+   "char": "风",
+   "reading": "feng1",
+   "allReadings": "feng1、feng4",
+   "note": "「风」是多音字，可读 feng1、feng4；在「随风而靡」中读 feng1，注意别读错。"
+  },
+  {
+   "id": "py-043",
+   "phrase": "日行千里",
+   "pinyin": "ri4 xing2 qian1 li3",
+   "char": "日",
+   "reading": "ri4",
+   "allReadings": "ri4、yue4",
+   "note": "「日」是多音字，可读 ri4、yue4；在「日行千里」中读 ri4，注意别读错。"
+  },
+  {
+   "id": "py-044",
+   "phrase": "倍道而行",
+   "pinyin": "bei4 dao4 er2 xing2",
+   "char": "行",
+   "reading": "xing2",
+   "allReadings": "xing2、hang2",
+   "note": "「行」是多音字，可读 xing2、hang2；在「倍道而行」中读 xing2，注意别读错。"
+  },
+  {
+   "id": "py-045",
+   "phrase": "以毛相马",
+   "pinyin": "yi3 mao2 xiang4 ma3",
+   "char": "相",
+   "reading": "xiang4",
+   "allReadings": "xiang4、xiang1、xing1",
+   "note": "「相」是多音字，可读 xiang4、xiang1、xing1；在「以毛相马」中读 xiang4，注意别读错。"
+  },
+  {
+   "id": "py-046",
+   "phrase": "易地而处",
+   "pinyin": "yi4 di4 er2 chu3",
+   "char": "处",
+   "reading": "chu3",
+   "allReadings": "chu3、chu4",
+   "note": "「处」是多音字，可读 chu3、chu4；在「易地而处」中读 chu3，注意别读错。"
+  },
+  {
+   "id": "py-047",
+   "phrase": "山中宰相",
+   "pinyin": "shan1 zhong1 zai3 xiang4",
+   "char": "中",
+   "reading": "zhong1",
+   "allReadings": "zhong4、zhong1",
+   "note": "「中」是多音字，可读 zhong4、zhong1；在「山中宰相」中读 zhong1，注意别读错。"
+  },
+  {
+   "id": "py-048",
+   "phrase": "乘兴而来",
+   "pinyin": "cheng2 xing4 er2 lai2",
+   "char": "兴",
+   "reading": "xing4",
+   "allReadings": "xing4、xing1",
+   "note": "「兴」是多音字，可读 xing4、xing1；在「乘兴而来」中读 xing4，注意别读错。"
+  },
+  {
+   "id": "py-049",
+   "phrase": "了了可见",
+   "pinyin": "liao3 liao3 ke3 jian4",
+   "char": "见",
+   "reading": "jian4",
+   "allReadings": "jian4、xian4、chu1",
+   "note": "「见」是多音字，可读 jian4、xian4、chu1；在「了了可见」中读 jian4，注意别读错。"
+  },
+  {
+   "id": "py-050",
+   "phrase": "失而复得",
+   "pinyin": "shi1 er2 fu4 de",
+   "char": "得",
+   "reading": "de",
+   "allReadings": "de2、de",
+   "note": "「得」是多音字，可读 de2、de；在「失而复得」中读 de，注意别读错。"
+  },
+  {
+   "id": "py-051",
+   "phrase": "了然于胸",
+   "pinyin": "liao3 ran2 yu2 xiong1",
+   "char": "于",
+   "reading": "yu2",
+   "allReadings": "yu2、yu4、yu3",
+   "note": "「于」是多音字，可读 yu2、yu4、yu3；在「了然于胸」中读 yu2，注意别读错。"
+  },
+  {
+   "id": "py-052",
+   "phrase": "来日大难",
+   "pinyin": "lai2 ri4 da4 nan4",
+   "char": "日",
+   "reading": "ri4",
+   "allReadings": "ri4、yue4",
+   "note": "「日」是多音字，可读 ri4、yue4；在「来日大难」中读 ri4，注意别读错。"
+  },
+  {
+   "id": "py-053",
+   "phrase": "行云流水",
+   "pinyin": "xing2 yun2 liu2 shui3",
+   "char": "水",
+   "reading": "shui3",
+   "allReadings": "shui3、shu3、qiu1、bing1",
+   "note": "「水」是多音字，可读 shui3、shu3、qiu1、bing1；在「行云流水」中读 shui3，注意别读错。"
+  },
+  {
+   "id": "py-054",
+   "phrase": "流水行云",
+   "pinyin": "liu2 shui3 xing2 yun2",
+   "char": "水",
+   "reading": "shui3",
+   "allReadings": "shui3、shu3、qiu1、bing1",
+   "note": "「水」是多音字，可读 shui3、shu3、qiu1、bing1；在「流水行云」中读 shui3，注意别读错。"
+  },
+  {
+   "id": "py-055",
+   "phrase": "以微知着",
+   "pinyin": "yi3 wei1 zhi1 zhu4",
+   "char": "知",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、shi4",
+   "note": "「知」是多音字，可读 zhi1、zhi4、shi4；在「以微知着」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-056",
+   "phrase": "誓以皦日",
+   "pinyin": "shi4 yi3 wei2 ri4",
+   "char": "日",
+   "reading": "ri4",
+   "allReadings": "ri4、yue4",
+   "note": "「日」是多音字，可读 ri4、yue4；在「誓以皦日」中读 ri4，注意别读错。"
+  },
+  {
+   "id": "py-057",
+   "phrase": "千了万当",
+   "pinyin": "qian1 liao3 wan4 dang4",
+   "char": "当",
+   "reading": "dang4",
+   "allReadings": "dang4、dang1、huo4",
+   "note": "「当」是多音字，可读 dang4、dang1、huo4；在「千了万当」中读 dang4，注意别读错。"
+  },
+  {
+   "id": "py-058",
+   "phrase": "绝裙而去",
+   "pinyin": "jue2 ju1 er2 qu4",
+   "char": "裙",
+   "reading": "ju1",
+   "allReadings": "ju1、qun2",
+   "note": "「裙」是多音字，可读 ju1、qun2；在「绝裙而去」中读 ju1，注意别读错。"
+  },
+  {
+   "id": "py-059",
+   "phrase": "明白了当",
+   "pinyin": "ming2 bai2 liao3 dang4",
+   "char": "当",
+   "reading": "dang4",
+   "allReadings": "dang4、dang1、huo4",
+   "note": "「当」是多音字，可读 dang4、dang1、huo4；在「明白了当」中读 dang4，注意别读错。"
+  },
+  {
+   "id": "py-060",
+   "phrase": "败兴而归",
+   "pinyin": "bai4 xing4 er2 gui1",
+   "char": "兴",
+   "reading": "xing4",
+   "allReadings": "xing4、xing1",
+   "note": "「兴」是多音字，可读 xing4、xing1；在「败兴而归」中读 xing4，注意别读错。"
+  },
+  {
+   "id": "py-061",
+   "phrase": "行成于思",
+   "pinyin": "xing2 cheng2 yu2 si1",
+   "char": "于",
+   "reading": "yu2",
+   "allReadings": "yu2、yu4、yu3",
+   "note": "「于」是多音字，可读 yu2、yu4、yu3；在「行成于思」中读 yu2，注意别读错。"
+  },
+  {
+   "id": "py-062",
+   "phrase": "投传而去",
+   "pinyin": "tou2 zhuan4 er2 qu4",
+   "char": "传",
+   "reading": "zhuan4",
+   "allReadings": "zhuan4、chuan2",
+   "note": "「传」是多音字，可读 zhuan4、chuan2；在「投传而去」中读 zhuan4，注意别读错。"
+  },
+  {
+   "id": "py-063",
+   "phrase": "马上房子",
+   "pinyin": "ma3 shang4 fang2 zi",
+   "char": "子",
+   "reading": "zi",
+   "allReadings": "zi3、zi",
+   "note": "「子」是多音字，可读 zi3、zi；在「马上房子」中读 zi，注意别读错。"
+  },
+  {
+   "id": "py-064",
+   "phrase": "是非曲直",
+   "pinyin": "shi4 fei1 qu3 zhi2",
+   "char": "曲",
+   "reading": "qu3",
+   "allReadings": "qu3、qu1",
+   "note": "「曲」是多音字，可读 qu3、qu1；在「是非曲直」中读 qu3，注意别读错。"
+  },
+  {
+   "id": "py-065",
+   "phrase": "百了千当",
+   "pinyin": "bai3 liao3 qian1 dang1",
+   "char": "当",
+   "reading": "dang1",
+   "allReadings": "dang4、dang1、huo4",
+   "note": "「当」是多音字，可读 dang4、dang1、huo4；在「百了千当」中读 dang1，注意别读错。"
+  },
+  {
+   "id": "py-066",
+   "phrase": "信而好古",
+   "pinyin": "xin4 er2 hao4 gu3",
+   "char": "好",
+   "reading": "hao4",
+   "allReadings": "hao4、hao3",
+   "note": "「好」是多音字，可读 hao4、hao3；在「信而好古」中读 hao4，注意别读错。"
+  },
+  {
+   "id": "py-067",
+   "phrase": "小时了了",
+   "pinyin": "xiao3 shi2 liao3 liao3",
+   "char": "时",
+   "reading": "shi2",
+   "allReadings": "shi2、shi1",
+   "note": "「时」是多音字，可读 shi2、shi1；在「小时了了」中读 shi2，注意别读错。"
+  },
+  {
+   "id": "py-068",
+   "phrase": "大车以载",
+   "pinyin": "da4 che1 yi3 zai4",
+   "char": "大",
+   "reading": "da4",
+   "allReadings": "da4、da1、da、tai4",
+   "note": "「大」是多音字，可读 da4、da1、da、tai4；在「大车以载」中读 da4，注意别读错。"
+  },
+  {
+   "id": "py-069",
+   "phrase": "以大恶细",
+   "pinyin": "yi3 da4 wu4 xi4",
+   "char": "大",
+   "reading": "da4",
+   "allReadings": "da4、da1、da、tai4",
+   "note": "「大」是多音字，可读 da4、da1、da、tai4；在「以大恶细」中读 da4，注意别读错。"
+  },
+  {
+   "id": "py-070",
+   "phrase": "重足而立",
+   "pinyin": "chong2 zu2 er2 li4",
+   "char": "重",
+   "reading": "chong2",
+   "allReadings": "chong2、zhong4、zhang4、zhong2",
+   "note": "「重」是多音字，可读 chong2、zhong4、zhang4、zhong2；在「重足而立」中读 chong2，注意别读错。"
+  },
+  {
+   "id": "py-071",
+   "phrase": "文以载道",
+   "pinyin": "wen2 yi3 zai4 dao4",
+   "char": "文",
+   "reading": "wen2",
+   "allReadings": "wen2、wen1",
+   "note": "「文」是多音字，可读 wen2、wen1；在「文以载道」中读 wen2，注意别读错。"
+  },
+  {
+   "id": "py-072",
+   "phrase": "上行下效",
+   "pinyin": "shang4 xing2 xia4 xiao4",
+   "char": "上",
+   "reading": "shang4",
+   "allReadings": "shang4、shang3",
+   "note": "「上」是多音字，可读 shang4、shang3；在「上行下效」中读 shang4，注意别读错。"
+  },
+  {
+   "id": "py-073",
+   "phrase": "草草了事",
+   "pinyin": "cao3 cao3 liao3 shi4",
+   "char": "草",
+   "reading": "cao3",
+   "allReadings": "cao3、xue3",
+   "note": "「草」是多音字，可读 cao3、xue3；在「草草了事」中读 cao3，注意别读错。"
+  },
+  {
+   "id": "py-074",
+   "phrase": "泣下如雨",
+   "pinyin": "qi3 xia4 ru2 yu3",
+   "char": "如",
+   "reading": "ru2",
+   "allReadings": "ru2、si4",
+   "note": "「如」是多音字，可读 ru2、si4；在「泣下如雨」中读 ru2，注意别读错。"
+  },
+  {
+   "id": "py-075",
+   "phrase": "与时偕行",
+   "pinyin": "yu3 shi2 xie2 xing2",
+   "char": "与",
+   "reading": "yu3",
+   "allReadings": "yu3、yu4、yu2",
+   "note": "「与」是多音字，可读 yu3、yu4、yu2；在「与时偕行」中读 yu3，注意别读错。"
+  },
+  {
+   "id": "py-076",
+   "phrase": "长年累月",
+   "pinyin": "chang2 nian2 lei3 yue4",
+   "char": "长",
+   "reading": "chang2",
+   "allReadings": "zhang3、chang2、chang1、chang4、zhang4",
+   "note": "「长」是多音字，可读 zhang3、chang2、chang1、chang4、zhang4；在「长年累月」中读 chang2，注意别读错。"
+  },
+  {
+   "id": "py-077",
+   "phrase": "颠倒是非",
+   "pinyin": "dian1 dao3 shi4 fei1",
+   "char": "倒",
+   "reading": "dao3",
+   "allReadings": "dao3、dao4",
+   "note": "「倒」是多音字，可读 dao3、dao4；在「颠倒是非」中读 dao3，注意别读错。"
+  },
+  {
+   "id": "py-078",
+   "phrase": "敏而好学",
+   "pinyin": "min3 er2 hao4 xue2",
+   "char": "好",
+   "reading": "hao4",
+   "allReadings": "hao4、hao3",
+   "note": "「好」是多音字，可读 hao4、hao3；在「敏而好学」中读 hao4，注意别读错。"
+  },
+  {
+   "id": "py-079",
+   "phrase": "长年三老",
+   "pinyin": "zhang3 nian2 san1 lao3",
+   "char": "长",
+   "reading": "zhang3",
+   "allReadings": "zhang3、chang2、chang1、chang4、zhang4",
+   "note": "「长」是多音字，可读 zhang3、chang2、chang1、chang4、zhang4；在「长年三老」中读 zhang3，注意别读错。"
+  },
+  {
+   "id": "py-080",
+   "phrase": "正中下怀",
+   "pinyin": "zheng4 zhong4 xia4 huai2",
+   "char": "中",
+   "reading": "zhong4",
+   "allReadings": "zhong4、zhong1",
+   "note": "「中」是多音字，可读 zhong4、zhong1；在「正中下怀」中读 zhong4，注意别读错。"
+  },
+  {
+   "id": "py-081",
+   "phrase": "令行如流",
+   "pinyin": "ling4 xing2 ru2 liu2",
+   "char": "如",
+   "reading": "ru2",
+   "allReadings": "ru2、si4",
+   "note": "「如」是多音字，可读 ru2、si4；在「令行如流」中读 ru2，注意别读错。"
+  },
+  {
+   "id": "py-082",
+   "phrase": "朝野上下",
+   "pinyin": "chao2 ye3 shang4 xia4",
+   "char": "上",
+   "reading": "shang4",
+   "allReadings": "shang4、shang3",
+   "note": "「上」是多音字，可读 shang4、shang3；在「朝野上下」中读 shang4，注意别读错。"
+  },
+  {
+   "id": "py-083",
+   "phrase": "了如指掌",
+   "pinyin": "liao3 ru2 zhi3 zhang3",
+   "char": "如",
+   "reading": "ru2",
+   "allReadings": "ru2、si4",
+   "note": "「如」是多音字，可读 ru2、si4；在「了如指掌」中读 ru2，注意别读错。"
+  },
+  {
+   "id": "py-084",
+   "phrase": "喜行于色",
+   "pinyin": "xi3 xing2 yu2 se4",
+   "char": "于",
+   "reading": "yu2",
+   "allReadings": "yu2、yu4、yu3",
+   "note": "「于」是多音字，可读 yu2、yu4、yu3；在「喜行于色」中读 yu2，注意别读错。"
+  },
+  {
+   "id": "py-085",
+   "phrase": "翘足而待",
+   "pinyin": "qiao2 zu2 er2 dai4",
+   "char": "足",
+   "reading": "zu2",
+   "allReadings": "zu2、jv4",
+   "note": "「足」是多音字，可读 zu2、jv4；在「翘足而待」中读 zu2，注意别读错。"
+  },
+  {
+   "id": "py-086",
+   "phrase": "以疏间亲",
+   "pinyin": "yi3 shu1 jian4 qin1",
+   "char": "间",
+   "reading": "jian4",
+   "allReadings": "jian4、jian1",
+   "note": "「间」是多音字，可读 jian4、jian1；在「以疏间亲」中读 jian4，注意别读错。"
+  },
+  {
+   "id": "py-087",
+   "phrase": "应弦而倒",
+   "pinyin": "ying4 xian2 er2 dao3",
+   "char": "应",
+   "reading": "ying4",
+   "allReadings": "ying1、ying4",
+   "note": "「应」是多音字，可读 ying1、ying4；在「应弦而倒」中读 ying4，注意别读错。"
+  },
+  {
+   "id": "py-088",
+   "phrase": "平上去入",
+   "pinyin": "ping2 shang3 qu4 ru4",
+   "char": "上",
+   "reading": "shang3",
+   "allReadings": "shang4、shang3",
+   "note": "「上」是多音字，可读 shang4、shang3；在「平上去入」中读 shang3，注意别读错。"
+  },
+  {
+   "id": "py-089",
+   "phrase": "事与心违",
+   "pinyin": "shi4 yu4 xin1 wei2",
+   "char": "与",
+   "reading": "yu4",
+   "allReadings": "yu3、yu4、yu2",
+   "note": "「与」是多音字，可读 yu3、yu4、yu2；在「事与心违」中读 yu4，注意别读错。"
+  },
+  {
+   "id": "py-090",
+   "phrase": "以宫笑角",
+   "pinyin": "yi3 gong1 xiao4 jue2",
+   "char": "角",
+   "reading": "jue2",
+   "allReadings": "jiao3、jue2",
+   "note": "「角」是多音字，可读 jiao3、jue2；在「以宫笑角」中读 jue2，注意别读错。"
+  },
+  {
+   "id": "py-091",
+   "phrase": "莞尔而笑",
+   "pinyin": "wan3 er3 er2 xiao4",
+   "char": "尔",
+   "reading": "er3",
+   "allReadings": "er3、er",
+   "note": "「尔」是多音字，可读 er3、er；在「莞尔而笑」中读 er3，注意别读错。"
+  },
+  {
+   "id": "py-092",
+   "phrase": "拱手而降",
+   "pinyin": "gong3 shou4 er2 xiang2",
+   "char": "手",
+   "reading": "shou4",
+   "allReadings": "shou3、shou4",
+   "note": "「手」是多音字，可读 shou3、shou4；在「拱手而降」中读 shou4，注意别读错。"
+  },
+  {
+   "id": "py-093",
+   "phrase": "惟利是趋",
+   "pinyin": "wei2 li4 shi4 qu2",
+   "char": "趋",
+   "reading": "qu2",
+   "allReadings": "qu1、qu2",
+   "note": "「趋」是多音字，可读 qu1、qu2；在「惟利是趋」中读 qu2，注意别读错。"
+  },
+  {
+   "id": "py-094",
+   "phrase": "暮去朝来",
+   "pinyin": "mu4 qu4 chao2 lai2",
+   "char": "朝",
+   "reading": "chao2",
+   "allReadings": "chao2、zhao1",
+   "note": "「朝」是多音字，可读 chao2、zhao1；在「暮去朝来」中读 chao2，注意别读错。"
+  },
+  {
+   "id": "py-095",
+   "phrase": "数往知来",
+   "pinyin": "shu3 wang3 zhi1 lai2",
+   "char": "知",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、shi4",
+   "note": "「知」是多音字，可读 zhi1、zhi4、shi4；在「数往知来」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-096",
+   "phrase": "率马以骥",
+   "pinyin": "shuai4 ma3 yi3 ji4",
+   "char": "马",
+   "reading": "ma3",
+   "allReadings": "ma3、mei2",
+   "note": "「马」是多音字，可读 ma3、mei2；在「率马以骥」中读 ma3，注意别读错。"
+  },
+  {
+   "id": "py-097",
+   "phrase": "及时行乐",
+   "pinyin": "ji2 shi2 xing2 le4",
+   "char": "时",
+   "reading": "shi2",
+   "allReadings": "shi2、shi1",
+   "note": "「时」是多音字，可读 shi2、shi1；在「及时行乐」中读 shi2，注意别读错。"
+  },
+  {
+   "id": "py-098",
+   "phrase": "斗而铸兵",
+   "pinyin": "dou4 er2 zhu4 bing1",
+   "char": "斗",
+   "reading": "dou4",
+   "allReadings": "dou4、dou3",
+   "note": "「斗」是多音字，可读 dou4、dou3；在「斗而铸兵」中读 dou4，注意别读错。"
+  },
+  {
+   "id": "py-099",
+   "phrase": "赍志而没",
+   "pinyin": "ji1 zhi4 er2 mo4",
+   "char": "没",
+   "reading": "mo4",
+   "allReadings": "mo4、mei2",
+   "note": "「没」是多音字，可读 mo4、mei2；在「赍志而没」中读 mo4，注意别读错。"
+  },
+  {
+   "id": "py-100",
+   "phrase": "莫予毒也",
+   "pinyin": "mo4 yu2 du2 ye3",
+   "char": "莫",
+   "reading": "mo4",
+   "allReadings": "mo4、mu4",
+   "note": "「莫」是多音字，可读 mo4、mu4；在「莫予毒也」中读 mo4，注意别读错。"
+  },
+  {
+   "id": "py-101",
+   "phrase": "行易知难",
+   "pinyin": "xing2 yi4 zhi1 nan2",
+   "char": "知",
+   "reading": "zhi1",
+   "allReadings": "zhi1、zhi4、shi4",
+   "note": "「知」是多音字，可读 zhi1、zhi4、shi4；在「行易知难」中读 zhi1，注意别读错。"
+  },
+  {
+   "id": "py-102",
+   "phrase": "数米而炊",
+   "pinyin": "shu3 mi3 er2 chui1",
+   "char": "数",
+   "reading": "shu3",
+   "allReadings": "shu3、shu4、shuo4",
+   "note": "「数」是多音字，可读 shu3、shu4、shuo4；在「数米而炊」中读 shu3，注意别读错。"
+  },
+  {
+   "id": "py-103",
+   "phrase": "月中折桂",
+   "pinyin": "yue4 zhong1 she2 gui4",
+   "char": "中",
+   "reading": "zhong1",
+   "allReadings": "zhong4、zhong1",
+   "note": "「中」是多音字，可读 zhong4、zhong1；在「月中折桂」中读 zhong1，注意别读错。"
+  },
+  {
+   "id": "py-104",
+   "phrase": "善贾而沽",
+   "pinyin": "shan4 jia4 er2 gu1",
+   "char": "贾",
+   "reading": "jia4",
+   "allReadings": "gu3、jia4、jia3",
+   "note": "「贾」是多音字，可读 gu3、jia4、jia3；在「善贾而沽」中读 jia4，注意别读错。"
+  },
+  {
+   "id": "py-105",
+   "phrase": "行远自迩",
+   "pinyin": "xing2 yuan3 zi4 er3",
+   "char": "自",
+   "reading": "zi4",
+   "allReadings": "zi4、zhi4",
+   "note": "「自」是多音字，可读 zi4、zhi4；在「行远自迩」中读 zi4，注意别读错。"
+  },
+  {
+   "id": "py-106",
+   "phrase": "成年累月",
+   "pinyin": "cheng2 nian2 lei3 yue4",
+   "char": "成",
+   "reading": "cheng2",
+   "allReadings": "cheng2、cheng3",
+   "note": "「成」是多音字，可读 cheng2、cheng3；在「成年累月」中读 cheng2，注意别读错。"
+  },
+  {
+   "id": "py-107",
+   "phrase": "长安少年",
+   "pinyin": "chang2 an1 shao4 nian2",
+   "char": "长",
+   "reading": "chang2",
+   "allReadings": "zhang3、chang2、chang1、chang4、zhang4",
+   "note": "「长」是多音字，可读 zhang3、chang2、chang1、chang4、zhang4；在「长安少年」中读 chang2，注意别读错。"
+  },
+  {
+   "id": "py-108",
+   "phrase": "泰极而否",
+   "pinyin": "tai4 ji2 er2 pi3",
+   "char": "否",
+   "reading": "pi3",
+   "allReadings": "pi3、fou3",
+   "note": "「否」是多音字，可读 pi3、fou3；在「泰极而否」中读 pi3，注意别读错。"
+  },
+  {
+   "id": "py-109",
+   "phrase": "以升量石",
+   "pinyin": "yi3 sheng1 liang2 dan4",
+   "char": "石",
+   "reading": "dan4",
+   "allReadings": "shi2、dan4、lan4",
+   "note": "「石」是多音字，可读 shi2、dan4、lan4；在「以升量石」中读 dan4，注意别读错。"
+  },
+  {
+   "id": "py-110",
+   "phrase": "好整以暇",
+   "pinyin": "hao4 zheng3 yi3 xia2",
+   "char": "好",
+   "reading": "hao4",
+   "allReadings": "hao4、hao3",
+   "note": "「好」是多音字，可读 hao4、hao3；在「好整以暇」中读 hao4，注意别读错。"
+  },
+  {
+   "id": "py-111",
+   "phrase": "以郄视文",
+   "pinyin": "yi3 xi4 shi4 wen2",
+   "char": "文",
+   "reading": "wen2",
+   "allReadings": "wen2、wen1",
+   "note": "「文」是多音字，可读 wen2、wen1；在「以郄视文」中读 wen2，注意别读错。"
+  },
+  {
+   "id": "py-112",
+   "phrase": "自给自足",
+   "pinyin": "zi4 ji3 zi4 zu2",
+   "char": "自",
+   "reading": "zi4",
+   "allReadings": "zi4、zhi4",
+   "note": "「自」是多音字，可读 zi4、zhi4；在「自给自足」中读 zi4，注意别读错。"
+  },
+  {
+   "id": "py-113",
+   "phrase": "度己以绳",
+   "pinyin": "duo2 ji3 yi3 sheng2",
+   "char": "度",
+   "reading": "duo2",
+   "allReadings": "duo2、du4",
+   "note": "「度」是多音字，可读 duo2、du4；在「度己以绳」中读 duo2，注意别读错。"
+  },
+  {
+   "id": "py-114",
+   "phrase": "心事重重",
+   "pinyin": "xin1 shi4 chong2 chong2",
+   "char": "心",
+   "reading": "xin1",
+   "allReadings": "xin1、jin1",
+   "note": "「心」是多音字，可读 xin1、jin1；在「心事重重」中读 xin1，注意别读错。"
+  },
+  {
+   "id": "py-115",
+   "phrase": "斗而铸锥",
+   "pinyin": "dou4 er2 zhu4 zhui1",
+   "char": "斗",
+   "reading": "dou4",
+   "allReadings": "dou4、dou3",
+   "note": "「斗」是多音字，可读 dou4、dou3；在「斗而铸锥」中读 dou4，注意别读错。"
+  },
+  {
+   "id": "py-116",
+   "phrase": "铤而走险",
+   "pinyin": "ting3 er2 zou3 xian3",
+   "char": "险",
+   "reading": "xian3",
+   "allReadings": "xian3、lian3",
+   "note": "「险」是多音字，可读 xian3、lian3；在「铤而走险」中读 xian3，注意别读错。"
+  },
+  {
+   "id": "py-117",
+   "phrase": "沐猴而冠",
+   "pinyin": "mu4 hou2 er2 guan4",
+   "char": "冠",
+   "reading": "guan4",
+   "allReadings": "guan4、guan1",
+   "note": "「冠」是多音字，可读 guan4、guan1；在「沐猴而冠」中读 guan4，注意别读错。"
+  },
+  {
+   "id": "py-118",
+   "phrase": "什袭而藏",
+   "pinyin": "shi2 xi1 er2 cang2",
+   "char": "袭",
+   "reading": "xi1",
+   "allReadings": "xi2、xi1",
+   "note": "「袭」是多音字，可读 xi2、xi1；在「什袭而藏」中读 xi1，注意别读错。"
+  },
+  {
+   "id": "py-119",
+   "phrase": "心长发短",
+   "pinyin": "xin1 chang2 fa4 duan3",
+   "char": "心",
+   "reading": "xin1",
+   "allReadings": "xin1、jin1",
+   "note": "「心」是多音字，可读 xin1、jin1；在「心长发短」中读 xin1，注意别读错。"
+  },
+  {
+   "id": "py-120",
+   "phrase": "发短心长",
+   "pinyin": "fa4 duan3 xin1 chang2",
+   "char": "心",
+   "reading": "xin1",
+   "allReadings": "xin1、jin1",
+   "note": "「心」是多音字，可读 xin1、jin1；在「发短心长」中读 xin1，注意别读错。"
+  },
+  {
+   "id": "py-121",
+   "phrase": "以利累形",
+   "pinyin": "yi3 li4 lei3 xing2",
+   "char": "累",
+   "reading": "lei3",
+   "allReadings": "lei3、lei4、lei2",
+   "note": "「累」是多音字，可读 lei3、lei4、lei2；在「以利累形」中读 lei3，注意别读错。"
+  },
+  {
+   "id": "py-122",
+   "phrase": "凿坏而遁",
+   "pinyin": "zao2 pi1 er2 dun4",
+   "char": "坏",
+   "reading": "pi1",
+   "allReadings": "huai4、pi1",
+   "note": "「坏」是多音字，可读 huai4、pi1；在「凿坏而遁」中读 pi1，注意别读错。"
+  },
+  {
+   "id": "py-123",
+   "phrase": "重山复岭",
+   "pinyin": "chong2 shan1 fu4 ling3",
+   "char": "重",
+   "reading": "chong2",
+   "allReadings": "chong2、zhong4、zhang4、zhong2",
+   "note": "「重」是多音字，可读 chong2、zhong4、zhang4、zhong2；在「重山复岭」中读 chong2，注意别读错。"
+  },
+  {
+   "id": "py-124",
+   "phrase": "聊以塞责",
+   "pinyin": "liao2 yi3 se4 ze2",
+   "char": "塞",
+   "reading": "se4",
+   "allReadings": "se4、sai4、sai1",
+   "note": "「塞」是多音字，可读 se4、sai4、sai1；在「聊以塞责」中读 se4，注意别读错。"
+  },
+  {
+   "id": "py-125",
+   "phrase": "流血千里",
+   "pinyin": "liu2 xue4 qian1 li3",
+   "char": "血",
+   "reading": "xue4",
+   "allReadings": "xue4、xue3",
+   "note": "「血」是多音字，可读 xue4、xue3；在「流血千里」中读 xue4，注意别读错。"
+  },
+  {
+   "id": "py-126",
+   "phrase": "以血洗血",
+   "pinyin": "yi3 xue4 xi3 xue4",
+   "char": "血",
+   "reading": "xue4",
+   "allReadings": "xue4、xue3",
+   "note": "「血」是多音字，可读 xue4、xue3；在「以血洗血」中读 xue4，注意别读错。"
+  },
+  {
+   "id": "py-127",
+   "phrase": "穷年累月",
+   "pinyin": "qiong2 nian2 lei3 yue4",
+   "char": "累",
+   "reading": "lei3",
+   "allReadings": "lei3、lei4、lei2",
+   "note": "「累」是多音字，可读 lei3、lei4、lei2；在「穷年累月」中读 lei3，注意别读错。"
+  },
+  {
+   "id": "py-128",
+   "phrase": "经年累月",
+   "pinyin": "jing1 nian2 lei3 yue4",
+   "char": "累",
+   "reading": "lei3",
+   "allReadings": "lei3、lei4、lei2",
+   "note": "「累」是多音字，可读 lei3、lei4、lei2；在「经年累月」中读 lei3，注意别读错。"
+  },
+  {
+   "id": "py-129",
+   "phrase": "回山倒海",
+   "pinyin": "hui2 shan1 dao3 hai3",
+   "char": "倒",
+   "reading": "dao3",
+   "allReadings": "dao3、dao4",
+   "note": "「倒」是多音字，可读 dao3、dao4；在「回山倒海」中读 dao3，注意别读错。"
+  },
+  {
+   "id": "py-130",
+   "phrase": "敷衍了事",
+   "pinyin": "fu1 yan3 liao3 shi4",
+   "char": "衍",
+   "reading": "yan3",
+   "allReadings": "yan3、yan1",
+   "note": "「衍」是多音字，可读 yan3、yan1；在「敷衍了事」中读 yan3，注意别读错。"
+  },
+  {
+   "id": "py-131",
+   "phrase": "了身达命",
+   "pinyin": "liao3 shen1 da2 ming4",
+   "char": "命",
+   "reading": "ming4",
+   "allReadings": "ming4、ming2",
+   "note": "「命」是多音字，可读 ming4、ming2；在「了身达命」中读 ming4，注意别读错。"
+  },
+  {
+   "id": "py-132",
+   "phrase": "累土至山",
+   "pinyin": "lei3 tu3 zhi4 shan1",
+   "char": "土",
+   "reading": "tu3",
+   "allReadings": "tu3、tu2、gu3、yu4",
+   "note": "「土」是多音字，可读 tu3、tu2、gu3、yu4；在「累土至山」中读 tu3，注意别读错。"
+  },
+  {
+   "id": "py-133",
+   "phrase": "百下百着",
+   "pinyin": "bai3 xia4 bai3 zhao2",
+   "char": "百",
+   "reading": "bai3",
+   "allReadings": "bai3、bei3",
+   "note": "「百」是多音字，可读 bai3、bei3；在「百下百着」中读 bai3，注意别读错。"
+  },
+  {
+   "id": "py-134",
+   "phrase": "凿坏以遁",
+   "pinyin": "zao2 pi1 yi3 dun4",
+   "char": "坏",
+   "reading": "pi1",
+   "allReadings": "huai4、pi1",
+   "note": "「坏」是多音字，可读 huai4、pi1；在「凿坏以遁」中读 pi1，注意别读错。"
+  },
+  {
+   "id": "py-135",
+   "phrase": "安时处顺",
+   "pinyin": "an1 shi2 chu3 shun4",
+   "char": "时",
+   "reading": "shi2",
+   "allReadings": "shi2、shi1",
+   "note": "「时」是多音字，可读 shi2、shi1；在「安时处顺」中读 shi2，注意别读错。"
+  },
+  {
+   "id": "py-136",
+   "phrase": "大大方方",
+   "pinyin": "da4 da fang1 fang1",
+   "char": "大",
+   "reading": "da4",
+   "allReadings": "da4、da1、da、tai4",
+   "note": "「大」是多音字，可读 da4、da1、da、tai4；在「大大方方」中读 da4，注意别读错。"
+  },
+  {
+   "id": "py-137",
+   "phrase": "太山北斗",
+   "pinyin": "tai4 shan1 bei3 dou4",
+   "char": "斗",
+   "reading": "dou4",
+   "allReadings": "dou4、dou3",
+   "note": "「斗」是多音字，可读 dou4、dou3；在「太山北斗」中读 dou4，注意别读错。"
+  },
+  {
+   "id": "py-138",
+   "phrase": "夜半三更",
+   "pinyin": "ye4 ban4 san1 geng1",
+   "char": "三",
+   "reading": "san1",
+   "allReadings": "san1、sa1",
+   "note": "「三」是多音字，可读 san1、sa1；在「夜半三更」中读 san1，注意别读错。"
+  },
+  {
+   "id": "py-139",
+   "phrase": "半夜三更",
+   "pinyin": "ban4 ye4 san1 geng1",
+   "char": "三",
+   "reading": "san1",
+   "allReadings": "san1、sa1",
+   "note": "「三」是多音字，可读 san1、sa1；在「半夜三更」中读 san1，注意别读错。"
+  },
+  {
+   "id": "py-140",
+   "phrase": "三更半夜",
+   "pinyin": "san1 geng1 ban4 ye4",
+   "char": "三",
+   "reading": "san1",
+   "allReadings": "san1、sa1",
+   "note": "「三」是多音字，可读 san1、sa1；在「三更半夜」中读 san1，注意别读错。"
+  },
+  {
+   "id": "py-141",
+   "phrase": "被山带河",
+   "pinyin": "pi1 shan1 dai4 he2",
+   "char": "带",
+   "reading": "dai4",
+   "allReadings": "dai4、yu4",
+   "note": "「带」是多音字，可读 dai4、yu4；在「被山带河」中读 dai4，注意别读错。"
+  },
+  {
+   "id": "py-142",
+   "phrase": "恶居下流",
+   "pinyin": "wu4 ju1 xia4 liu2",
+   "char": "居",
+   "reading": "ju1",
+   "allReadings": "ju1、ju2",
+   "note": "「居」是多音字，可读 ju1、ju2；在「恶居下流」中读 ju1，注意别读错。"
+  },
+  {
+   "id": "py-143",
+   "phrase": "颠来倒去",
+   "pinyin": "dian1 lai2 dao3 qu4",
+   "char": "倒",
+   "reading": "dao3",
+   "allReadings": "dao3、dao4",
+   "note": "「倒」是多音字，可读 dao3、dao4；在「颠来倒去」中读 dao3，注意别读错。"
+  },
+  {
+   "id": "py-144",
+   "phrase": "少年老成",
+   "pinyin": "shao4 nian2 lao3 cheng2",
+   "char": "成",
+   "reading": "cheng2",
+   "allReadings": "cheng2、cheng3",
+   "note": "「成」是多音字，可读 cheng2、cheng3；在「少年老成」中读 cheng2，注意别读错。"
+  },
+  {
+   "id": "py-145",
+   "phrase": "否去泰来",
+   "pinyin": "pi3 qu4 tai4 lai2",
+   "char": "否",
+   "reading": "pi3",
+   "allReadings": "pi3、fou3",
+   "note": "「否」是多音字，可读 pi3、fou3；在「否去泰来」中读 pi3，注意别读错。"
+  },
+  {
+   "id": "py-146",
+   "phrase": "得胜回朝",
+   "pinyin": "de2 sheng4 hui2 chao2",
+   "char": "得",
+   "reading": "de2",
+   "allReadings": "de2、de",
+   "note": "「得」是多音字，可读 de2、de；在「得胜回朝」中读 de2，注意别读错。"
+  },
+  {
+   "id": "py-147",
+   "phrase": "尽多尽少",
+   "pinyin": "jin3 duo1 jin3 shao3",
+   "char": "尽",
+   "reading": "jin3",
+   "allReadings": "jin4、jin3",
+   "note": "「尽」是多音字，可读 jin4、jin3；在「尽多尽少」中读 jin3，注意别读错。"
+  },
+  {
+   "id": "py-148",
+   "phrase": "转斗千里",
+   "pinyin": "zhuan3 dou4 qian1 li3",
+   "char": "转",
+   "reading": "zhuan3",
+   "allReadings": "zhuan3、zhuan4、zhan3",
+   "note": "「转」是多音字，可读 zhuan3、zhuan4、zhan3；在「转斗千里」中读 zhuan3，注意别读错。"
+  },
+  {
+   "id": "py-149",
+   "phrase": "白云亲舍",
+   "pinyin": "bai2 yun2 qin1 she4",
+   "char": "亲",
+   "reading": "qin1",
+   "allReadings": "qin1、qing4",
+   "note": "「亲」是多音字，可读 qin1、qing4；在「白云亲舍」中读 qin1，注意别读错。"
+  },
+  {
+   "id": "py-150",
+   "phrase": "秋实春华",
+   "pinyin": "qiu1 shi2 chun1 hua1",
+   "char": "春",
+   "reading": "chun1",
+   "allReadings": "chun1、chun2",
+   "note": "「春」是多音字，可读 chun1、chun2；在「秋实春华」中读 chun1，注意别读错。"
+  },
+  {
+   "id": "py-151",
+   "phrase": "将夺固与",
+   "pinyin": "jiang1 duo2 gu1 yu3",
+   "char": "与",
+   "reading": "yu3",
+   "allReadings": "yu3、yu4、yu2",
+   "note": "「与」是多音字，可读 yu3、yu4、yu2；在「将夺固与」中读 yu3，注意别读错。"
+  },
+  {
+   "id": "py-152",
+   "phrase": "月落参横",
+   "pinyin": "yue4 luo4 shen1 heng2",
+   "char": "落",
+   "reading": "luo4",
+   "allReadings": "luo4、la4",
+   "note": "「落」是多音字，可读 luo4、la4；在「月落参横」中读 luo4，注意别读错。"
+  },
+  {
+   "id": "py-153",
+   "phrase": "调虎离山",
+   "pinyin": "diao4 hu3 li2 shan1",
+   "char": "调",
+   "reading": "diao4",
+   "allReadings": "diao4、tiao2",
+   "note": "「调」是多音字，可读 diao4、tiao2；在「调虎离山」中读 diao4，注意别读错。"
+  },
+  {
+   "id": "py-154",
+   "phrase": "离山调虎",
+   "pinyin": "li2 shan1 diao4 hu3",
+   "char": "调",
+   "reading": "diao4",
+   "allReadings": "diao4、tiao2",
+   "note": "「调」是多音字，可读 diao4、tiao2；在「离山调虎」中读 diao4，注意别读错。"
+  },
+  {
+   "id": "py-155",
+   "phrase": "言归正传",
+   "pinyin": "yan2 gui1 zheng4 zhuan4",
+   "char": "传",
+   "reading": "zhuan4",
+   "allReadings": "zhuan4、chuan2",
+   "note": "「传」是多音字，可读 zhuan4、chuan2；在「言归正传」中读 zhuan4，注意别读错。"
+  },
+  {
+   "id": "py-156",
+   "phrase": "挨山塞海",
+   "pinyin": "ai1 shan1 se4 hai3",
+   "char": "塞",
+   "reading": "se4",
+   "allReadings": "se4、sai4、sai1",
+   "note": "「塞」是多音字，可读 se4、sai4、sai1；在「挨山塞海」中读 se4，注意别读错。"
+  },
+  {
+   "id": "py-157",
+   "phrase": "家道从容",
+   "pinyin": "jia1 dao4 cong1 rong2",
+   "char": "家",
+   "reading": "jia1",
+   "allReadings": "jia1、jian1、gu1",
+   "note": "「家」是多音字，可读 jia1、jian1、gu1；在「家道从容」中读 jia1，注意别读错。"
+  },
+  {
+   "id": "py-158",
+   "phrase": "文章山斗",
+   "pinyin": "wen2 zhang1 shan1 dou4",
+   "char": "文",
+   "reading": "wen2",
+   "allReadings": "wen2、wen1",
+   "note": "「文」是多音字，可读 wen2、wen1；在「文章山斗」中读 wen2，注意别读错。"
+  },
+  {
+   "id": "py-159",
+   "phrase": "重山峻岭",
+   "pinyin": "chong2 shan1 jun4 ling3",
+   "char": "重",
+   "reading": "chong2",
+   "allReadings": "chong2、zhong4、zhang4、zhong2",
+   "note": "「重」是多音字，可读 chong2、zhong4、zhang4、zhong2；在「重山峻岭」中读 chong2，注意别读错。"
+  },
+  {
+   "id": "py-160",
+   "phrase": "避君三舍",
+   "pinyin": "bi4 jun1 san1 she4",
+   "char": "君",
+   "reading": "jun1",
+   "allReadings": "jun1、jing1",
+   "note": "「君」是多音字，可读 jun1、jing1；在「避君三舍」中读 jun1，注意别读错。"
+  },
+  {
+   "id": "py-161",
+   "phrase": "生发未燥",
+   "pinyin": "sheng1 fa4 wei4 zao4",
+   "char": "生",
+   "reading": "sheng1",
+   "allReadings": "sheng1、shen1",
+   "note": "「生」是多音字，可读 sheng1、shen1；在「生发未燥」中读 sheng1，注意别读错。"
+  },
+  {
+   "id": "py-162",
+   "phrase": "高义薄云",
+   "pinyin": "gao1 yi4 bo2 yun2",
+   "char": "高",
+   "reading": "gao1",
+   "allReadings": "gao1、kao1",
+   "note": "「高」是多音字，可读 gao1、kao1；在「高义薄云」中读 gao1，注意别读错。"
+  },
+  {
+   "id": "py-163",
+   "phrase": "得马折足",
+   "pinyin": "de2 ma3 she2 zu2",
+   "char": "得",
+   "reading": "de2",
+   "allReadings": "de2、de",
+   "note": "「得」是多音字，可读 de2、de；在「得马折足」中读 de2，注意别读错。"
+  },
+  {
+   "id": "py-164",
+   "phrase": "处高临深",
+   "pinyin": "chu3 gao1 lin2 shen1",
+   "char": "处",
+   "reading": "chu3",
+   "allReadings": "chu3、chu4",
+   "note": "「处」是多音字，可读 chu3、chu4；在「处高临深」中读 chu3，注意别读错。"
+  },
+  {
+   "id": "py-165",
+   "phrase": "逸兴云飞",
+   "pinyin": "yi4 xing4 yun2 fei1",
+   "char": "兴",
+   "reading": "xing4",
+   "allReadings": "xing4、xing1",
+   "note": "「兴」是多音字，可读 xing4、xing1；在「逸兴云飞」中读 xing4，注意别读错。"
+  },
+  {
+   "id": "py-166",
+   "phrase": "尸山血海",
+   "pinyin": "shi1 shan1 xue4 hai3",
+   "char": "血",
+   "reading": "xue4",
+   "allReadings": "xue4、xue3",
+   "note": "「血」是多音字，可读 xue4、xue3；在「尸山血海」中读 xue4，注意别读错。"
+  },
+  {
+   "id": "py-167",
+   "phrase": "深更半夜",
+   "pinyin": "shen1 geng1 ban4 ye4",
+   "char": "深",
+   "reading": "shen1",
+   "allReadings": "shen1、sheng1",
+   "note": "「深」是多音字，可读 shen1、sheng1；在「深更半夜」中读 shen1，注意别读错。"
+  },
+  {
+   "id": "py-168",
+   "phrase": "山溜穿石",
+   "pinyin": "shan1 liu4 chuan1 shi2",
+   "char": "石",
+   "reading": "shi2",
+   "allReadings": "shi2、dan4、lan4",
+   "note": "「石」是多音字，可读 shi2、dan4、lan4；在「山溜穿石」中读 shi2，注意别读错。"
+  },
+  {
+   "id": "py-169",
+   "phrase": "飞来横祸",
+   "pinyin": "fei1 lai2 heng4 huo4",
+   "char": "横",
+   "reading": "heng4",
+   "allReadings": "heng2、heng4",
+   "note": "「横」是多音字，可读 heng2、heng4；在「飞来横祸」中读 heng4，注意别读错。"
+  },
+  {
+   "id": "py-170",
+   "phrase": "朝章国故",
+   "pinyin": "chao2 zhang1 guo2 gu4",
+   "char": "故",
+   "reading": "gu4",
+   "allReadings": "gu4、gu3",
+   "note": "「故」是多音字，可读 gu4、gu3；在「朝章国故」中读 gu4，注意别读错。"
+  },
+  {
+   "id": "py-171",
+   "phrase": "泥古非今",
+   "pinyin": "ni4 gu3 fei1 jin1",
+   "char": "今",
+   "reading": "jin1",
+   "allReadings": "jin1、jing1",
+   "note": "「今」是多音字，可读 jin1、jing1；在「泥古非今」中读 jin1，注意别读错。"
+  },
+  {
+   "id": "py-172",
+   "phrase": "冰解的破",
+   "pinyin": "bing1 jie3 di4 po4",
+   "char": "解",
+   "reading": "jie3",
+   "allReadings": "jie3、xie4、jie4",
+   "note": "「解」是多音字，可读 jie3、xie4、jie4；在「冰解的破」中读 jie3，注意别读错。"
+  },
+  {
+   "id": "py-173",
+   "phrase": "爱生恶死",
+   "pinyin": "ai4 sheng1 wu4 si3",
+   "char": "生",
+   "reading": "sheng1",
+   "allReadings": "sheng1、shen1",
+   "note": "「生」是多音字，可读 sheng1、shen1；在「爱生恶死」中读 sheng1，注意别读错。"
+  },
+  {
+   "id": "py-174",
+   "phrase": "更深夜静",
+   "pinyin": "geng1 shen1 ye4 jing4",
+   "char": "深",
+   "reading": "shen1",
+   "allReadings": "shen1、sheng1",
+   "note": "「深」是多音字，可读 shen1、sheng1；在「更深夜静」中读 shen1，注意别读错。"
+  },
+  {
+   "id": "py-175",
+   "phrase": "夜静更深",
+   "pinyin": "ye4 jing4 geng1 shen1",
+   "char": "深",
+   "reading": "shen1",
+   "allReadings": "shen1、sheng1",
+   "note": "「深」是多音字，可读 shen1、sheng1；在「夜静更深」中读 shen1，注意别读错。"
+  },
+  {
+   "id": "py-176",
+   "phrase": "看家本事",
+   "pinyin": "kan1 jia1 ben3 shi4",
+   "char": "家",
+   "reading": "jia1",
+   "allReadings": "jia1、jian1、gu1",
+   "note": "「家」是多音字，可读 jia1、jian1、gu1；在「看家本事」中读 jia1，注意别读错。"
+  },
+  {
+   "id": "py-177",
+   "phrase": "实逼处此",
+   "pinyin": "shi2 bi1 chu3 ci3",
+   "char": "处",
+   "reading": "chu3",
+   "allReadings": "chu3、chu4",
+   "note": "「处」是多音字，可读 chu3、chu4；在「实逼处此」中读 chu3，注意别读错。"
+  },
+  {
+   "id": "py-178",
+   "phrase": "指山说磨",
+   "pinyin": "zhi3 shan1 shuo1 mo4",
+   "char": "说",
+   "reading": "shuo1",
+   "allReadings": "shuo1、yue4、shuo4",
+   "note": "「说」是多音字，可读 shuo1、yue4、shuo4；在「指山说磨」中读 shuo1，注意别读错。"
+  },
+  {
+   "id": "py-179",
+   "phrase": "千差万别",
+   "pinyin": "qian1 cha1 wan4 bie2",
+   "char": "差",
+   "reading": "cha1",
+   "allReadings": "cha1、chai1、ci1、ci3",
+   "note": "「差」是多音字，可读 cha1、chai1、ci1、ci3；在「千差万别」中读 cha1，注意别读错。"
+  },
+  {
+   "id": "py-180",
+   "phrase": "万别千差",
+   "pinyin": "wan4 bie2 qian1 cha1",
+   "char": "差",
+   "reading": "cha1",
+   "allReadings": "cha1、chai1、ci1、ci3",
+   "note": "「差」是多音字，可读 cha1、chai1、ci1、ci3；在「万别千差」中读 cha1，注意别读错。"
+  },
+  {
+   "id": "py-181",
+   "phrase": "东观西望",
+   "pinyin": "dong1 guang1 xi1 wang4",
+   "char": "望",
+   "reading": "wang4",
+   "allReadings": "wang4、wang1",
+   "note": "「望」是多音字，可读 wang4、wang1；在「东观西望」中读 wang4，注意别读错。"
+  },
+  {
+   "id": "py-182",
+   "phrase": "五陵年少",
+   "pinyin": "wu3 ling2 nian2 shao4",
+   "char": "少",
+   "reading": "shao4",
+   "allReadings": "shao4、shao3",
+   "note": "「少」是多音字，可读 shao4、shao3；在「五陵年少」中读 shao4，注意别读错。"
+  },
+  {
+   "id": "py-183",
+   "phrase": "衣锦夜游",
+   "pinyin": "yi4 jin3 ye4 you2",
+   "char": "衣",
+   "reading": "yi4",
+   "allReadings": "yi1、yi4",
+   "note": "「衣」是多音字，可读 yi1、yi4；在「衣锦夜游」中读 yi4，注意别读错。"
+  },
+  {
+   "id": "py-184",
+   "phrase": "着手成春",
+   "pinyin": "zhuo2 shou3 cheng2 chun1",
+   "char": "春",
+   "reading": "chun1",
+   "allReadings": "chun1、chun2",
+   "note": "「春」是多音字，可读 chun1、chun2；在「着手成春」中读 chun1，注意别读错。"
+  },
+  {
+   "id": "py-185",
+   "phrase": "东方千骑",
+   "pinyin": "dong1 fang1 qian1 ji4",
+   "char": "骑",
+   "reading": "ji4",
+   "allReadings": "ji4、qi2",
+   "note": "「骑」是多音字，可读 ji4、qi2；在「东方千骑」中读 ji4，注意别读错。"
+  },
+  {
+   "id": "py-186",
+   "phrase": "白发千丈",
+   "pinyin": "bai2 fa4 qian1 zhang4",
+   "char": "发",
+   "reading": "fa4",
+   "allReadings": "fa4、fa1",
+   "note": "「发」是多音字，可读 fa4、fa1；在「白发千丈」中读 fa4，注意别读错。"
+  },
+  {
+   "id": "py-187",
+   "phrase": "昼度夜思",
+   "pinyin": "zhou4 duo2 ye4 si1",
+   "char": "度",
+   "reading": "duo2",
+   "allReadings": "duo2、du4",
+   "note": "「度」是多音字，可读 duo2、du4；在「昼度夜思」中读 duo2，注意别读错。"
+  },
+  {
+   "id": "py-188",
+   "phrase": "断还归宗",
+   "pinyin": "duan4 huan2 gui1 zong1",
+   "char": "断",
+   "reading": "duan4",
+   "allReadings": "duan4、duan1",
+   "note": "「断」是多音字，可读 duan4、duan1；在「断还归宗」中读 duan4，注意别读错。"
+  },
+  {
+   "id": "py-189",
+   "phrase": "春秋笔法",
+   "pinyin": "chun1 qiu1 bi3 fa2",
+   "char": "春",
+   "reading": "chun1",
+   "allReadings": "chun1、chun2",
+   "note": "「春」是多音字，可读 chun1、chun2；在「春秋笔法」中读 chun1，注意别读错。"
+  },
+  {
+   "id": "py-190",
+   "phrase": "精明能干",
+   "pinyin": "jing1 ming2 neng2 gan4",
+   "char": "干",
+   "reading": "gan4",
+   "allReadings": "gan4、gan1、qian2",
+   "note": "「干」是多音字，可读 gan4、gan1、qian2；在「精明能干」中读 gan4，注意别读错。"
+  },
+  {
+   "id": "py-191",
+   "phrase": "旷古未闻",
+   "pinyin": "kuang4 gu3 wei4 wei2",
+   "char": "闻",
+   "reading": "wei2",
+   "allReadings": "wen2、wei2",
+   "note": "「闻」是多音字，可读 wen2、wei2；在「旷古未闻」中读 wei2，注意别读错。"
+  },
+  {
+   "id": "py-192",
+   "phrase": "熟能生巧",
+   "pinyin": "shu2 neng2 sheng1 qiao3",
+   "char": "生",
+   "reading": "sheng1",
+   "allReadings": "sheng1、shen1",
+   "note": "「生」是多音字，可读 sheng1、shen1；在「熟能生巧」中读 sheng1，注意别读错。"
+  },
+  {
+   "id": "py-193",
+   "phrase": "飞将数奇",
+   "pinyin": "fei1 jiang4 shu4 ji1",
+   "char": "将",
+   "reading": "jiang4",
+   "allReadings": "jiang4、jiang1、qiang1、ang4",
+   "note": "「将」是多音字，可读 jiang4、jiang1、qiang1、ang4；在「飞将数奇」中读 jiang4，注意别读错。"
+  },
+  {
+   "id": "py-194",
+   "phrase": "没完没了",
+   "pinyin": "mei2 wan2 mei2 liao3",
+   "char": "没",
+   "reading": "mei2",
+   "allReadings": "mo4、mei2",
+   "note": "「没」是多音字，可读 mo4、mei2；在「没完没了」中读 mei2，注意别读错。"
+  },
+  {
+   "id": "py-195",
+   "phrase": "正冠李下",
+   "pinyin": "zheng4 guan4 li3 xia4",
+   "char": "冠",
+   "reading": "guan4",
+   "allReadings": "guan4、guan1",
+   "note": "「冠」是多音字，可读 guan4、guan1；在「正冠李下」中读 guan4，注意别读错。"
+  },
+  {
+   "id": "py-196",
+   "phrase": "先我着鞭",
+   "pinyin": "xian1 wo3 zhuo2 bian1",
+   "char": "着",
+   "reading": "zhuo2",
+   "allReadings": "zhuo2、zhao2、zhu4、zhao1、zhe",
+   "note": "「着」是多音字，可读 zhuo2、zhao2、zhu4、zhao1、zhe；在「先我着鞭」中读 zhuo2，注意别读错。"
+  },
+  {
+   "id": "py-197",
+   "phrase": "移的就箭",
+   "pinyin": "yi2 di4 jiu4 jian4",
+   "char": "的",
+   "reading": "di4",
+   "allReadings": "di4、di2",
+   "note": "「的」是多音字，可读 di4、di2；在「移的就箭」中读 di4，注意别读错。"
+  },
+  {
+   "id": "py-198",
+   "phrase": "江汉朝宗",
+   "pinyin": "jiang1 han4 chao2 zong1",
+   "char": "江",
+   "reading": "jiang1",
+   "allReadings": "jiang1、jing1",
+   "note": "「江」是多音字，可读 jiang1、jing1；在「江汉朝宗」中读 jiang1，注意别读错。"
+  },
+  {
+   "id": "py-199",
+   "phrase": "指山卖磨",
+   "pinyin": "zhi3 shan1 mai4 mo4",
+   "char": "磨",
+   "reading": "mo4",
+   "allReadings": "mo2、mo4",
+   "note": "「磨」是多音字，可读 mo2、mo4；在「指山卖磨」中读 mo4，注意别读错。"
+  },
+  {
+   "id": "py-200",
+   "phrase": "草率从事",
+   "pinyin": "cao3 shuai4 cong2 shi4",
+   "char": "草",
+   "reading": "cao3",
+   "allReadings": "cao3、xue3",
+   "note": "「草」是多音字，可读 cao3、xue3；在「草率从事」中读 cao3，注意别读错。"
+  },
+  {
+   "id": "py-201",
+   "phrase": "余勇可贾",
+   "pinyin": "yu2 yong3 ke3 gu3",
+   "char": "贾",
+   "reading": "gu3",
+   "allReadings": "gu3、jia4、jia3",
+   "note": "「贾」是多音字，可读 gu3、jia4、jia3；在「余勇可贾」中读 gu3，注意别读错。"
+  },
+  {
+   "id": "py-202",
+   "phrase": "多言数穷",
+   "pinyin": "duo1 yan2 shuo4 qiong2",
+   "char": "数",
+   "reading": "shuo4",
+   "allReadings": "shu3、shu4、shuo4",
+   "note": "「数」是多音字，可读 shu3、shu4、shuo4；在「多言数穷」中读 shuo4，注意别读错。"
+  },
+  {
+   "id": "py-203",
+   "phrase": "告老还家",
+   "pinyin": "gao4 lao3 huan2 jia1",
+   "char": "家",
+   "reading": "jia1",
+   "allReadings": "jia1、jian1、gu1",
+   "note": "「家」是多音字，可读 jia1、jian1、gu1；在「告老还家」中读 jia1，注意别读错。"
+  },
+  {
+   "id": "py-204",
+   "phrase": "冠山戴粒",
+   "pinyin": "guan4 shan1 dai4 li4",
+   "char": "冠",
+   "reading": "guan4",
+   "allReadings": "guan4、guan1",
+   "note": "「冠」是多音字，可读 guan4、guan1；在「冠山戴粒」中读 guan4，注意别读错。"
+  },
+  {
+   "id": "py-205",
+   "phrase": "须发皆白",
+   "pinyin": "xu1 fa4 jie1 bai2",
+   "char": "发",
+   "reading": "fa4",
+   "allReadings": "fa4、fa1",
+   "note": "「发」是多音字，可读 fa4、fa1；在「须发皆白」中读 fa4，注意别读错。"
+  },
+  {
+   "id": "py-206",
+   "phrase": "暮楚朝秦",
+   "pinyin": "mu4 chu3 chao2 qin2",
+   "char": "朝",
+   "reading": "chao2",
+   "allReadings": "chao2、zhao1",
+   "note": "「朝」是多音字，可读 chao2、zhao1；在「暮楚朝秦」中读 chao2，注意别读错。"
+  },
+  {
+   "id": "py-207",
+   "phrase": "恶湿居下",
+   "pinyin": "wu4 shi1 ju1 xia4",
+   "char": "居",
+   "reading": "ju1",
+   "allReadings": "ju1、ju2",
+   "note": "「居」是多音字，可读 ju1、ju2；在「恶湿居下」中读 ju1，注意别读错。"
+  },
+  {
+   "id": "py-208",
+   "phrase": "屈指可数",
+   "pinyin": "qu1 zhi3 ke3 shu3",
+   "char": "数",
+   "reading": "shu3",
+   "allReadings": "shu3、shu4、shuo4",
+   "note": "「数」是多音字，可读 shu3、shu4、shuo4；在「屈指可数」中读 shu3，注意别读错。"
+  },
+  {
+   "id": "py-209",
+   "phrase": "东市朝衣",
+   "pinyin": "dong1 shi4 chao2 yi1",
+   "char": "朝",
+   "reading": "chao2",
+   "allReadings": "chao2、zhao1",
+   "note": "「朝」是多音字，可读 chao2、zhao1；在「东市朝衣」中读 chao2，注意别读错。"
+  },
+  {
+   "id": "py-210",
+   "phrase": "兵多将广",
+   "pinyin": "bing1 duo1 jiang4 guang3",
+   "char": "将",
+   "reading": "jiang4",
+   "allReadings": "jiang4、jiang1、qiang1、ang4",
+   "note": "「将」是多音字，可读 jiang4、jiang1、qiang1、ang4；在「兵多将广」中读 jiang4，注意别读错。"
+  },
+  {
+   "id": "py-211",
+   "phrase": "吴下阿蒙",
+   "pinyin": "wu2 xia4 a1 meng2",
+   "char": "阿",
+   "reading": "a1",
+   "allReadings": "a1、e1",
+   "note": "「阿」是多音字，可读 a1、e1；在「吴下阿蒙」中读 a1，注意别读错。"
+  },
+  {
+   "id": "py-212",
+   "phrase": "粘花惹草",
+   "pinyin": "zhan1 hua1 re3 cao3",
+   "char": "花",
+   "reading": "hua1",
+   "allReadings": "hua1、hua4",
+   "note": "「花」是多音字，可读 hua1、hua4；在「粘花惹草」中读 hua1，注意别读错。"
+  },
+  {
+   "id": "py-213",
+   "phrase": "白发青衫",
+   "pinyin": "bai2 fa4 qing1 shan1",
+   "char": "发",
+   "reading": "fa4",
+   "allReadings": "fa4、fa1",
+   "note": "「发」是多音字，可读 fa4、fa1；在「白发青衫」中读 fa4，注意别读错。"
+  },
+  {
+   "id": "py-214",
+   "phrase": "燕骏千金",
+   "pinyin": "yan1 jun4 qian1 jin1",
+   "char": "燕",
+   "reading": "yan1",
+   "allReadings": "yan1、yan4",
+   "note": "「燕」是多音字，可读 yan1、yan4；在「燕骏千金」中读 yan1，注意别读错。"
+  },
+  {
+   "id": "py-215",
+   "phrase": "多灾多难",
+   "pinyin": "duo1 zai1 duo1 nan4",
+   "char": "难",
+   "reading": "nan4",
+   "allReadings": "nan4、nan2、cai2",
+   "note": "「难」是多音字，可读 nan4、nan2、cai2；在「多灾多难」中读 nan4，注意别读错。"
+  },
+  {
+   "id": "py-216",
+   "phrase": "拔来报往",
+   "pinyin": "ba2 lai2 fu4 wang3",
+   "char": "报",
+   "reading": "fu4",
+   "allReadings": "fu4、bao4",
+   "note": "「报」是多音字，可读 fu4、bao4；在「拔来报往」中读 fu4，注意别读错。"
+  },
+  {
+   "id": "py-217",
+   "phrase": "夜静更阑",
+   "pinyin": "ye4 jing4 geng1 lan2",
+   "char": "更",
+   "reading": "geng1",
+   "allReadings": "geng1、geng4",
+   "note": "「更」是多音字，可读 geng1、geng4；在「夜静更阑」中读 geng1，注意别读错。"
+  },
+  {
+   "id": "py-218",
+   "phrase": "厚古薄今",
+   "pinyin": "hou4 gu3 bo2 jin1",
+   "char": "今",
+   "reading": "jin1",
+   "allReadings": "jin1、jing1",
+   "note": "「今」是多音字，可读 jin1、jing1；在「厚古薄今」中读 jin1，注意别读错。"
+  },
+  {
+   "id": "py-219",
+   "phrase": "薄技在身",
+   "pinyin": "bo2 ji4 zai4 shen1",
+   "char": "在",
+   "reading": "zai4",
+   "allReadings": "zai4、zai1、zao4",
+   "note": "「在」是多音字，可读 zai4、zai1、zao4；在「薄技在身」中读 zai4，注意别读错。"
+  },
+  {
+   "id": "py-220",
+   "phrase": "落魄江湖",
+   "pinyin": "luo4 po4 jing1 hu2",
+   "char": "江",
+   "reading": "jing1",
+   "allReadings": "jiang1、jing1",
+   "note": "「江」是多音字，可读 jiang1、jing1；在「落魄江湖」中读 jing1，注意别读错。"
+  },
+  {
+   "id": "py-221",
+   "phrase": "月没参横",
+   "pinyin": "yue4 mo4 shen1 heng2",
+   "char": "横",
+   "reading": "heng2",
+   "allReadings": "heng2、heng4",
+   "note": "「横」是多音字，可读 heng2、heng4；在「月没参横」中读 heng2，注意别读错。"
+  },
+  {
+   "id": "py-222",
+   "phrase": "攀花折柳",
+   "pinyin": "pan1 hua1 she2 liu3",
+   "char": "花",
+   "reading": "hua1",
+   "allReadings": "hua1、hua4",
+   "note": "「花」是多音字，可读 hua1、hua4；在「攀花折柳」中读 hua1，注意别读错。"
+  },
+  {
+   "id": "py-223",
+   "phrase": "千古绝调",
+   "pinyin": "qian1 gu3 jue2 diao4",
+   "char": "调",
+   "reading": "diao4",
+   "allReadings": "diao4、tiao2",
+   "note": "「调」是多音字，可读 diao4、tiao2；在「千古绝调」中读 diao4，注意别读错。"
+  },
+  {
+   "id": "py-224",
+   "phrase": "涤故更新",
+   "pinyin": "di2 gu4 geng1 xin1",
+   "char": "故",
+   "reading": "gu4",
+   "allReadings": "gu4、gu3",
+   "note": "「故」是多音字，可读 gu4、gu3；在「涤故更新」中读 gu4，注意别读错。"
+  },
+  {
+   "id": "py-225",
+   "phrase": "河清难俟",
+   "pinyin": "he2 qing1 nan2 si4",
+   "char": "难",
+   "reading": "nan2",
+   "allReadings": "nan4、nan2、cai2",
+   "note": "「难」是多音字，可读 nan4、nan2、cai2；在「河清难俟」中读 nan2，注意别读错。"
+  },
+  {
+   "id": "py-226",
+   "phrase": "属毛离里",
+   "pinyin": "zhu3 mao2 li2 li3",
+   "char": "属",
+   "reading": "zhu3",
+   "allReadings": "zhu3、shu2",
+   "note": "「属」是多音字，可读 zhu3、shu2；在「属毛离里」中读 zhu3，注意别读错。"
+  },
+  {
+   "id": "py-227",
+   "phrase": "黑更半夜",
+   "pinyin": "hei1 geng1 ban4 ye4",
+   "char": "更",
+   "reading": "geng1",
+   "allReadings": "geng1、geng4",
+   "note": "「更」是多音字，可读 geng1、geng4；在「黑更半夜」中读 geng1，注意别读错。"
+  },
+  {
+   "id": "py-228",
+   "phrase": "跋来报往",
+   "pinyin": "ba2 lai2 fu4 wang3",
+   "char": "报",
+   "reading": "fu4",
+   "allReadings": "fu4、bao4",
+   "note": "「报」是多音字，可读 fu4、bao4；在「跋来报往」中读 fu4，注意别读错。"
+  },
+  {
+   "id": "py-229",
+   "phrase": "波属云委",
+   "pinyin": "bo1 zhu3 yun2 wei3",
+   "char": "属",
+   "reading": "zhu3",
+   "allReadings": "zhu3、shu2",
+   "note": "「属」是多音字，可读 zhu3、shu2；在「波属云委」中读 zhu3，注意别读错。"
+  },
+  {
+   "id": "py-230",
+   "phrase": "衣锦荣归",
+   "pinyin": "yi4 jin3 rong2 gui1",
+   "char": "衣",
+   "reading": "yi4",
+   "allReadings": "yi1、yi4",
+   "note": "「衣」是多音字，可读 yi1、yi4；在「衣锦荣归」中读 yi4，注意别读错。"
+  },
+  {
+   "id": "py-231",
+   "phrase": "少成若性",
+   "pinyin": "shao4 cheng2 ruo4 xing4",
+   "char": "成",
+   "reading": "cheng2",
+   "allReadings": "cheng2、cheng3",
+   "note": "「成」是多音字，可读 cheng2、cheng3；在「少成若性」中读 cheng2，注意别读错。"
+  },
+  {
+   "id": "py-232",
+   "phrase": "此唱彼和",
+   "pinyin": "ci3 chang4 bi3 he4",
+   "char": "和",
+   "reading": "he4",
+   "allReadings": "he4、he2、huo4",
+   "note": "「和」是多音字，可读 he4、he2、huo4；在「此唱彼和」中读 he4，注意别读错。"
+  },
+  {
+   "id": "py-233",
+   "phrase": "彼唱此和",
+   "pinyin": "bi3 chang4 ci3 he4",
+   "char": "和",
+   "reading": "he4",
+   "allReadings": "he4、he2、huo4",
+   "note": "「和」是多音字，可读 he4、he2、huo4；在「彼唱此和」中读 he4，注意别读错。"
+  },
+  {
+   "id": "py-234",
+   "phrase": "泰来否往",
+   "pinyin": "tai4 lai2 pi3 wang3",
+   "char": "否",
+   "reading": "pi3",
+   "allReadings": "pi3、fou3",
+   "note": "「否」是多音字，可读 pi3、fou3；在「泰来否往」中读 pi3，注意别读错。"
+  },
+  {
+   "id": "py-235",
+   "phrase": "波骇云属",
+   "pinyin": "bo1 hai4 yun2 zhu3",
+   "char": "属",
+   "reading": "zhu3",
+   "allReadings": "zhu3、shu2",
+   "note": "「属」是多音字，可读 zhu3、shu2；在「波骇云属」中读 zhu3，注意别读错。"
+  },
+  {
+   "id": "py-236",
+   "phrase": "柳宠花迷",
+   "pinyin": "liu3 chong3 hua4 mi2",
+   "char": "花",
+   "reading": "hua4",
+   "allReadings": "hua1、hua4",
+   "note": "「花」是多音字，可读 hua1、hua4；在「柳宠花迷」中读 hua4，注意别读错。"
+  },
+  {
+   "id": "py-237",
+   "phrase": "百川朝海",
+   "pinyin": "bai3 chuan1 chao2 hai3",
+   "char": "百",
+   "reading": "bai3",
+   "allReadings": "bai3、bei3",
+   "note": "「百」是多音字，可读 bai3、bei3；在「百川朝海」中读 bai3，注意别读错。"
+  },
+  {
+   "id": "py-238",
+   "phrase": "谋臣武将",
+   "pinyin": "mou2 chen2 wu3 jiang4",
+   "char": "将",
+   "reading": "jiang4",
+   "allReadings": "jiang4、jiang1、qiang1、ang4",
+   "note": "「将」是多音字，可读 jiang4、jiang1、qiang1、ang4；在「谋臣武将」中读 jiang4，注意别读错。"
+  },
+  {
+   "id": "py-239",
+   "phrase": "喷薄欲出",
+   "pinyin": "pen1 bo2 yu4 chu1",
+   "char": "欲",
+   "reading": "yu4",
+   "allReadings": "yu4、ruo4",
+   "note": "「欲」是多音字，可读 yu4、ruo4；在「喷薄欲出」中读 yu4，注意别读错。"
+  },
+  {
+   "id": "py-240",
+   "phrase": "闲愁万种",
+   "pinyin": "xian2 chou2 wan4 zhong3",
+   "char": "愁",
+   "reading": "chou2",
+   "allReadings": "chou2、chao2",
+   "note": "「愁」是多音字，可读 chou2、chao2；在「闲愁万种」中读 chou2，注意别读错。"
+  },
+  {
+   "id": "py-241",
+   "phrase": "千磨百折",
+   "pinyin": "qian1 mo2 bai3 she2",
+   "char": "百",
+   "reading": "bai3",
+   "allReadings": "bai3、bei3",
+   "note": "「百」是多音字，可读 bai3、bei3；在「千磨百折」中读 bai3，注意别读错。"
+  },
+  {
+   "id": "py-242",
+   "phrase": "城北徐公",
+   "pinyin": "cheng2 bei3 xv2 gong1",
+   "char": "徐",
+   "reading": "xv2",
+   "allReadings": "xv2、xu2",
+   "note": "「徐」是多音字，可读 xv2、xu2；在「城北徐公」中读 xv2，注意别读错。"
+  },
+  {
+   "id": "py-243",
+   "phrase": "莫可究诘",
+   "pinyin": "mo4 ke3 jiu1 jie2",
+   "char": "莫",
+   "reading": "mo4",
+   "allReadings": "mo4、mu4",
+   "note": "「莫」是多音字，可读 mo4、mu4；在「莫可究诘」中读 mo4，注意别读错。"
+  },
+  {
+   "id": "py-244",
+   "phrase": "厚此薄彼",
+   "pinyin": "hou4 ci3 bo2 bi3",
+   "char": "薄",
+   "reading": "bo2",
+   "allReadings": "bo2、bao2、bu4",
+   "note": "「薄」是多音字，可读 bo2、bao2、bu4；在「厚此薄彼」中读 bo2，注意别读错。"
+  },
+  {
+   "id": "py-245",
+   "phrase": "更令明号",
+   "pinyin": "geng1 ling4 ming2 hao4",
+   "char": "更",
+   "reading": "geng1",
+   "allReadings": "geng1、geng4",
+   "note": "「更」是多音字，可读 geng1、geng4；在「更令明号」中读 geng1，注意别读错。"
+  },
+  {
+   "id": "py-246",
+   "phrase": "断发文身",
+   "pinyin": "duan4 fa4 wen2 shen1",
+   "char": "断",
+   "reading": "duan4",
+   "allReadings": "duan4、duan1",
+   "note": "「断」是多音字，可读 duan4、duan1；在「断发文身」中读 duan4，注意别读错。"
+  },
+  {
+   "id": "py-247",
+   "phrase": "东邻西舍",
+   "pinyin": "dong1 lin2 xi1 she4",
+   "char": "舍",
+   "reading": "she4",
+   "allReadings": "she4、she3",
+   "note": "「舍」是多音字，可读 she4、she3；在「东邻西舍」中读 she4，注意别读错。"
+  },
+  {
+   "id": "py-248",
+   "phrase": "泣下沾襟",
+   "pinyin": "qi3 xia4 zhan1 jin1",
+   "char": "泣",
+   "reading": "qi3",
+   "allReadings": "qi4、qi3",
+   "note": "「泣」是多音字，可读 qi4、qi3；在「泣下沾襟」中读 qi3，注意别读错。"
+  },
+  {
+   "id": "py-249",
+   "phrase": "好高骛远",
+   "pinyin": "hao4 gao1 wu4 yuan3",
+   "char": "远",
+   "reading": "yuan3",
+   "allReadings": "yuan3、yuan4",
+   "note": "「远」是多音字，可读 yuan3、yuan4；在「好高骛远」中读 yuan3，注意别读错。"
+  },
+  {
+   "id": "py-250",
+   "phrase": "未雨绸缪",
+   "pinyin": "wei4 yu3 chou2 mou2",
+   "char": "缪",
+   "reading": "mou2",
+   "allReadings": "miu4、mou2",
+   "note": "「缪」是多音字，可读 miu4、mou2；在「未雨绸缪」中读 mou2，注意别读错。"
+  },
+  {
+   "id": "py-251",
+   "phrase": "彼倡此和",
+   "pinyin": "bi3 chang4 ci3 he4",
+   "char": "和",
+   "reading": "he4",
+   "allReadings": "he4、he2、huo4",
+   "note": "「和」是多音字，可读 he4、he2、huo4；在「彼倡此和」中读 he4，注意别读错。"
+  },
+  {
+   "id": "py-252",
+   "phrase": "安老怀少",
+   "pinyin": "an1 lao3 huai2 shao4",
+   "char": "老",
+   "reading": "lao3",
+   "allReadings": "lao3、lao2",
+   "note": "「老」是多音字，可读 lao3、lao2；在「安老怀少」中读 lao3，注意别读错。"
+  },
+  {
+   "id": "py-253",
+   "phrase": "朱云折槛",
+   "pinyin": "zhu1 yun2 she2 jian4",
+   "char": "折",
+   "reading": "she2",
+   "allReadings": "she2、zhe2",
+   "note": "「折」是多音字，可读 she2、zhe2；在「朱云折槛」中读 she2，注意别读错。"
+  },
+  {
+   "id": "py-254",
+   "phrase": "飞遁鸣高",
+   "pinyin": "fei1 dun4 ming2 kao1",
+   "char": "高",
+   "reading": "kao1",
+   "allReadings": "gao1、kao1",
+   "note": "「高」是多音字，可读 gao1、kao1；在「飞遁鸣高」中读 kao1，注意别读错。"
+  },
+  {
+   "id": "py-255",
+   "phrase": "寸铁在手",
+   "pinyin": "cun4 tie3 zai1 shou3",
+   "char": "在",
+   "reading": "zai1",
+   "allReadings": "zai4、zai1、zao4",
+   "note": "「在」是多音字，可读 zai4、zai1、zao4；在「寸铁在手」中读 zai1，注意别读错。"
+  },
+  {
+   "id": "py-256",
+   "phrase": "资深望重",
+   "pinyin": "zi1 sheng1 wang4 zhong4",
+   "char": "望",
+   "reading": "wang4",
+   "allReadings": "wang4、wang1",
+   "note": "「望」是多音字，可读 wang4、wang1；在「资深望重」中读 wang4，注意别读错。"
+  },
+  {
+   "id": "py-257",
+   "phrase": "薄物细故",
+   "pinyin": "bo2 wu4 xi4 gu4",
+   "char": "故",
+   "reading": "gu4",
+   "allReadings": "gu4、gu3",
+   "note": "「故」是多音字，可读 gu4、gu3；在「薄物细故」中读 gu4，注意别读错。"
+  },
+  {
+   "id": "py-258",
+   "phrase": "高高兴兴",
+   "pinyin": "gao1 gao1 xing4 xing1",
+   "char": "高",
+   "reading": "gao1",
+   "allReadings": "gao1、kao1",
+   "note": "「高」是多音字，可读 gao1、kao1；在「高高兴兴」中读 gao1，注意别读错。"
+  },
+  {
+   "id": "py-259",
+   "phrase": "安分守已",
+   "pinyin": "an1 fen4 shou3 ji3",
+   "char": "已",
+   "reading": "ji3",
+   "allReadings": "yi3、ji3",
+   "note": "「已」是多音字，可读 yi3、ji3；在「安分守已」中读 ji3，注意别读错。"
+  },
+  {
+   "id": "py-260",
+   "phrase": "东量西折",
+   "pinyin": "dong1 liang4 xi1 she2",
+   "char": "折",
+   "reading": "she2",
+   "allReadings": "she2、zhe2",
+   "note": "「折」是多音字，可读 she2、zhe2；在「东量西折」中读 she2，注意别读错。"
+  },
+  {
+   "id": "py-261",
+   "phrase": "游手好闲",
+   "pinyin": "you2 shou3 hao4 xian2",
+   "char": "游",
+   "reading": "you2",
+   "allReadings": "you2、you1",
+   "note": "「游」是多音字，可读 you2、you1；在「游手好闲」中读 you2，注意别读错。"
+  },
+  {
+   "id": "py-262",
+   "phrase": "驽马十舍",
+   "pinyin": "nu2 ma3 shi2 she4",
+   "char": "马",
+   "reading": "ma3",
+   "allReadings": "ma3、mei2",
+   "note": "「马」是多音字，可读 ma3、mei2；在「驽马十舍」中读 ma3，注意别读错。"
+  },
+  {
+   "id": "py-263",
+   "phrase": "所向披靡",
+   "pinyin": "suo3 xiang4 pi1 mi3",
+   "char": "靡",
+   "reading": "mi3",
+   "allReadings": "mi3、mi2",
+   "note": "「靡」是多音字，可读 mi3、mi2；在「所向披靡」中读 mi3，注意别读错。"
+  },
+  {
+   "id": "py-264",
+   "phrase": "嗒然若丧",
+   "pinyin": "ta4 ran2 ruo4 sang4",
+   "char": "丧",
+   "reading": "sang4",
+   "allReadings": "sang1、sang、sang4",
+   "note": "「丧」是多音字，可读 sang1、sang、sang4；在「嗒然若丧」中读 sang4，注意别读错。"
+  },
+  {
+   "id": "py-265",
+   "phrase": "衣锦还乡",
+   "pinyin": "yi4 jin3 huan2 xiang1",
+   "char": "衣",
+   "reading": "yi4",
+   "allReadings": "yi1、yi4",
+   "note": "「衣」是多音字，可读 yi1、yi4；在「衣锦还乡」中读 yi4，注意别读错。"
+  },
+  {
+   "id": "py-266",
+   "phrase": "窗明几净",
+   "pinyin": "chuang1 ming2 ji1 jing4",
+   "char": "几",
+   "reading": "ji1",
+   "allReadings": "ji1、ji3",
+   "note": "「几」是多音字，可读 ji1、ji3；在「窗明几净」中读 ji1，注意别读错。"
+  },
+  {
+   "id": "py-267",
+   "phrase": "明窗净几",
+   "pinyin": "ming2 chuang1 jing4 ji1",
+   "char": "几",
+   "reading": "ji1",
+   "allReadings": "ji1、ji3",
+   "note": "「几」是多音字，可读 ji1、ji3；在「明窗净几」中读 ji1，注意别读错。"
+  },
+  {
+   "id": "py-268",
+   "phrase": "前仆后继",
+   "pinyin": "qian2 pu1 hou4 ji4",
+   "char": "前",
+   "reading": "qian2",
+   "allReadings": "qian2、qiang2",
+   "note": "「前」是多音字，可读 qian2、qiang2；在「前仆后继」中读 qian2，注意别读错。"
+  },
+  {
+   "id": "py-269",
+   "phrase": "鞭约近里",
+   "pinyin": "bian1 yue1 jin1 li3",
+   "char": "约",
+   "reading": "yue1",
+   "allReadings": "yue1、yue4",
+   "note": "「约」是多音字，可读 yue1、yue4；在「鞭约近里」中读 yue1，注意别读错。"
+  },
+  {
+   "id": "py-270",
+   "phrase": "头出头没",
+   "pinyin": "tou2 chu1 tou2 mo4",
+   "char": "出",
+   "reading": "chu1",
+   "allReadings": "chu1、jian4",
+   "note": "「出」是多音字，可读 chu1、jian4；在「头出头没」中读 chu1，注意别读错。"
+  },
+  {
+   "id": "py-271",
+   "phrase": "匣里龙吟",
+   "pinyin": "xia2 li3 long2 yin1",
+   "char": "吟",
+   "reading": "yin1",
+   "allReadings": "yin1、yin2",
+   "note": "「吟」是多音字，可读 yin1、yin2；在「匣里龙吟」中读 yin1，注意别读错。"
+  },
+  {
+   "id": "py-272",
+   "phrase": "翻江倒海",
+   "pinyin": "fan1 jiang1 dao3 hai3",
+   "char": "江",
+   "reading": "jiang1",
+   "allReadings": "jiang1、jing1",
+   "note": "「江」是多音字，可读 jiang1、jing1；在「翻江倒海」中读 jiang1，注意别读错。"
+  },
+  {
+   "id": "py-273",
+   "phrase": "衣马轻肥",
+   "pinyin": "yi4 ma3 qing1 fei2",
+   "char": "马",
+   "reading": "ma3",
+   "allReadings": "ma3、mei2",
+   "note": "「马」是多音字，可读 ma3、mei2；在「衣马轻肥」中读 ma3，注意别读错。"
+  },
+  {
+   "id": "py-274",
+   "phrase": "烽火连年",
+   "pinyin": "feng1 huo4 lian2 nian2",
+   "char": "火",
+   "reading": "huo4",
+   "allReadings": "huo3、huo4",
+   "note": "「火」是多音字，可读 huo3、huo4；在「烽火连年」中读 huo4，注意别读错。"
+  },
+  {
+   "id": "py-275",
+   "phrase": "裙屐少年",
+   "pinyin": "qun2 ji1 shao4 nian2",
+   "char": "少",
+   "reading": "shao4",
+   "allReadings": "shao4、shao3",
+   "note": "「少」是多音字，可读 shao4、shao3；在「裙屐少年」中读 shao4，注意别读错。"
+  },
+  {
+   "id": "py-276",
+   "phrase": "入孝出弟",
+   "pinyin": "ru4 xiao4 chu1 ti4",
+   "char": "出",
+   "reading": "chu1",
+   "allReadings": "chu1、jian4",
+   "note": "「出」是多音字，可读 chu1、jian4；在「入孝出弟」中读 chu1，注意别读错。"
+  },
+  {
+   "id": "py-277",
+   "phrase": "望影揣情",
+   "pinyin": "wang4 ying3 chuai1 qing2",
+   "char": "望",
+   "reading": "wang4",
+   "allReadings": "wang4、wang1",
+   "note": "「望」是多音字，可读 wang4、wang1；在「望影揣情」中读 wang4，注意别读错。"
+  },
+  {
+   "id": "py-278",
+   "phrase": "断手续玉",
+   "pinyin": "duan1 shou3 xu4 yu4",
+   "char": "玉",
+   "reading": "yu4",
+   "allReadings": "yu4、yu3",
+   "note": "「玉」是多音字，可读 yu4、yu3；在「断手续玉」中读 yu4，注意别读错。"
+  },
+  {
+   "id": "py-279",
+   "phrase": "翩翩少年",
+   "pinyin": "pian1 pian1 shao4 nian2",
+   "char": "少",
+   "reading": "shao4",
+   "allReadings": "shao4、shao3",
+   "note": "「少」是多音字，可读 shao4、shao3；在「翩翩少年」中读 shao4，注意别读错。"
+  },
+  {
+   "id": "py-280",
+   "phrase": "朝前夕惕",
+   "pinyin": "zhao1 qiang2 xi1 ti4",
+   "char": "前",
+   "reading": "qiang2",
+   "allReadings": "qian2、qiang2",
+   "note": "「前」是多音字，可读 qian2、qiang2；在「朝前夕惕」中读 qiang2，注意别读错。"
+  },
+  {
+   "id": "py-281",
+   "phrase": "告老还乡",
+   "pinyin": "gao4 lao3 huan2 xiang1",
+   "char": "老",
+   "reading": "lao3",
+   "allReadings": "lao3、lao2",
+   "note": "「老」是多音字，可读 lao3、lao2；在「告老还乡」中读 lao3，注意别读错。"
+  },
+  {
+   "id": "py-282",
+   "phrase": "绵里薄材",
+   "pinyin": "mian2 li3 bo2 cai2",
+   "char": "薄",
+   "reading": "bo2",
+   "allReadings": "bo2、bao2、bu4",
+   "note": "「薄」是多音字，可读 bo2、bao2、bu4；在「绵里薄材」中读 bo2，注意别读错。"
+  },
+  {
+   "id": "py-283",
+   "phrase": "难兄难弟",
+   "pinyin": "nan4 xiong1 nan4 di4",
+   "char": "难",
+   "reading": "nan4",
+   "allReadings": "nan4、nan2、cai2",
+   "note": "「难」是多音字，可读 nan4、nan2、cai2；在「难兄难弟」中读 nan4，注意别读错。"
+  },
+  {
+   "id": "py-284",
+   "phrase": "清都紫微",
+   "pinyin": "qing1 dou1 zi3 wei1",
+   "char": "微",
+   "reading": "wei1",
+   "allReadings": "wei1、wei2",
+   "note": "「微」是多音字，可读 wei1、wei2；在「清都紫微」中读 wei1，注意别读错。"
+  },
+  {
+   "id": "py-285",
+   "phrase": "量入计出",
+   "pinyin": "liang4 ru4 ji4 chu1",
+   "char": "出",
+   "reading": "chu1",
+   "allReadings": "chu1、jian4",
+   "note": "「出」是多音字，可读 chu1、jian4；在「量入计出」中读 chu1，注意别读错。"
+  },
+  {
+   "id": "py-286",
+   "phrase": "曲里拐弯",
+   "pinyin": "qu1 li3 guan3 wan1",
+   "char": "曲",
+   "reading": "qu1",
+   "allReadings": "qu3、qu1",
+   "note": "「曲」是多音字，可读 qu3、qu1；在「曲里拐弯」中读 qu1，注意别读错。"
+  },
+  {
+   "id": "py-287",
+   "phrase": "别类分门",
+   "pinyin": "bie2 lei4 fen1 men2",
+   "char": "门",
+   "reading": "men2",
+   "allReadings": "men2、kou3、ge2",
+   "note": "「门」是多音字，可读 men2、kou3、ge2；在「别类分门」中读 men2，注意别读错。"
+  },
+  {
+   "id": "py-288",
+   "phrase": "闭门思愆",
+   "pinyin": "bi4 ge2 si1 qian1",
+   "char": "门",
+   "reading": "ge2",
+   "allReadings": "men2、kou3、ge2",
+   "note": "「门」是多音字，可读 men2、kou3、ge2；在「闭门思愆」中读 ge2，注意别读错。"
+  },
+  {
+   "id": "py-289",
+   "phrase": "男女老少",
+   "pinyin": "nan2 nv3 lao3 shao4",
+   "char": "老",
+   "reading": "lao3",
+   "allReadings": "lao3、lao2",
+   "note": "「老」是多音字，可读 lao3、lao2；在「男女老少」中读 lao3，注意别读错。"
+  },
+  {
+   "id": "py-290",
+   "phrase": "东抹西涂",
+   "pinyin": "dong1 mo4 xi1 tu2",
+   "char": "抹",
+   "reading": "mo4",
+   "allReadings": "mo4、mo3",
+   "note": "「抹」是多音字，可读 mo4、mo3；在「东抹西涂」中读 mo4，注意别读错。"
+  },
+  {
+   "id": "py-291",
+   "phrase": "惊喜欲狂",
+   "pinyin": "jing1 xi3 ruo4 kuang2",
+   "char": "欲",
+   "reading": "ruo4",
+   "allReadings": "yu4、ruo4",
+   "note": "「欲」是多音字，可读 yu4、ruo4；在「惊喜欲狂」中读 ruo4，注意别读错。"
+  },
+  {
+   "id": "py-292",
+   "phrase": "计深虑远",
+   "pinyin": "ji4 sheng1 lv4 yuan3",
+   "char": "远",
+   "reading": "yuan3",
+   "allReadings": "yuan3、yuan4",
+   "note": "「远」是多音字，可读 yuan3、yuan4；在「计深虑远」中读 yuan3，注意别读错。"
+  },
+  {
+   "id": "py-293",
+   "phrase": "广厦万间",
+   "pinyin": "guang3 sha4 wan4 jian1",
+   "char": "间",
+   "reading": "jian1",
+   "allReadings": "jian4、jian1",
+   "note": "「间」是多音字，可读 jian4、jian1；在「广厦万间」中读 jian1，注意别读错。"
+  },
+  {
+   "id": "py-294",
+   "phrase": "黄冠草服",
+   "pinyin": "huang2 guan4 cao3 fu2",
+   "char": "草",
+   "reading": "cao3",
+   "allReadings": "cao3、xue3",
+   "note": "「草」是多音字，可读 cao3、xue3；在「黄冠草服」中读 cao3，注意别读错。"
+  },
+  {
+   "id": "py-295",
+   "phrase": "屏声息气",
+   "pinyin": "bing3 sheng1 xi1 qi4",
+   "char": "气",
+   "reading": "qi4",
+   "allReadings": "qi4、yi4",
+   "note": "「气」是多音字，可读 qi4、yi4；在「屏声息气」中读 qi4，注意别读错。"
+  },
+  {
+   "id": "py-296",
+   "phrase": "急景凋年",
+   "pinyin": "ji2 ying3 diao1 nian2",
+   "char": "景",
+   "reading": "ying3",
+   "allReadings": "jing3、ying3",
+   "note": "「景」是多音字，可读 jing3、ying3；在「急景凋年」中读 ying3，注意别读错。"
+  },
+  {
+   "id": "py-297",
+   "phrase": "念兹在兹",
+   "pinyin": "nian4 zi1 zai4 zi1",
+   "char": "在",
+   "reading": "zai4",
+   "allReadings": "zai4、zai1、zao4",
+   "note": "「在」是多音字，可读 zai4、zai1、zao4；在「念兹在兹」中读 zai4，注意别读错。"
+  },
+  {
+   "id": "py-298",
+   "phrase": "鼓乐齐鸣",
+   "pinyin": "gu3 yue4 qi2 ming2",
+   "char": "乐",
+   "reading": "yue4",
+   "allReadings": "le4、yue4、yao4",
+   "note": "「乐」是多音字，可读 le4、yue4、yao4；在「鼓乐齐鸣」中读 yue4，注意别读错。"
+  },
+  {
+   "id": "py-299",
+   "phrase": "褎然居首",
+   "pinyin": "you4 ran2 ju2 shou3",
+   "char": "居",
+   "reading": "ju2",
+   "allReadings": "ju1、ju2",
+   "note": "「居」是多音字，可读 ju1、ju2；在「褎然居首」中读 ju2，注意别读错。"
+  },
+  {
+   "id": "py-300",
+   "phrase": "对薄公堂",
+   "pinyin": "dui4 bu4 gong1 tang2",
+   "char": "薄",
+   "reading": "bu4",
+   "allReadings": "bo2、bao2、bu4",
+   "note": "「薄」是多音字，可读 bo2、bao2、bu4；在「对薄公堂」中读 bu4，注意别读错。"
+  }
+ ],
+ "shapeCards": [
+  {
+   "id": "xj-001",
+   "title": "无·天",
+   "forms": [
+    "无",
+    "天"
+   ],
+   "structure": "无 = 一 + 尢；天 = 一 + 大（上下结构，共用「一」）",
+   "tip": "「无」和「天」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「大」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-002",
+   "title": "无·下",
+   "forms": [
+    "无",
+    "下"
+   ],
+   "structure": "无 = 一 + 尢；下 = 一 + 卜（上下结构，共用「一」）",
+   "tip": "「无」和「下」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「卜」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-003",
+   "title": "无·王",
+   "forms": [
+    "无",
+    "王"
+   ],
+   "structure": "无 = 一 + 尢；王 = 一 + 土（上下结构，共用「一」）",
+   "tip": "「无」和「王」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「土」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-004",
+   "title": "无·三",
+   "forms": [
+    "无",
+    "三"
+   ],
+   "structure": "无 = 一 + 尢；三 = 一 + 二（上下结构，共用「一」）",
+   "tip": "「无」和「三」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「二」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-005",
+   "title": "天·下",
+   "forms": [
+    "天",
+    "下"
+   ],
+   "structure": "天 = 一 + 大；下 = 一 + 卜（上下结构，共用「一」）",
+   "tip": "「天」和「下」都是上下结构，共用「一」这一部分，只差另一部件「大」与「卜」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-006",
+   "title": "无·百",
+   "forms": [
+    "无",
+    "百"
+   ],
+   "structure": "无 = 一 + 尢；百 = 一 + 白（上下结构，共用「一」）",
+   "tip": "「无」和「百」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「白」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-007",
+   "title": "无·二",
+   "forms": [
+    "无",
+    "二"
+   ],
+   "structure": "无 = 一 + 尢；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「无」和「二」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-008",
+   "title": "无·开",
+   "forms": [
+    "无",
+    "开"
+   ],
+   "structure": "无 = 一 + 尢；开 = 一 + 廾（上下结构，共用「一」）",
+   "tip": "「无」和「开」都是上下结构，共用「一」这一部分，只差另一部件「尢」与「廾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-009",
+   "title": "天·王",
+   "forms": [
+    "天",
+    "王"
+   ],
+   "structure": "天 = 一 + 大；王 = 一 + 土（上下结构，共用「一」）",
+   "tip": "「天」和「王」都是上下结构，共用「一」这一部分，只差另一部件「大」与「土」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-010",
+   "title": "天·三",
+   "forms": [
+    "天",
+    "三"
+   ],
+   "structure": "天 = 一 + 大；三 = 一 + 二（上下结构，共用「一」）",
+   "tip": "「天」和「三」都是上下结构，共用「一」这一部分，只差另一部件「大」与「二」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-011",
+   "title": "如·知",
+   "forms": [
+    "如",
+    "知"
+   ],
+   "structure": "如 = 口 + 女；知 = 口 + 矢（左右结构，共用「口」）",
+   "tip": "「如」和「知」都是左右结构，共用「口」这一部分，只差另一部件「女」与「矢」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-012",
+   "title": "天·百",
+   "forms": [
+    "天",
+    "百"
+   ],
+   "structure": "天 = 一 + 大；百 = 一 + 白（上下结构，共用「一」）",
+   "tip": "「天」和「百」都是上下结构，共用「一」这一部分，只差另一部件「大」与「白」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-013",
+   "title": "天·二",
+   "forms": [
+    "天",
+    "二"
+   ],
+   "structure": "天 = 一 + 大；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「天」和「二」都是上下结构，共用「一」这一部分，只差另一部件「大」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-014",
+   "title": "天·开",
+   "forms": [
+    "天",
+    "开"
+   ],
+   "structure": "天 = 一 + 大；开 = 一 + 廾（上下结构，共用「一」）",
+   "tip": "「天」和「开」都是上下结构，共用「一」这一部分，只差另一部件「大」与「廾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-015",
+   "title": "下·王",
+   "forms": [
+    "下",
+    "王"
+   ],
+   "structure": "下 = 一 + 卜；王 = 一 + 土（上下结构，共用「一」）",
+   "tip": "「下」和「王」都是上下结构，共用「一」这一部分，只差另一部件「卜」与「土」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-016",
+   "title": "云·去",
+   "forms": [
+    "云",
+    "去"
+   ],
+   "structure": "云 = 厶 + 二；去 = 厶 + 土（上下结构，共用「厶」）",
+   "tip": "「云」和「去」都是上下结构，共用「厶」这一部分，只差另一部件「二」与「土」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-017",
+   "title": "下·三",
+   "forms": [
+    "下",
+    "三"
+   ],
+   "structure": "下 = 一 + 卜；三 = 一 + 二（上下结构，共用「一」）",
+   "tip": "「下」和「三」都是上下结构，共用「一」这一部分，只差另一部件「卜」与「二」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-018",
+   "title": "何·使",
+   "forms": [
+    "何",
+    "使"
+   ],
+   "structure": "何 = 亻 + 可；使 = 亻 + 吏（左右结构，共用「亻」）",
+   "tip": "「何」和「使」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「吏」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-019",
+   "title": "时·明",
+   "forms": [
+    "时",
+    "明"
+   ],
+   "structure": "时 = 日 + 寸；明 = 日 + 月（左右结构，共用「日」）",
+   "tip": "「时」和「明」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「月」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-020",
+   "title": "何·作",
+   "forms": [
+    "何",
+    "作"
+   ],
+   "structure": "何 = 亻 + 可；作 = 亻 + 乍（左右结构，共用「亻」）",
+   "tip": "「何」和「作」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「乍」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-021",
+   "title": "何·河",
+   "forms": [
+    "何",
+    "河"
+   ],
+   "structure": "何 = 可 + 亻；河 = 可 + 氵（左右结构，共用「可」）",
+   "tip": "「何」和「河」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「氵」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-022",
+   "title": "天·类",
+   "forms": [
+    "天",
+    "类"
+   ],
+   "structure": "天 = 大 + 一；类 = 大 + 米（上下结构，共用「大」）",
+   "tip": "「天」和「类」都是上下结构，共用「大」这一部分，只差另一部件「一」与「米」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-023",
+   "title": "天·樊",
+   "forms": [
+    "天",
+    "樊"
+   ],
+   "structure": "天 = 大 + 一；樊 = 大 + 棥（上下结构，共用「大」）",
+   "tip": "「天」和「樊」都是上下结构，共用「大」这一部分，只差另一部件「一」与「棥」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-024",
+   "title": "何·似",
+   "forms": [
+    "何",
+    "似"
+   ],
+   "structure": "何 = 亻 + 可；似 = 亻 + 以（左右结构，共用「亻」）",
+   "tip": "「何」和「似」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「以」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-025",
+   "title": "天·夭",
+   "forms": [
+    "天",
+    "夭"
+   ],
+   "structure": "天 = 大 + 一；夭 = 大 + 丿（上下结构，共用「大」）",
+   "tip": "「天」和「夭」都是上下结构，共用「大」这一部分，只差另一部件「一」与「丿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-026",
+   "title": "天·尖",
+   "forms": [
+    "天",
+    "尖"
+   ],
+   "structure": "天 = 大 + 一；尖 = 大 + 小（上下结构，共用「大」）",
+   "tip": "「天」和「尖」都是上下结构，共用「大」这一部分，只差另一部件「一」与「小」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-027",
+   "title": "天·奕",
+   "forms": [
+    "天",
+    "奕"
+   ],
+   "structure": "天 = 大 + 一；奕 = 大 + 亦（上下结构，共用「大」）",
+   "tip": "「天」和「奕」都是上下结构，共用「大」这一部分，只差另一部件「一」与「亦」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-028",
+   "title": "天·奠",
+   "forms": [
+    "天",
+    "奠"
+   ],
+   "structure": "天 = 大 + 一；奠 = 大 + 酋（上下结构，共用「大」）",
+   "tip": "「天」和「奠」都是上下结构，共用「大」这一部分，只差另一部件「一」与「酋」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-029",
+   "title": "下·百",
+   "forms": [
+    "下",
+    "百"
+   ],
+   "structure": "下 = 一 + 卜；百 = 一 + 白（上下结构，共用「一」）",
+   "tip": "「下」和「百」都是上下结构，共用「一」这一部分，只差另一部件「卜」与「白」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-030",
+   "title": "何·信",
+   "forms": [
+    "何",
+    "信"
+   ],
+   "structure": "何 = 亻 + 可；信 = 亻 + 言（左右结构，共用「亻」）",
+   "tip": "「何」和「信」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「言」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-031",
+   "title": "何·倚",
+   "forms": [
+    "何",
+    "倚"
+   ],
+   "structure": "何 = 亻 + 可；倚 = 亻 + 奇（左右结构，共用「亻」）",
+   "tip": "「何」和「倚」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「奇」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-032",
+   "title": "何·依",
+   "forms": [
+    "何",
+    "依"
+   ],
+   "structure": "何 = 亻 + 可；依 = 亻 + 衣（左右结构，共用「亻」）",
+   "tip": "「何」和「依」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「衣」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-033",
+   "title": "何·但",
+   "forms": [
+    "何",
+    "但"
+   ],
+   "structure": "何 = 亻 + 可；但 = 亻 + 旦（左右结构，共用「亻」）",
+   "tip": "「何」和「但」都是左右结构，共用「亻」这一部分，只差另一部件「可」与「旦」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-034",
+   "title": "云·公",
+   "forms": [
+    "云",
+    "公"
+   ],
+   "structure": "云 = 厶 + 二；公 = 厶 + 八（上下结构，共用「厶」）",
+   "tip": "「云」和「公」都是上下结构，共用「厶」这一部分，只差另一部件「二」与「八」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-035",
+   "title": "花·落",
+   "forms": [
+    "花",
+    "落"
+   ],
+   "structure": "花 = 艹 + 化；落 = 艹 + 洛（上下结构，共用「艹」）",
+   "tip": "「花」和「落」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「洛」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-036",
+   "title": "如·好",
+   "forms": [
+    "如",
+    "好"
+   ],
+   "structure": "如 = 女 + 口；好 = 女 + 子（左右结构，共用「女」）",
+   "tip": "「如」和「好」都是左右结构，共用「女」这一部分，只差另一部件「口」与「子」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-037",
+   "title": "花·若",
+   "forms": [
+    "花",
+    "若"
+   ],
+   "structure": "花 = 艹 + 化；若 = 艹 + 右（上下结构，共用「艹」）",
+   "tip": "「花」和「若」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「右」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-038",
+   "title": "何·阿",
+   "forms": [
+    "何",
+    "阿"
+   ],
+   "structure": "何 = 可 + 亻；阿 = 可 + 阝（左右结构，共用「可」）",
+   "tip": "「何」和「阿」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「阝」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-039",
+   "title": "下·二",
+   "forms": [
+    "下",
+    "二"
+   ],
+   "structure": "下 = 一 + 卜；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「下」和「二」都是上下结构，共用「一」这一部分，只差另一部件「卜」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-040",
+   "title": "王·三",
+   "forms": [
+    "王",
+    "三"
+   ],
+   "structure": "王 = 一 + 土；三 = 一 + 二（上下结构，共用「一」）",
+   "tip": "「王」和「三」都是上下结构，共用「一」这一部分，只差另一部件「土」与「二」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-041",
+   "title": "相·树",
+   "forms": [
+    "相",
+    "树"
+   ],
+   "structure": "相 = 木 + 目；树 = 木 + 对（左右结构，共用「木」）",
+   "tip": "「相」和「树」都是左右结构，共用「木」这一部分，只差另一部件「目」与「对」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-042",
+   "title": "相·楼",
+   "forms": [
+    "相",
+    "楼"
+   ],
+   "structure": "相 = 木 + 目；楼 = 木 + 娄（左右结构，共用「木」）",
+   "tip": "「相」和「楼」都是左右结构，共用「木」这一部分，只差另一部件「目」与「娄」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-043",
+   "title": "兮·公",
+   "forms": [
+    "兮",
+    "公"
+   ],
+   "structure": "兮 = 八 + 丂；公 = 八 + 厶（上下结构，共用「八」）",
+   "tip": "「兮」和「公」都是上下结构，共用「八」这一部分，只差另一部件「丂」与「厶」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-044",
+   "title": "花·草",
+   "forms": [
+    "花",
+    "草"
+   ],
+   "structure": "花 = 艹 + 化；草 = 艹 + 早（上下结构，共用「艹」）",
+   "tip": "「花」和「草」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「早」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-045",
+   "title": "下·开",
+   "forms": [
+    "下",
+    "开"
+   ],
+   "structure": "下 = 一 + 卜；开 = 一 + 廾（上下结构，共用「一」）",
+   "tip": "「下」和「开」都是上下结构，共用「一」这一部分，只差另一部件「卜」与「廾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-046",
+   "title": "何·柯",
+   "forms": [
+    "何",
+    "柯"
+   ],
+   "structure": "何 = 可 + 亻；柯 = 可 + 木（左右结构，共用「可」）",
+   "tip": "「何」和「柯」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「木」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-047",
+   "title": "何·珂",
+   "forms": [
+    "何",
+    "珂"
+   ],
+   "structure": "何 = 可 + 亻；珂 = 可 + 王（左右结构，共用「可」）",
+   "tip": "「何」和「珂」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「王」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-048",
+   "title": "何·舸",
+   "forms": [
+    "何",
+    "舸"
+   ],
+   "structure": "何 = 可 + 亻；舸 = 可 + 舟（左右结构，共用「可」）",
+   "tip": "「何」和「舸」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「舟」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-049",
+   "title": "何·呵",
+   "forms": [
+    "何",
+    "呵"
+   ],
+   "structure": "何 = 可 + 亻；呵 = 可 + 口（左右结构，共用「可」）",
+   "tip": "「何」和「呵」都是左右结构，共用「可」这一部分，只差另一部件「亻」与「口」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-050",
+   "title": "如·和",
+   "forms": [
+    "如",
+    "和"
+   ],
+   "structure": "如 = 口 + 女；和 = 口 + 禾（左右结构，共用「口」）",
+   "tip": "「如」和「和」都是左右结构，共用「口」这一部分，只差另一部件「女」与「禾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-051",
+   "title": "相·泪",
+   "forms": [
+    "相",
+    "泪"
+   ],
+   "structure": "相 = 目 + 木；泪 = 目 + 氵（左右结构，共用「目」）",
+   "tip": "「相」和「泪」都是左右结构，共用「目」这一部分，只差另一部件「木」与「氵」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-052",
+   "title": "相·柳",
+   "forms": [
+    "相",
+    "柳"
+   ],
+   "structure": "相 = 木 + 目；柳 = 木 + 卯（左右结构，共用「木」）",
+   "tip": "「相」和「柳」都是左右结构，共用「木」这一部分，只差另一部件「目」与「卯」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-053",
+   "title": "如·始",
+   "forms": [
+    "如",
+    "始"
+   ],
+   "structure": "如 = 女 + 口；始 = 女 + 台（左右结构，共用「女」）",
+   "tip": "「如」和「始」都是左右结构，共用「女」这一部分，只差另一部件「口」与「台」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-054",
+   "title": "江·清",
+   "forms": [
+    "江",
+    "清"
+   ],
+   "structure": "江 = 氵 + 工；清 = 氵 + 青（左右结构，共用「氵」）",
+   "tip": "「江」和「清」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「青」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-055",
+   "title": "如·妇",
+   "forms": [
+    "如",
+    "妇"
+   ],
+   "structure": "如 = 女 + 口；妇 = 女 + 彐（左右结构，共用「女」）",
+   "tip": "「如」和「妇」都是左右结构，共用「女」这一部分，只差另一部件「口」与「彐」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-056",
+   "title": "花·莫",
+   "forms": [
+    "花",
+    "莫"
+   ],
+   "structure": "花 = 艹 + 化；莫 = 艹 + 旲（上下结构，共用「艹」）",
+   "tip": "「花」和「莫」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「旲」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-057",
+   "title": "时·对",
+   "forms": [
+    "时",
+    "对"
+   ],
+   "structure": "时 = 寸 + 日；对 = 寸 + 又（左右结构，共用「寸」）",
+   "tip": "「时」和「对」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-058",
+   "title": "去·公",
+   "forms": [
+    "去",
+    "公"
+   ],
+   "structure": "去 = 厶 + 土；公 = 厶 + 八（上下结构，共用「厶」）",
+   "tip": "「去」和「公」都是上下结构，共用「厶」这一部分，只差另一部件「土」与「八」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-059",
+   "title": "相·林",
+   "forms": [
+    "相",
+    "林"
+   ],
+   "structure": "相 = 木 + 目；林 = 木 + 木（左右结构，共用「木」）",
+   "tip": "「相」和「林」都是左右结构，共用「木」这一部分，只差另一部件「目」与「木」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-060",
+   "title": "时·晚",
+   "forms": [
+    "时",
+    "晚"
+   ],
+   "structure": "时 = 日 + 寸；晚 = 日 + 免（左右结构，共用「日」）",
+   "tip": "「时」和「晚」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「免」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-061",
+   "title": "如·奴",
+   "forms": [
+    "如",
+    "奴"
+   ],
+   "structure": "如 = 女 + 口；奴 = 女 + 又（左右结构，共用「女」）",
+   "tip": "「如」和「奴」都是左右结构，共用「女」这一部分，只差另一部件「口」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-062",
+   "title": "如·姓",
+   "forms": [
+    "如",
+    "姓"
+   ],
+   "structure": "如 = 女 + 口；姓 = 女 + 生（左右结构，共用「女」）",
+   "tip": "「如」和「姓」都是左右结构，共用「女」这一部分，只差另一部件「口」与「生」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-063",
+   "title": "相·枝",
+   "forms": [
+    "相",
+    "枝"
+   ],
+   "structure": "相 = 木 + 目；枝 = 木 + 支（左右结构，共用「木」）",
+   "tip": "「相」和「枝」都是左右结构，共用「木」这一部分，只差另一部件「目」与「支」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-064",
+   "title": "如·嫁",
+   "forms": [
+    "如",
+    "嫁"
+   ],
+   "structure": "如 = 女 + 口；嫁 = 女 + 家（左右结构，共用「女」）",
+   "tip": "「如」和「嫁」都是左右结构，共用「女」这一部分，只差另一部件「口」与「家」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-065",
+   "title": "如·加",
+   "forms": [
+    "如",
+    "加"
+   ],
+   "structure": "如 = 口 + 女；加 = 口 + 力（左右结构，共用「口」）",
+   "tip": "「如」和「加」都是左右结构，共用「口」这一部分，只差另一部件「女」与「力」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-066",
+   "title": "如·娇",
+   "forms": [
+    "如",
+    "娇"
+   ],
+   "structure": "如 = 女 + 口；娇 = 女 + 乔（左右结构，共用「女」）",
+   "tip": "「如」和「娇」都是左右结构，共用「女」这一部分，只差另一部件「口」与「乔」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-067",
+   "title": "相·桃",
+   "forms": [
+    "相",
+    "桃"
+   ],
+   "structure": "相 = 木 + 目；桃 = 木 + 兆（左右结构，共用「木」）",
+   "tip": "「相」和「桃」都是左右结构，共用「木」这一部分，只差另一部件「目」与「兆」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-068",
+   "title": "王·百",
+   "forms": [
+    "王",
+    "百"
+   ],
+   "structure": "王 = 一 + 土；百 = 一 + 白（上下结构，共用「一」）",
+   "tip": "「王」和「百」都是上下结构，共用「一」这一部分，只差另一部件「土」与「白」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-069",
+   "title": "相·松",
+   "forms": [
+    "相",
+    "松"
+   ],
+   "structure": "相 = 木 + 目；松 = 木 + 公（左右结构，共用「木」）",
+   "tip": "「相」和「松」都是左右结构，共用「木」这一部分，只差另一部件「目」与「公」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-070",
+   "title": "知·和",
+   "forms": [
+    "知",
+    "和"
+   ],
+   "structure": "知 = 口 + 矢；和 = 口 + 禾（左右结构，共用「口」）",
+   "tip": "「知」和「和」都是左右结构，共用「口」这一部分，只差另一部件「矢」与「禾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-071",
+   "title": "花·苦",
+   "forms": [
+    "花",
+    "苦"
+   ],
+   "structure": "花 = 艹 + 化；苦 = 艹 + 古（上下结构，共用「艹」）",
+   "tip": "「花」和「苦」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「古」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-072",
+   "title": "花·芳",
+   "forms": [
+    "花",
+    "芳"
+   ],
+   "structure": "花 = 艹 + 化；芳 = 艹 + 方（上下结构，共用「艹」）",
+   "tip": "「花」和「芳」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「方」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-073",
+   "title": "时·暗",
+   "forms": [
+    "时",
+    "暗"
+   ],
+   "structure": "时 = 日 + 寸；暗 = 日 + 音（左右结构，共用「日」）",
+   "tip": "「时」和「暗」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「音」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-074",
+   "title": "时·晓",
+   "forms": [
+    "时",
+    "晓"
+   ],
+   "structure": "时 = 日 + 寸；晓 = 日 + 尧（左右结构，共用「日」）",
+   "tip": "「时」和「晓」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「尧」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-075",
+   "title": "如·扣",
+   "forms": [
+    "如",
+    "扣"
+   ],
+   "structure": "如 = 口 + 女；扣 = 口 + 扌（左右结构，共用「口」）",
+   "tip": "「如」和「扣」都是左右结构，共用「口」这一部分，只差另一部件「女」与「扌」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-076",
+   "title": "江·酒",
+   "forms": [
+    "江",
+    "酒"
+   ],
+   "structure": "江 = 氵 + 工；酒 = 氵 + 酉（左右结构，共用「氵」）",
+   "tip": "「江」和「酒」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「酉」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-077",
+   "title": "江·深",
+   "forms": [
+    "江",
+    "深"
+   ],
+   "structure": "江 = 氵 + 工；深 = 氵 + 罙（左右结构，共用「氵」）",
+   "tip": "「江」和「深」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「罙」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-078",
+   "title": "兮·分",
+   "forms": [
+    "兮",
+    "分"
+   ],
+   "structure": "兮 = 八 + 丂；分 = 八 + 刀（上下结构，共用「八」）",
+   "tip": "「兮」和「分」都是上下结构，共用「八」这一部分，只差另一部件「丂」与「刀」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-079",
+   "title": "花·苍",
+   "forms": [
+    "花",
+    "苍"
+   ],
+   "structure": "花 = 艹 + 化；苍 = 艹 + 仓（上下结构，共用「艹」）",
+   "tip": "「花」和「苍」都是上下结构，共用「艹」这一部分，只差另一部件「化」与「仓」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-080",
+   "title": "三·百",
+   "forms": [
+    "三",
+    "百"
+   ],
+   "structure": "三 = 一 + 二；百 = 一 + 白（上下结构，共用「一」）",
+   "tip": "「三」和「百」都是上下结构，共用「一」这一部分，只差另一部件「二」与「白」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-081",
+   "title": "时·昨",
+   "forms": [
+    "时",
+    "昨"
+   ],
+   "structure": "时 = 日 + 寸；昨 = 日 + 乍（左右结构，共用「日」）",
+   "tip": "「时」和「昨」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「乍」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-082",
+   "title": "时·村",
+   "forms": [
+    "时",
+    "村"
+   ],
+   "structure": "时 = 寸 + 日；村 = 寸 + 木（左右结构，共用「寸」）",
+   "tip": "「时」和「村」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「木」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-083",
+   "title": "兮·火",
+   "forms": [
+    "兮",
+    "火"
+   ],
+   "structure": "兮 = 八 + 丂；火 = 八 + 人（上下结构，共用「八」）",
+   "tip": "「兮」和「火」都是上下结构，共用「八」这一部分，只差另一部件「丂」与「人」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-084",
+   "title": "时·映",
+   "forms": [
+    "时",
+    "映"
+   ],
+   "structure": "时 = 日 + 寸；映 = 日 + 央（左右结构，共用「日」）",
+   "tip": "「时」和「映」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「央」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-085",
+   "title": "时·暖",
+   "forms": [
+    "时",
+    "暖"
+   ],
+   "structure": "时 = 日 + 寸；暖 = 日 + 爰（左右结构，共用「日」）",
+   "tip": "「时」和「暖」都是左右结构，共用「日」这一部分，只差另一部件「寸」与「爰」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-086",
+   "title": "知·短",
+   "forms": [
+    "知",
+    "短"
+   ],
+   "structure": "知 = 矢 + 口；短 = 矢 + 豆（左右结构，共用「矢」）",
+   "tip": "「知」和「短」都是左右结构，共用「矢」这一部分，只差另一部件「口」与「豆」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-087",
+   "title": "时·封",
+   "forms": [
+    "时",
+    "封"
+   ],
+   "structure": "时 = 寸 + 日；封 = 寸 + 圭（左右结构，共用「寸」）",
+   "tip": "「时」和「封」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「圭」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-088",
+   "title": "兮·父",
+   "forms": [
+    "兮",
+    "父"
+   ],
+   "structure": "兮 = 八 + 丂；父 = 八 + 乂（上下结构，共用「八」）",
+   "tip": "「兮」和「父」都是上下结构，共用「八」这一部分，只差另一部件「丂」与「乂」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-089",
+   "title": "时·射",
+   "forms": [
+    "时",
+    "射"
+   ],
+   "structure": "时 = 寸 + 日；射 = 寸 + 身（左右结构，共用「寸」）",
+   "tip": "「时」和「射」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「身」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-090",
+   "title": "王·二",
+   "forms": [
+    "王",
+    "二"
+   ],
+   "structure": "王 = 一 + 土；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「王」和「二」都是上下结构，共用「一」这一部分，只差另一部件「土」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-091",
+   "title": "江·游",
+   "forms": [
+    "江",
+    "游"
+   ],
+   "structure": "江 = 氵 + 工；游 = 氵 + 斿（左右结构，共用「氵」）",
+   "tip": "「江」和「游」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「斿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-092",
+   "title": "知·加",
+   "forms": [
+    "知",
+    "加"
+   ],
+   "structure": "知 = 口 + 矢；加 = 口 + 力（左右结构，共用「口」）",
+   "tip": "「知」和「加」都是左右结构，共用「口」这一部分，只差另一部件「矢」与「力」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-093",
+   "title": "行·往",
+   "forms": [
+    "行",
+    "往"
+   ],
+   "structure": "行 = 彳 + 亍；往 = 彳 + 主（左右结构，共用「彳」）",
+   "tip": "「行」和「往」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「主」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-094",
+   "title": "江·汉",
+   "forms": [
+    "江",
+    "汉"
+   ],
+   "structure": "江 = 氵 + 工；汉 = 氵 + 又（左右结构，共用「氵」）",
+   "tip": "「江」和「汉」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-095",
+   "title": "云·县",
+   "forms": [
+    "云",
+    "县"
+   ],
+   "structure": "云 = 厶 + 二；县 = 厶 + 且（上下结构，共用「厶」）",
+   "tip": "「云」和「县」都是上下结构，共用「厶」这一部分，只差另一部件「二」与「且」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-096",
+   "title": "行·彼",
+   "forms": [
+    "行",
+    "彼"
+   ],
+   "structure": "行 = 彳 + 亍；彼 = 彳 + 皮（左右结构，共用「彳」）",
+   "tip": "「行」和「彼」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「皮」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-097",
+   "title": "落·若",
+   "forms": [
+    "落",
+    "若"
+   ],
+   "structure": "落 = 艹 + 洛；若 = 艹 + 右（上下结构，共用「艹」）",
+   "tip": "「落」和「若」都是上下结构，共用「艹」这一部分，只差另一部件「洛」与「右」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-098",
+   "title": "江·红",
+   "forms": [
+    "江",
+    "红"
+   ],
+   "structure": "江 = 工 + 氵；红 = 工 + 纟（左右结构，共用「工」）",
+   "tip": "「江」和「红」都是左右结构，共用「工」这一部分，只差另一部件「氵」与「纟」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-099",
+   "title": "吾·古",
+   "forms": [
+    "吾",
+    "古"
+   ],
+   "structure": "吾 = 口 + 五；古 = 口 + 十（上下结构，共用「口」）",
+   "tip": "「吾」和「古」都是上下结构，共用「口」这一部分，只差另一部件「五」与「十」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-100",
+   "title": "江·河",
+   "forms": [
+    "江",
+    "河"
+   ],
+   "structure": "江 = 氵 + 工；河 = 氵 + 可（左右结构，共用「氵」）",
+   "tip": "「江」和「河」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「可」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-101",
+   "title": "王·开",
+   "forms": [
+    "王",
+    "开"
+   ],
+   "structure": "王 = 一 + 土；开 = 一 + 廾（上下结构，共用「一」）",
+   "tip": "「王」和「开」都是上下结构，共用「一」这一部分，只差另一部件「土」与「廾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-102",
+   "title": "家·客",
+   "forms": [
+    "家",
+    "客"
+   ],
+   "structure": "家 = 宀 + 豕；客 = 宀 + 各（上下结构，共用「宀」）",
+   "tip": "「家」和「客」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「各」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-103",
+   "title": "时·付",
+   "forms": [
+    "时",
+    "付"
+   ],
+   "structure": "时 = 寸 + 日；付 = 寸 + 亻（左右结构，共用「寸」）",
+   "tip": "「时」和「付」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「亻」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-104",
+   "title": "清·酒",
+   "forms": [
+    "清",
+    "酒"
+   ],
+   "structure": "清 = 氵 + 青；酒 = 氵 + 酉（左右结构，共用「氵」）",
+   "tip": "「清」和「酒」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「酉」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-105",
+   "title": "云·么",
+   "forms": [
+    "云",
+    "么"
+   ],
+   "structure": "云 = 厶 + 二；么 = 厶 + 丿（上下结构，共用「厶」）",
+   "tip": "「云」和「么」都是上下结构，共用「厶」这一部分，只差另一部件「二」与「丿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-106",
+   "title": "知·扣",
+   "forms": [
+    "知",
+    "扣"
+   ],
+   "structure": "知 = 口 + 矢；扣 = 口 + 扌（左右结构，共用「口」）",
+   "tip": "「知」和「扣」都是左右结构，共用「口」这一部分，只差另一部件「矢」与「扌」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-107",
+   "title": "知·矫",
+   "forms": [
+    "知",
+    "矫"
+   ],
+   "structure": "知 = 矢 + 口；矫 = 矢 + 乔（左右结构，共用「矢」）",
+   "tip": "「知」和「矫」都是左右结构，共用「矢」这一部分，只差另一部件「口」与「乔」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-108",
+   "title": "知·雉",
+   "forms": [
+    "知",
+    "雉"
+   ],
+   "structure": "知 = 矢 + 口；雉 = 矢 + 隹（左右结构，共用「矢」）",
+   "tip": "「知」和「雉」都是左右结构，共用「矢」这一部分，只差另一部件「口」与「隹」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-109",
+   "title": "欲·歌",
+   "forms": [
+    "欲",
+    "歌"
+   ],
+   "structure": "欲 = 欠 + 谷；歌 = 欠 + 哥（左右结构，共用「欠」）",
+   "tip": "「欲」和「歌」都是左右结构，共用「欠」这一部分，只差另一部件「谷」与「哥」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-110",
+   "title": "清·深",
+   "forms": [
+    "清",
+    "深"
+   ],
+   "structure": "清 = 氵 + 青；深 = 氵 + 罙（左右结构，共用「氵」）",
+   "tip": "「清」和「深」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「罙」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-111",
+   "title": "知·矩",
+   "forms": [
+    "知",
+    "矩"
+   ],
+   "structure": "知 = 矢 + 口；矩 = 矢 + 巨（左右结构，共用「矢」）",
+   "tip": "「知」和「矩」都是左右结构，共用「矢」这一部分，只差另一部件「口」与「巨」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-112",
+   "title": "三·二",
+   "forms": [
+    "三",
+    "二"
+   ],
+   "structure": "三 = 一 + 二；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「三」和「二」都是上下结构，共用「一」这一部分，只差另一部件「二」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-113",
+   "title": "行·待",
+   "forms": [
+    "行",
+    "待"
+   ],
+   "structure": "行 = 彳 + 亍；待 = 彳 + 寺（左右结构，共用「彳」）",
+   "tip": "「行」和「待」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「寺」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-114",
+   "title": "则·别",
+   "forms": [
+    "则",
+    "别"
+   ],
+   "structure": "则 = 刂 + 贝；别 = 刂 + 另（左右结构，共用「刂」）",
+   "tip": "「则」和「别」都是左右结构，共用「刂」这一部分，只差另一部件「贝」与「另」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-115",
+   "title": "地·城",
+   "forms": [
+    "地",
+    "城"
+   ],
+   "structure": "地 = 土 + 也；城 = 土 + 成（左右结构，共用「土」）",
+   "tip": "「地」和「城」都是左右结构，共用「土」这一部分，只差另一部件「也」与「成」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-116",
+   "title": "时·衬",
+   "forms": [
+    "时",
+    "衬"
+   ],
+   "structure": "时 = 寸 + 日；衬 = 寸 + 衤（左右结构，共用「寸」）",
+   "tip": "「时」和「衬」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「衤」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-117",
+   "title": "时·讨",
+   "forms": [
+    "时",
+    "讨"
+   ],
+   "structure": "时 = 寸 + 日；讨 = 寸 + 讠（左右结构，共用「寸」）",
+   "tip": "「时」和「讨」都是左右结构，共用「寸」这一部分，只差另一部件「日」与「讠」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-118",
+   "title": "江·泪",
+   "forms": [
+    "江",
+    "泪"
+   ],
+   "structure": "江 = 氵 + 工；泪 = 氵 + 目（左右结构，共用「氵」）",
+   "tip": "「江」和「泪」都是左右结构，共用「氵」这一部分，只差另一部件「工」与「目」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-119",
+   "title": "行·征",
+   "forms": [
+    "行",
+    "征"
+   ],
+   "structure": "行 = 彳 + 亍；征 = 彳 + 正（左右结构，共用「彳」）",
+   "tip": "「行」和「征」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「正」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-120",
+   "title": "三·开",
+   "forms": [
+    "三",
+    "开"
+   ],
+   "structure": "三 = 一 + 二；开 = 一 + 廾（上下结构，共用「一」）",
+   "tip": "「三」和「开」都是上下结构，共用「一」这一部分，只差另一部件「二」与「廾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-121",
+   "title": "兮·号",
+   "forms": [
+    "兮",
+    "号"
+   ],
+   "structure": "兮 = 丂 + 八；号 = 丂 + 口（上下结构，共用「丂」）",
+   "tip": "「兮」和「号」都是上下结构，共用「丂」这一部分，只差另一部件「八」与「口」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-122",
+   "title": "思·愁",
+   "forms": [
+    "思",
+    "愁"
+   ],
+   "structure": "思 = 心 + 田；愁 = 心 + 秋（上下结构，共用「心」）",
+   "tip": "「思」和「愁」都是上下结构，共用「心」这一部分，只差另一部件「田」与「秋」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-123",
+   "title": "落·草",
+   "forms": [
+    "落",
+    "草"
+   ],
+   "structure": "落 = 艹 + 洛；草 = 艹 + 早（上下结构，共用「艹」）",
+   "tip": "「落」和「草」都是上下结构，共用「艹」这一部分，只差另一部件「洛」与「早」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-124",
+   "title": "家·安",
+   "forms": [
+    "家",
+    "安"
+   ],
+   "structure": "家 = 宀 + 豕；安 = 宀 + 女（上下结构，共用「宀」）",
+   "tip": "「家」和「安」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「女」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-125",
+   "title": "故·数",
+   "forms": [
+    "故",
+    "数"
+   ],
+   "structure": "故 = 攵 + 古；数 = 攵 + 娄（左右结构，共用「攵」）",
+   "tip": "「故」和「数」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「娄」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-126",
+   "title": "千·华",
+   "forms": [
+    "千",
+    "华"
+   ],
+   "structure": "千 = 十 + 丿；华 = 十 + 化（上下结构，共用「十」）",
+   "tip": "「千」和「华」都是上下结构，共用「十」这一部分，只差另一部件「丿」与「化」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-127",
+   "title": "兮·亏",
+   "forms": [
+    "兮",
+    "亏"
+   ],
+   "structure": "兮 = 丂 + 八；亏 = 丂 + 一（上下结构，共用「丂」）",
+   "tip": "「兮」和「亏」都是上下结构，共用「丂」这一部分，只差另一部件「八」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-128",
+   "title": "若·草",
+   "forms": [
+    "若",
+    "草"
+   ],
+   "structure": "若 = 艹 + 右；草 = 艹 + 早（上下结构，共用「艹」）",
+   "tip": "「若」和「草」都是上下结构，共用「艹」这一部分，只差另一部件「右」与「早」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-129",
+   "title": "行·徒",
+   "forms": [
+    "行",
+    "徒"
+   ],
+   "structure": "行 = 彳 + 亍；徒 = 彳 + 走（左右结构，共用「彳」）",
+   "tip": "「行」和「徒」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「走」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-130",
+   "title": "王·尘",
+   "forms": [
+    "王",
+    "尘"
+   ],
+   "structure": "王 = 土 + 一；尘 = 土 + 小（上下结构，共用「土」）",
+   "tip": "「王」和「尘」都是上下结构，共用「土」这一部分，只差另一部件「一」与「小」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-131",
+   "title": "清·游",
+   "forms": [
+    "清",
+    "游"
+   ],
+   "structure": "清 = 氵 + 青；游 = 氵 + 斿（左右结构，共用「氵」）",
+   "tip": "「清」和「游」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「斿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-132",
+   "title": "清·汉",
+   "forms": [
+    "清",
+    "汉"
+   ],
+   "structure": "清 = 氵 + 青；汉 = 氵 + 又（左右结构，共用「氵」）",
+   "tip": "「清」和「汉」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-133",
+   "title": "吾·名",
+   "forms": [
+    "吾",
+    "名"
+   ],
+   "structure": "吾 = 口 + 五；名 = 口 + 夕（上下结构，共用「口」）",
+   "tip": "「吾」和「名」都是上下结构，共用「口」这一部分，只差另一部件「五」与「夕」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-134",
+   "title": "思·意",
+   "forms": [
+    "思",
+    "意"
+   ],
+   "structure": "思 = 心 + 田；意 = 心 + 音（上下结构，共用「心」）",
+   "tip": "「思」和「意」都是上下结构，共用「心」这一部分，只差另一部件「田」与「音」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-135",
+   "title": "明·晚",
+   "forms": [
+    "明",
+    "晚"
+   ],
+   "structure": "明 = 日 + 月；晚 = 日 + 免（左右结构，共用「日」）",
+   "tip": "「明」和「晚」都是左右结构，共用「日」这一部分，只差另一部件「月」与「免」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-136",
+   "title": "行·徐",
+   "forms": [
+    "行",
+    "徐"
+   ],
+   "structure": "行 = 彳 + 亍；徐 = 彳 + 余（左右结构，共用「彳」）",
+   "tip": "「行」和「徐」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「余」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-137",
+   "title": "谁·难",
+   "forms": [
+    "谁",
+    "难"
+   ],
+   "structure": "谁 = 隹 + 讠；难 = 隹 + 又（左右结构，共用「隹」）",
+   "tip": "「谁」和「难」都是左右结构，共用「隹」这一部分，只差另一部件「讠」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-138",
+   "title": "清·河",
+   "forms": [
+    "清",
+    "河"
+   ],
+   "structure": "清 = 氵 + 青；河 = 氵 + 可（左右结构，共用「氵」）",
+   "tip": "「清」和「河」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「可」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-139",
+   "title": "明·期",
+   "forms": [
+    "明",
+    "期"
+   ],
+   "structure": "明 = 月 + 日；期 = 月 + 其（左右结构，共用「月」）",
+   "tip": "「明」和「期」都是左右结构，共用「月」这一部分，只差另一部件「日」与「其」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-140",
+   "title": "行·御",
+   "forms": [
+    "行",
+    "御"
+   ],
+   "structure": "行 = 彳 + 亍；御 = 彳 + 卸（左右结构，共用「彳」）",
+   "tip": "「行」和「御」都是左右结构，共用「彳」这一部分，只差另一部件「亍」与「卸」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-141",
+   "title": "欲·吹",
+   "forms": [
+    "欲",
+    "吹"
+   ],
+   "structure": "欲 = 欠 + 谷；吹 = 欠 + 口（左右结构，共用「欠」）",
+   "tip": "「欲」和「吹」都是左右结构，共用「欠」这一部分，只差另一部件「谷」与「口」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-142",
+   "title": "明·阴",
+   "forms": [
+    "明",
+    "阴"
+   ],
+   "structure": "明 = 月 + 日；阴 = 月 + 阝（左右结构，共用「月」）",
+   "tip": "「明」和「阴」都是左右结构，共用「月」这一部分，只差另一部件「日」与「阝」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-143",
+   "title": "则·到",
+   "forms": [
+    "则",
+    "到"
+   ],
+   "structure": "则 = 刂 + 贝；到 = 刂 + 至（左右结构，共用「刂」）",
+   "tip": "「则」和「到」都是左右结构，共用「刂」这一部分，只差另一部件「贝」与「至」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-144",
+   "title": "王·圣",
+   "forms": [
+    "王",
+    "圣"
+   ],
+   "structure": "王 = 土 + 一；圣 = 土 + 又（上下结构，共用「土」）",
+   "tip": "「王」和「圣」都是上下结构，共用「土」这一部分，只差另一部件「一」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-145",
+   "title": "酒·深",
+   "forms": [
+    "酒",
+    "深"
+   ],
+   "structure": "酒 = 氵 + 酉；深 = 氵 + 罙（左右结构，共用「氵」）",
+   "tip": "「酒」和「深」都是左右结构，共用「氵」这一部分，只差另一部件「酉」与「罙」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-146",
+   "title": "明·暗",
+   "forms": [
+    "明",
+    "暗"
+   ],
+   "structure": "明 = 日 + 月；暗 = 日 + 音（左右结构，共用「日」）",
+   "tip": "「明」和「暗」都是左右结构，共用「日」这一部分，只差另一部件「月」与「音」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-147",
+   "title": "清·泪",
+   "forms": [
+    "清",
+    "泪"
+   ],
+   "structure": "清 = 氵 + 青；泪 = 氵 + 目（左右结构，共用「氵」）",
+   "tip": "「清」和「泪」都是左右结构，共用「氵」这一部分，只差另一部件「青」与「目」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-148",
+   "title": "吾·台",
+   "forms": [
+    "吾",
+    "台"
+   ],
+   "structure": "吾 = 口 + 五；台 = 口 + 厶（上下结构，共用「口」）",
+   "tip": "「吾」和「台」都是上下结构，共用「口」这一部分，只差另一部件「五」与「厶」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-149",
+   "title": "明·晓",
+   "forms": [
+    "明",
+    "晓"
+   ],
+   "structure": "明 = 日 + 月；晓 = 日 + 尧（左右结构，共用「日」）",
+   "tip": "「明」和「晓」都是左右结构，共用「日」这一部分，只差另一部件「月」与「尧」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-150",
+   "title": "落·莫",
+   "forms": [
+    "落",
+    "莫"
+   ],
+   "structure": "落 = 艹 + 洛；莫 = 艹 + 旲（上下结构，共用「艹」）",
+   "tip": "「落」和「莫」都是上下结构，共用「艹」这一部分，只差另一部件「洛」与「旲」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-151",
+   "title": "欲·饮",
+   "forms": [
+    "欲",
+    "饮"
+   ],
+   "structure": "欲 = 欠 + 谷；饮 = 欠 + 饣（左右结构，共用「欠」）",
+   "tip": "「欲」和「饮」都是左右结构，共用「欠」这一部分，只差另一部件「谷」与「饣」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-152",
+   "title": "家·宫",
+   "forms": [
+    "家",
+    "宫"
+   ],
+   "structure": "家 = 宀 + 豕；宫 = 宀 + 吕（上下结构，共用「宀」）",
+   "tip": "「家」和「宫」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「吕」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-153",
+   "title": "百·皆",
+   "forms": [
+    "百",
+    "皆"
+   ],
+   "structure": "百 = 白 + 一；皆 = 白 + 比（上下结构，共用「白」）",
+   "tip": "「百」和「皆」都是上下结构，共用「白」这一部分，只差另一部件「一」与「比」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-154",
+   "title": "千·早",
+   "forms": [
+    "千",
+    "早"
+   ],
+   "structure": "千 = 十 + 丿；早 = 十 + 日（上下结构，共用「十」）",
+   "tip": "「千」和「早」都是上下结构，共用「十」这一部分，只差另一部件「丿」与「日」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-155",
+   "title": "欲·欢",
+   "forms": [
+    "欲",
+    "欢"
+   ],
+   "structure": "欲 = 欠 + 谷；欢 = 欠 + 又（左右结构，共用「欠」）",
+   "tip": "「欲」和「欢」都是左右结构，共用「欠」这一部分，只差另一部件「谷」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-156",
+   "title": "故·教",
+   "forms": [
+    "故",
+    "教"
+   ],
+   "structure": "故 = 攵 + 古；教 = 攵 + 孝（左右结构，共用「攵」）",
+   "tip": "「故」和「教」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「孝」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-157",
+   "title": "去·走",
+   "forms": [
+    "去",
+    "走"
+   ],
+   "structure": "去 = 土 + 厶；走 = 土 + 龰（上下结构，共用「土」）",
+   "tip": "「去」和「走」都是上下结构，共用「土」这一部分，只差另一部件「厶」与「龰」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-158",
+   "title": "若·莫",
+   "forms": [
+    "若",
+    "莫"
+   ],
+   "structure": "若 = 艹 + 右；莫 = 艹 + 旲（上下结构，共用「艹」）",
+   "tip": "「若」和「莫」都是上下结构，共用「艹」这一部分，只差另一部件「右」与「旲」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-159",
+   "title": "愁·意",
+   "forms": [
+    "愁",
+    "意"
+   ],
+   "structure": "愁 = 心 + 秋；意 = 心 + 音（上下结构，共用「心」）",
+   "tip": "「愁」和「意」都是上下结构，共用「心」这一部分，只差另一部件「秋」与「音」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-160",
+   "title": "谁·谓",
+   "forms": [
+    "谁",
+    "谓"
+   ],
+   "structure": "谁 = 讠 + 隹；谓 = 讠 + 胃（左右结构，共用「讠」）",
+   "tip": "「谁」和「谓」都是左右结构，共用「讠」这一部分，只差另一部件「隹」与「胃」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-161",
+   "title": "多·梦",
+   "forms": [
+    "多",
+    "梦"
+   ],
+   "structure": "多 = 夕 + 夕；梦 = 夕 + 林（上下结构，共用「夕」）",
+   "tip": "「多」和「梦」都是上下结构，共用「夕」这一部分，只差另一部件「夕」与「林」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-162",
+   "title": "秋·和",
+   "forms": [
+    "秋",
+    "和"
+   ],
+   "structure": "秋 = 禾 + 火；和 = 禾 + 口（左右结构，共用「禾」）",
+   "tip": "「秋」和「和」都是左右结构，共用「禾」这一部分，只差另一部件「火」与「口」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-163",
+   "title": "去·县",
+   "forms": [
+    "去",
+    "县"
+   ],
+   "structure": "去 = 厶 + 土；县 = 厶 + 且（上下结构，共用「厶」）",
+   "tip": "「去」和「县」都是上下结构，共用「厶」这一部分，只差另一部件「土」与「且」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-164",
+   "title": "故·收",
+   "forms": [
+    "故",
+    "收"
+   ],
+   "structure": "故 = 攵 + 古；收 = 攵 + 丩（左右结构，共用「攵」）",
+   "tip": "「故」和「收」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「丩」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-165",
+   "title": "王·壁",
+   "forms": [
+    "王",
+    "壁"
+   ],
+   "structure": "王 = 土 + 一；壁 = 土 + 辟（上下结构，共用「土」）",
+   "tip": "「王」和「壁」都是上下结构，共用「土」这一部分，只差另一部件「一」与「辟」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-166",
+   "title": "酒·游",
+   "forms": [
+    "酒",
+    "游"
+   ],
+   "structure": "酒 = 氵 + 酉；游 = 氵 + 斿（左右结构，共用「氵」）",
+   "tip": "「酒」和「游」都是左右结构，共用「氵」这一部分，只差另一部件「酉」与「斿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-167",
+   "title": "明·昨",
+   "forms": [
+    "明",
+    "昨"
+   ],
+   "structure": "明 = 日 + 月；昨 = 日 + 乍（左右结构，共用「日」）",
+   "tip": "「明」和「昨」都是左右结构，共用「日」这一部分，只差另一部件「月」与「乍」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-168",
+   "title": "酒·汉",
+   "forms": [
+    "酒",
+    "汉"
+   ],
+   "structure": "酒 = 氵 + 酉；汉 = 氵 + 又（左右结构，共用「氵」）",
+   "tip": "「酒」和「汉」都是左右结构，共用「氵」这一部分，只差另一部件「酉」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-169",
+   "title": "独·犹",
+   "forms": [
+    "独",
+    "犹"
+   ],
+   "structure": "独 = 犭 + 虫；犹 = 犭 + 尤（左右结构，共用「犭」）",
+   "tip": "「独」和「犹」都是左右结构，共用「犭」这一部分，只差另一部件「虫」与「尤」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-170",
+   "title": "故·攻",
+   "forms": [
+    "故",
+    "攻"
+   ],
+   "structure": "故 = 攵 + 古；攻 = 攵 + 工（左右结构，共用「攵」）",
+   "tip": "「故」和「攻」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「工」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-171",
+   "title": "明·映",
+   "forms": [
+    "明",
+    "映"
+   ],
+   "structure": "明 = 日 + 月；映 = 日 + 央（左右结构，共用「日」）",
+   "tip": "「明」和「映」都是左右结构，共用「日」这一部分，只差另一部件「月」与「央」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-172",
+   "title": "明·暖",
+   "forms": [
+    "明",
+    "暖"
+   ],
+   "structure": "明 = 日 + 月；暖 = 日 + 爰（左右结构，共用「日」）",
+   "tip": "「明」和「暖」都是左右结构，共用「日」这一部分，只差另一部件「月」与「爰」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-173",
+   "title": "则·利",
+   "forms": [
+    "则",
+    "利"
+   ],
+   "structure": "则 = 刂 + 贝；利 = 刂 + 禾（左右结构，共用「刂」）",
+   "tip": "「则」和「利」都是左右结构，共用「刂」这一部分，只差另一部件「贝」与「禾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-174",
+   "title": "家·守",
+   "forms": [
+    "家",
+    "守"
+   ],
+   "structure": "家 = 宀 + 豕；守 = 宀 + 寸（上下结构，共用「宀」）",
+   "tip": "「家」和「守」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「寸」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-175",
+   "title": "王·坠",
+   "forms": [
+    "王",
+    "坠"
+   ],
+   "structure": "王 = 土 + 一；坠 = 土 + 队（上下结构，共用「土」）",
+   "tip": "「王」和「坠」都是上下结构，共用「土」这一部分，只差另一部件「一」与「队」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-176",
+   "title": "深·游",
+   "forms": [
+    "深",
+    "游"
+   ],
+   "structure": "深 = 氵 + 罙；游 = 氵 + 斿（左右结构，共用「氵」）",
+   "tip": "「深」和「游」都是左右结构，共用「氵」这一部分，只差另一部件「罙」与「斿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-177",
+   "title": "深·汉",
+   "forms": [
+    "深",
+    "汉"
+   ],
+   "structure": "深 = 氵 + 罙；汉 = 氵 + 又（左右结构，共用「氵」）",
+   "tip": "「深」和「汉」都是左右结构，共用「氵」这一部分，只差另一部件「罙」与「又」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-178",
+   "title": "秋·利",
+   "forms": [
+    "秋",
+    "利"
+   ],
+   "structure": "秋 = 禾 + 火；利 = 禾 + 刂（左右结构，共用「禾」）",
+   "tip": "「秋」和「利」都是左右结构，共用「禾」这一部分，只差另一部件「火」与「刂」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-179",
+   "title": "吾·各",
+   "forms": [
+    "吾",
+    "各"
+   ],
+   "structure": "吾 = 口 + 五；各 = 口 + 夂（上下结构，共用「口」）",
+   "tip": "「吾」和「各」都是上下结构，共用「口」这一部分，只差另一部件「五」与「夂」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-180",
+   "title": "谁·语",
+   "forms": [
+    "谁",
+    "语"
+   ],
+   "structure": "谁 = 讠 + 隹；语 = 讠 + 吾（左右结构，共用「讠」）",
+   "tip": "「谁」和「语」都是左右结构，共用「讠」这一部分，只差另一部件「隹」与「吾」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-181",
+   "title": "百·二",
+   "forms": [
+    "百",
+    "二"
+   ],
+   "structure": "百 = 一 + 白；二 = 一 + 一（上下结构，共用「一」）",
+   "tip": "「百」和「二」都是上下结构，共用「一」这一部分，只差另一部件「白」与「一」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-182",
+   "title": "故·改",
+   "forms": [
+    "故",
+    "改"
+   ],
+   "structure": "故 = 攵 + 古；改 = 攵 + 己（左右结构，共用「攵」）",
+   "tip": "「故」和「改」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「己」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-183",
+   "title": "故·敌",
+   "forms": [
+    "故",
+    "敌"
+   ],
+   "structure": "故 = 攵 + 古；敌 = 攵 + 舌（左右结构，共用「攵」）",
+   "tip": "「故」和「敌」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「舌」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-184",
+   "title": "去·么",
+   "forms": [
+    "去",
+    "么"
+   ],
+   "structure": "去 = 厶 + 土；么 = 厶 + 丿（上下结构，共用「厶」）",
+   "tip": "「去」和「么」都是上下结构，共用「厶」这一部分，只差另一部件「土」与「丿」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-185",
+   "title": "故·放",
+   "forms": [
+    "故",
+    "放"
+   ],
+   "structure": "故 = 攵 + 古；放 = 攵 + 方（左右结构，共用「攵」）",
+   "tip": "「故」和「放」都是左右结构，共用「攵」这一部分，只差另一部件「古」与「方」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-186",
+   "title": "酒·河",
+   "forms": [
+    "酒",
+    "河"
+   ],
+   "structure": "酒 = 氵 + 酉；河 = 氵 + 可（左右结构，共用「氵」）",
+   "tip": "「酒」和「河」都是左右结构，共用「氵」这一部分，只差另一部件「酉」与「可」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-187",
+   "title": "千·系",
+   "forms": [
+    "千",
+    "系"
+   ],
+   "structure": "千 = 丿 + 十；系 = 丿 + 糸（上下结构，共用「丿」）",
+   "tip": "「千」和「系」都是上下结构，共用「丿」这一部分，只差另一部件「十」与「糸」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-188",
+   "title": "树·楼",
+   "forms": [
+    "树",
+    "楼"
+   ],
+   "structure": "树 = 木 + 对；楼 = 木 + 娄（左右结构，共用「木」）",
+   "tip": "「树」和「楼」都是左右结构，共用「木」这一部分，只差另一部件「对」与「娄」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-189",
+   "title": "家·宜",
+   "forms": [
+    "家",
+    "宜"
+   ],
+   "structure": "家 = 宀 + 豕；宜 = 宀 + 且（上下结构，共用「宀」）",
+   "tip": "「家」和「宜」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「且」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-190",
+   "title": "家·寄",
+   "forms": [
+    "家",
+    "寄"
+   ],
+   "structure": "家 = 宀 + 豕；寄 = 宀 + 奇（上下结构，共用「宀」）",
+   "tip": "「家」和「寄」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「奇」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-191",
+   "title": "草·莫",
+   "forms": [
+    "草",
+    "莫"
+   ],
+   "structure": "草 = 艹 + 早；莫 = 艹 + 旲（上下结构，共用「艹」）",
+   "tip": "「草」和「莫」都是上下结构，共用「艹」这一部分，只差另一部件「早」与「旲」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-192",
+   "title": "矣·台",
+   "forms": [
+    "矣",
+    "台"
+   ],
+   "structure": "矣 = 厶 + 矢；台 = 厶 + 口（上下结构，共用「厶」）",
+   "tip": "「矣」和「台」都是上下结构，共用「厶」这一部分，只差另一部件「矢」与「口」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-193",
+   "title": "千·毕",
+   "forms": [
+    "千",
+    "毕"
+   ],
+   "structure": "千 = 十 + 丿；毕 = 十 + 比（上下结构，共用「十」）",
+   "tip": "「千」和「毕」都是上下结构，共用「十」这一部分，只差另一部件「丿」与「比」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-194",
+   "title": "吾·喜",
+   "forms": [
+    "吾",
+    "喜"
+   ],
+   "structure": "吾 = 口 + 五；喜 = 口 + 壴（上下结构，共用「口」）",
+   "tip": "「吾」和「喜」都是上下结构，共用「口」这一部分，只差另一部件「五」与「壴」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-195",
+   "title": "王·垒",
+   "forms": [
+    "王",
+    "垒"
+   ],
+   "structure": "王 = 土 + 一；垒 = 土 + 厽（上下结构，共用「土」）",
+   "tip": "「王」和「垒」都是上下结构，共用「土」这一部分，只差另一部件「一」与「厽」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-196",
+   "title": "家·寂",
+   "forms": [
+    "家",
+    "寂"
+   ],
+   "structure": "家 = 宀 + 豕；寂 = 宀 + 叔（上下结构，共用「宀」）",
+   "tip": "「家」和「寂」都是上下结构，共用「宀」这一部分，只差另一部件「豕」与「叔」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-197",
+   "title": "落·苦",
+   "forms": [
+    "落",
+    "苦"
+   ],
+   "structure": "落 = 艹 + 洛；苦 = 艹 + 古（上下结构，共用「艹」）",
+   "tip": "「落」和「苦」都是上下结构，共用「艹」这一部分，只差另一部件「洛」与「古」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-198",
+   "title": "深·河",
+   "forms": [
+    "深",
+    "河"
+   ],
+   "structure": "深 = 氵 + 罙；河 = 氵 + 可（左右结构，共用「氵」）",
+   "tip": "「深」和「河」都是左右结构，共用「氵」这一部分，只差另一部件「罙」与「可」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-199",
+   "title": "落·芳",
+   "forms": [
+    "落",
+    "芳"
+   ],
+   "structure": "落 = 艹 + 洛；芳 = 艹 + 方（上下结构，共用「艹」）",
+   "tip": "「落」和「芳」都是上下结构，共用「艹」这一部分，只差另一部件「洛」与「方」，看清部件再下笔。"
+  },
+  {
+   "id": "xj-200",
+   "title": "王·堕",
+   "forms": [
+    "王",
+    "堕"
+   ],
+   "structure": "王 = 土 + 一；堕 = 土 + 陏（上下结构，共用「土」）",
+   "tip": "「王」和「堕」都是上下结构，共用「土」这一部分，只差另一部件「一」与「陏」，看清部件再下笔。"
+  }
+ ]
+}

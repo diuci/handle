@@ -25,6 +25,22 @@ import { t } from '~/i18n'
     </a>
     <a
       square-btn mx2 flex-gap-1
+      href="https://handle.diuci.com/cards/"
+      target="_blank"
+    >
+      <div i-carbon-book />
+      字词卡
+    </a>
+    <a
+      square-btn mx2 flex-gap-1
+      href="https://handle.diuci.com/packs/"
+      target="_blank"
+    >
+      <div i-carbon-categories />
+      主题词包
+    </a>
+    <a
+      square-btn mx2 flex-gap-1
       href="mailto:hi@diuci.com"
     >
       <div i-carbon-email />

@@ -2,12 +2,12 @@
   "contentVersion": "2026.10.03",
   "frozen": {
     "wuyan": {
-      "count": 226,
-      "sha256": "a2e22e34a45dfdf4e1f523cd0bef3db280b623b7788222ed7d0154efac571f84"
+      "count": 322,
+      "sha256": "64efd3032f9d9453cae4d65a2cb61799e38a6b0445d06a12835f9b3f47f333d8"
     },
     "qiyan": {
-      "count": 418,
-      "sha256": "45edd7fb71ee4a8bdf5063a6f5ce2c848753d465ef98536009a17fc71c03db28"
+      "count": 484,
+      "sha256": "8cff9a90b646823568fd719c945e07056ff381b0fb6aa0e6a9ceeb5bd6ad8016"
     }
   },
   "wuyan": [
@@ -1140,6 +1140,486 @@
       "word": "明月来相照",
       "source": "唐·王维《竹里馆》",
       "poemId": "zhuliguan"
+    },
+    {
+      "word": "三年羁旅客",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "今日又南冠",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "无限山河泪",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "谁言天地宽",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "已知泉路近",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "欲别故乡难",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "毅魄归来日",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "灵旗空际看",
+      "source": "明·夏完淳《别云间》",
+      "poemId": "bieyunjian"
+    },
+    {
+      "word": "渡远荆门外",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "来从楚国游",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "山随平野尽",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "江入大荒流",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "月下飞天镜",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "云生结海楼",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "仍怜故乡水",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "万里送行舟",
+      "source": "唐·李白《渡荆门送别》",
+      "poemId": "dujingmensongbie"
+    },
+    {
+      "word": "方宅十余亩",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "草屋八九间",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "榆柳荫后檐",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "桃李罗堂前",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "暧暧远人村",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "依依墟里烟",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "狗吠深巷中",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "鸡鸣桑树颠",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "户庭无尘杂",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "虚室有余闲",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "久在樊笼里",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "复得返自然",
+      "source": "晋·陶潜《归园田居》",
+      "poemId": "guiyuantianju"
+    },
+    {
+      "word": "八方各异气",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "千里殊风雨",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "剧哉边海民",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "寄身于草野",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "妻子象禽兽",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "行止依林阻",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "柴门何萧条",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "狐兔翔我宇",
+      "source": "汉·曹植《梁甫行》",
+      "poemId": "liangfuxing"
+    },
+    {
+      "word": "梅花南北路",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "风雨湿征衣",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "出岭同谁出",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "归乡如此归",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "山河千古在",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "城郭一时非",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "饿死真吾志",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "梦中行采薇",
+      "source": "宋·文天祥《南安军》",
+      "poemId": "nananjun"
+    },
+    {
+      "word": "晨起动征铎",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "客行悲故乡",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "鸡声茅店月",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "人迹板桥霜",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "槲叶落山路",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "枳花明驿墙",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "因思杜陵梦",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "凫雁满回塘",
+      "source": "唐·温庭筠《商山早行》",
+      "poemId": "shangshanxiaoxing"
+    },
+    {
+      "word": "青山横北郭",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "白水绕东城",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "此地一为别",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "孤蓬万里征",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "浮云游子意",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "落日故人情",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "挥手自兹去",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "萧萧班马鸣",
+      "source": "唐·李白《送友人》",
+      "poemId": "songyouren"
+    },
+    {
+      "word": "清晨入古寺",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "初日照高林",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "曲径通幽处",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "禅房花木深",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "山光悦鸟性",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "潭影空人心",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "万籁此都寂",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "但余钟磬音",
+      "source": "唐·常建《题破山寺后禅院》",
+      "poemId": "tiboshansihouzhenyuan"
+    },
+    {
+      "word": "八月湖水平",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "涵虚混太清",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "气蒸云梦泽",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "波撼岳阳城",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "欲济无舟楫",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "端居耻圣明",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "坐观垂钓者",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "徒有羡鱼情",
+      "source": "唐·孟浩然《望洞庭湖赠张丞相》",
+      "poemId": "wangdongtinghuzengzhangchengxiang"
+    },
+    {
+      "word": "强欲登高去",
+      "source": "唐·岑参《行军九日思长安故园》",
+      "poemId": "xingjunjiuri"
+    },
+    {
+      "word": "无人送酒来",
+      "source": "唐·岑参《行军九日思长安故园》",
+      "poemId": "xingjunjiuri"
+    },
+    {
+      "word": "遥怜故园菊",
+      "source": "唐·岑参《行军九日思长安故园》",
+      "poemId": "xingjunjiuri"
+    },
+    {
+      "word": "应傍战场开",
+      "source": "唐·岑参《行军九日思长安故园》",
+      "poemId": "xingjunjiuri"
+    },
+    {
+      "word": "戍鼓断人行",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "边秋一雁声",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "露从今夜白",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "月是故乡明",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "有弟皆分散",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "无家问死生",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "寄书长不达",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "况乃未休兵",
+      "source": "唐·杜甫《月夜忆舍弟》",
+      "poemId": "yueyeyisheidi"
+    },
+    {
+      "word": "亭亭山上松",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "瑟瑟谷中风",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "风声一何盛",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "松枝一何劲",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "冰霜正惨凄",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "终岁常端正",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "岂不罹凝寒",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
+    },
+    {
+      "word": "松柏有本性",
+      "source": "汉·刘桢《赠从弟》",
+      "poemId": "zengcongdi"
     }
   ],
   "qiyan": [
@@ -3232,6 +3712,336 @@
       "word": "彩丝穿取当银钲",
       "source": "宋·杨万里《稚子弄冰》",
       "poemId": "zhizibing"
+    },
+    {
+      "word": "三年谪宦此栖迟",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "万古惟留楚客悲",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "秋草独寻人去后",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "寒林空见日斜时",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "汉文有道恩犹薄",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "湘水无情吊岂知",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "寂寂江山摇落处",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "怜君何事到天涯",
+      "source": "唐·刘长卿《长沙过贾谊宅》",
+      "poemId": "changshaguojiayizhai"
+    },
+    {
+      "word": "峨眉山月半轮秋",
+      "source": "唐·李白《峨眉山月歌》",
+      "poemId": "emeishanyuege"
+    },
+    {
+      "word": "影入平羌江水流",
+      "source": "唐·李白《峨眉山月歌》",
+      "poemId": "emeishanyuege"
+    },
+    {
+      "word": "夜发清溪向三峡",
+      "source": "唐·李白《峨眉山月歌》",
+      "poemId": "emeishanyuege"
+    },
+    {
+      "word": "思君不见下渝州",
+      "source": "唐·李白《峨眉山月歌》",
+      "poemId": "emeishanyuege"
+    },
+    {
+      "word": "莫言下岭便无难",
+      "source": "宋·杨万里《过松源晨炊漆公店》",
+      "poemId": "guosongyuan"
+    },
+    {
+      "word": "赚得行人错喜欢",
+      "source": "宋·杨万里《过松源晨炊漆公店》",
+      "poemId": "guosongyuan"
+    },
+    {
+      "word": "正入万山围子里",
+      "source": "宋·杨万里《过松源晨炊漆公店》",
+      "poemId": "guosongyuan"
+    },
+    {
+      "word": "一山放出一山拦",
+      "source": "宋·杨万里《过松源晨炊漆公店》",
+      "poemId": "guosongyuan"
+    },
+    {
+      "word": "岐王宅里寻常见",
+      "source": "唐·杜甫《江南逢李龟年》",
+      "poemId": "jiangnanfengligunian"
+    },
+    {
+      "word": "崔九堂前几度闻",
+      "source": "唐·杜甫《江南逢李龟年》",
+      "poemId": "jiangnanfengligunian"
+    },
+    {
+      "word": "正是江南好风景",
+      "source": "唐·杜甫《江南逢李龟年》",
+      "poemId": "jiangnanfengligunian"
+    },
+    {
+      "word": "落花时节又逢君",
+      "source": "唐·杜甫《江南逢李龟年》",
+      "poemId": "jiangnanfengligunian"
+    },
+    {
+      "word": "宣室求贤访逐臣",
+      "source": "唐·李商隐《贾生》",
+      "poemId": "jiasheng"
+    },
+    {
+      "word": "贾生才调更无伦",
+      "source": "唐·李商隐《贾生》",
+      "poemId": "jiasheng"
+    },
+    {
+      "word": "可怜夜半虚前席",
+      "source": "唐·李商隐《贾生》",
+      "poemId": "jiasheng"
+    },
+    {
+      "word": "不问苍生问鬼神",
+      "source": "唐·李商隐《贾生》",
+      "poemId": "jiasheng"
+    },
+    {
+      "word": "锦瑟无端五十弦",
+      "source": "唐·李商隐《锦瑟》",
+      "poemId": "jinse"
+    },
+    {
+      "word": "一弦一柱思华年",
+      "source": "唐·李商隐《锦瑟》",
+      "poemId": "jinse"
+    },
+    {
+      "word": "自古逢秋悲寂寥",
+      "source": "唐·刘禹锡《秋词》",
+      "poemId": "qiuci"
+    },
+    {
+      "word": "我言秋日胜春朝",
+      "source": "唐·刘禹锡《秋词》",
+      "poemId": "qiuci"
+    },
+    {
+      "word": "晴空一鹤排云上",
+      "source": "唐·刘禹锡《秋词》",
+      "poemId": "qiuci"
+    },
+    {
+      "word": "便引诗情到碧霄",
+      "source": "唐·刘禹锡《秋词》",
+      "poemId": "qiuci"
+    },
+    {
+      "word": "僵卧孤村不自哀",
+      "source": "宋·陆游《十一月四日风雨大作》",
+      "poemId": "shiyiyuesirifengyudazuo"
+    },
+    {
+      "word": "尚思为国戍轮台",
+      "source": "宋·陆游《十一月四日风雨大作》",
+      "poemId": "shiyiyuesirifengyudazuo"
+    },
+    {
+      "word": "夜阑卧听风吹雨",
+      "source": "宋·陆游《十一月四日风雨大作》",
+      "poemId": "shiyiyuesirifengyudazuo"
+    },
+    {
+      "word": "铁马冰河入梦来",
+      "source": "宋·陆游《十一月四日风雨大作》",
+      "poemId": "shiyiyuesirifengyudazuo"
+    },
+    {
+      "word": "映阶碧草自春色",
+      "source": "唐·杜甫《蜀相》",
+      "poemId": "shuxiang"
+    },
+    {
+      "word": "隔叶黄鹂空好音",
+      "source": "唐·杜甫《蜀相》",
+      "poemId": "shuxiang"
+    },
+    {
+      "word": "终古高云簇此城",
+      "source": "清·谭嗣同《潼关》",
+      "poemId": "tongguan"
+    },
+    {
+      "word": "秋风吹散马蹄声",
+      "source": "清·谭嗣同《潼关》",
+      "poemId": "tongguan"
+    },
+    {
+      "word": "河流大野犹嫌束",
+      "source": "清·谭嗣同《潼关》",
+      "poemId": "tongguan"
+    },
+    {
+      "word": "山入潼关不解平",
+      "source": "清·谭嗣同《潼关》",
+      "poemId": "tongguan"
+    },
+    {
+      "word": "一上高城万里愁",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "蒹葭杨柳似汀洲",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "溪云初起日沉阁",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "山雨欲来风满楼",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "鸟下绿芜秦苑夕",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "蝉鸣黄叶汉宫秋",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "行人莫问当年事",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "故国东来渭水流",
+      "source": "唐·许浑《咸阳城东楼》",
+      "poemId": "xianyangchengdonglou"
+    },
+    {
+      "word": "骚人阁笔费评章",
+      "source": "宋·卢梅坡《雪梅》",
+      "poemId": "xuemei"
+    },
+    {
+      "word": "回乐烽前沙似雪",
+      "source": "唐·李益《夜上受降城闻笛》",
+      "poemId": "yeshangshouxiangchengwendi"
+    },
+    {
+      "word": "受降城外月如霜",
+      "source": "唐·李益《夜上受降城闻笛》",
+      "poemId": "yeshangshouxiangchengwendi"
+    },
+    {
+      "word": "不知何处吹芦管",
+      "source": "唐·李益《夜上受降城闻笛》",
+      "poemId": "yeshangshouxiangchengwendi"
+    },
+    {
+      "word": "一夜征人尽望乡",
+      "source": "唐·李益《夜上受降城闻笛》",
+      "poemId": "yeshangshouxiangchengwendi"
+    },
+    {
+      "word": "黄梅时节家家雨",
+      "source": "宋·赵师秀《约客》",
+      "poemId": "yueke"
+    },
+    {
+      "word": "青草池塘处处蛙",
+      "source": "宋·赵师秀《约客》",
+      "poemId": "yueke"
+    },
+    {
+      "word": "有约不来过夜半",
+      "source": "宋·赵师秀《约客》",
+      "poemId": "yueke"
+    },
+    {
+      "word": "闲敲棋子落灯花",
+      "source": "宋·赵师秀《约客》",
+      "poemId": "yueke"
+    },
+    {
+      "word": "最是橙黄橘绿时",
+      "source": "宋·苏轼《赠刘景文》",
+      "poemId": "zengliujingwen"
+    },
+    {
+      "word": "一封朝奏九重天",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "夕贬潮州路八千",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "欲为圣明除弊事",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "肯将衰朽惜残年",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "云横秦岭家何在",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "雪拥蓝关马不前",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "知汝远来应有意",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
+    },
+    {
+      "word": "好收吾骨瘴江边",
+      "source": "唐·韩愈《左迁至蓝关示侄孙湘》",
+      "poemId": "zuoqianzhilanguanshizhisunxiang"
     }
   ]
 }
