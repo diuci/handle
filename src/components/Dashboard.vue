@@ -48,7 +48,7 @@ const validWords = computed(() => allWords.value.filter(i =>
 <template>
   <div p5 flex="~ col center" relative>
     <div absolute top-4 right-4 flex="~ gap-3">
-      <button icon-btn @click="close">
+      <button icon-btn aria-label="关闭" @click="close">
         <div i-carbon-close />
       </button>
     </div>
@@ -61,7 +61,7 @@ const validWords = computed(() => allWords.value.filter(i =>
         {{ t('guess-dist') }}
       </p>
       <div v-for="i of triesMax" :key="i" flex="~" items-center gap-2>
-        <div w-4 flex-none text-right op50>
+        <div w-4 flex-none text-right op80>
           {{ i === 10 ? '10+' : i }}
         </div>
         <div bg-primary h-5 text-white text-right flex justify-end :style="{ width: triesMap.get(i) ? `${triesMap.get(i)! / tiresMaxCount * 100}%` : '1%' }">

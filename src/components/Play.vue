@@ -122,6 +122,7 @@ watchEffect(() => {
               type="text"
               autocomplete="false"
               :placeholder="t('input-placeholder-' + kind)"
+              :aria-label="t('input-placeholder-' + kind)"
               :disabled="isFinished"
               :class="{ shake }"
               @input="handleInput"
@@ -147,7 +148,7 @@ watchEffect(() => {
           >
             {{ t('ok-spaced') }}
           </button>
-          <div v-if="tries.length > 4 && !isFailed" op50>
+          <div v-if="tries.length > 4 && !isFailed" op80>
             {{ t('tries-rest', triesLimit - tries.length) }}
           </div>
           <button v-if="isFailed" square-btn @click="showFailed = true">
@@ -173,7 +174,7 @@ watchEffect(() => {
 
       <template v-if="isDev">
         <div h-200 />
-        <div op50 mb-2>
+        <div op80 mb-2>
           测试用
         </div>
         <div flex gap2>

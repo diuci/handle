@@ -15,7 +15,7 @@
     "canonical": "https://handle.diuci.com/",
     "image": "https://handle.diuci.com/og.png",
     "schemaType": "Game",
-    "bodyHtml": "<main class=\"dc-page-in seo-shell\"><h1>汉兜</h1><p>每天一个成语，用声母、韵母、声调十次机会把它猜出来。</p><section><h2>三种玩法</h2><p>成语、五言、七言均可游玩；每次猜测都会给出声母、韵母与声调提示。</p></section><section><h2>每日挑战</h2><p>每天更新一道题，支持历史回放、战绩、设置与分享。进度保存在本地浏览器。</p></section><p>玩法与词库基于 汉兜 Handle © Anthony Fu（MIT）。</p></main>",
+    "bodyHtml": "<main id=\"main-content\" tabindex=\"-1\" class=\"dc-page-in seo-shell\"><h1>汉兜</h1><p>每天一个成语，用声母、韵母、声调十次机会把它猜出来。</p><section><h2>三种玩法</h2><p>成语、五言、七言均可游玩；每次猜测都会给出声母、韵母与声调提示。</p></section><section><h2>每日挑战</h2><p>每天更新一道题，支持历史回放、战绩、设置与分享。进度保存在本地浏览器。</p></section><p>玩法与词库基于 汉兜 Handle © Anthony Fu（MIT）。</p></main>",
     "urls": ["https://handle.diuci.com/"]
   }
 }

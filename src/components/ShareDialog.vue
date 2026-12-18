@@ -13,12 +13,12 @@ watch(showShareDialog, (v) => {
 <template>
   <div flex="~ col" p6 items-center relative>
     <div absolute top-4 right-4 flex="~">
-      <button icon-btn @click="showShareDialog = false">
+      <button icon-btn aria-label="关闭" @click="showShareDialog = false">
         <div i-carbon-close />
       </button>
     </div>
     <div v-if="shareType" absolute top-4 left-4 flex="~">
-      <button icon-btn @click="shareType = null">
+      <button icon-btn aria-label="返回" @click="shareType = null">
         <div i-carbon-arrow-left />
       </button>
     </div>

@@ -39,7 +39,7 @@ async function download() {
 </script>
 
 <template>
-  <div v-if="isMobile" op50 mb4>
+  <div v-if="isMobile" op80 mb4>
     {{ t('press-and-download-image') }}
   </div>
   <img v-if="dataUrl" :src="dataUrl" w-80 min-h-10 border="~ base rounded">
@@ -59,7 +59,7 @@ async function download() {
   <div v-if="show" fixed op0 top-0 left-0 pointer-events-none>
     <div ref="el" flex="~ col" items-center p="x6 y4" bg-base relative text-center>
       <AppName w-full />
-      <div w-full text-xs mt1 mb3 op50 ws-nowrap>
+      <div w-full text-xs mt1 mb3 op80 ws-nowrap>
         {{ DEPLOY_HOST }} · {{ t(KIND_LABEL_KEY[kind]) }}
       </div>
 

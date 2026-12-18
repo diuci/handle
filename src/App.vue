@@ -39,7 +39,8 @@ watchEffect(() => {
 </script>
 
 <template>
-  <main class="dc-main" text="center" select-none :class="{ colorblind }">
+  <main class="dc-main" id="main-content" tabindex="-1" text="center" select-none :class="{ colorblind }">
+    <h1 class="sr-only">汉兜 · 汉字 Wordle</h1>
     <NotTodayBanner v-if="dayNo < daySince" />
     <SiteHeader current-site="handle" />
     <div class="handle-toolbar">
@@ -66,6 +67,7 @@ watchEffect(() => {
 </template>
 
 <style scoped>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .handle-toolbar{
   max-width:760px;margin:12px auto 0;padding:0 16px;
   display:flex;align-items:center;justify-content:space-between;gap:12px

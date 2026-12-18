@@ -3,7 +3,7 @@
 ## `idioms.txt` / `polyphones.json` / `t2s.json`
 
 由 `tools/sync-lexicon.mjs` 从 `chinese-language-k12/data/lexicon.json` 派生；不要直接编辑。
-来源与权利状态见内容仓 `lexicon/*.md` 和 `data/lexicon.json`。
+来源与权利状态见内容仓 `lexicon/*.md` 和 `data/lexicon.json`：成语词形与读音上游权利未核验，已降级为无释义猜词词池并列入替换池；`t2s` 为 MIT（经 tongwen-dict）。详见内容仓 `docs/dictionary-license-review.md`。
 
 ## `extra.json`
 

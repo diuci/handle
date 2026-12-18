@@ -1,14 +1,28 @@
 {
   "contentVersion": "handle-lexicon-md-v1",
-  "sourceSha256": "deb09fb38ff3346d736afe23cd50f07c7a9ca4794ad7de682e0ba503a5cb988c",
+  "sourceSha256": "81230cce7a7a2ff895350457edacbe9207ed9f39cb26180879e0266d0836f950",
   "counts": {
     "idioms": 26359,
     "polyphones": 3401,
     "t2s": 2899
   },
   "rights": {
-    "note": "源仓库未随数据提供逐条许可证明",
-    "status": "unverified"
+    "definitionsExposed": false,
+    "idioms": {
+      "license": "unknown",
+      "note": "上游仓库为 MIT，但 README 声明数据抓取自网络且无商业目的；逐条权利无法核验。已隐藏释义，仅保留词形用于游戏词池，列入后续替换池。",
+      "status": "unverified-degraded"
+    },
+    "polyphones": {
+      "license": "unknown",
+      "note": "同成语数据上游；仅用于读音提示，不展示释义，列入后续替换池。",
+      "status": "unverified-degraded"
+    },
+    "t2s": {
+      "license": "MIT",
+      "note": "数据经 mollykannn/translate-big5-gbk 转出，原始字典为 tongwentang/tongwen-dict（MIT License）。",
+      "status": "verified"
+    }
   },
   "sources": {
     "idioms": "https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json",

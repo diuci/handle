@@ -29,13 +29,13 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
         <div i-carbon-sun dark:i-carbon-moon />
       </button>
-      <button v-else icon-btn @click="start()">
+      <button v-else icon-btn aria-label="关闭" @click="start()">
         <div i-carbon-close />
       </button>
     </div>
 
     <AppName h="2.5rem" />
-    <div mt--1 op50 text-sm>
+    <div mt--1 op80 text-sm>
       {{ t('description') }}
     </div>
 
@@ -66,7 +66,7 @@ const verseDemo = computed(() => kind.value === 'qiyan'
       <WordBlocks my2 :word="t('example-3')" :revealed="true" answer="桥它拖 " />
       <p max-w-130>
         {{ t('intro-10') }} <b>{{ t('intro-11') }}</b> {{ t('intro-12') }}
-        {{ t('intro-13') }} <b>{{ t('intro-14') }}</b> {{ t('intro-15') }} <b op50>{{ t('intro-14') }}</b> {{ t('intro-16') }}
+        {{ t('intro-13') }} <b>{{ t('intro-14') }}</b> {{ t('intro-15') }} <b op80>{{ t('intro-14') }}</b> {{ t('intro-16') }}
         {{ t('intro-17') }} <b text-mis>{{ final }}</b> {{ t('intro-19') }}
       </p>
 
@@ -91,8 +91,8 @@ const verseDemo = computed(() => kind.value === 'qiyan'
     <button btn p="x4 y2" @click="start()">
       <span tracking-1 pl1>{{ t('start') }}</span>
     </button>
-    <!-- 辅助说明只有一档字号：这句与上面那句副标题同为 op50 text-sm（规范 §5） -->
-    <div op50 text-sm>
+    <!-- 辅助说明只有一档字号：这句与上面那句副标题同为 op80 text-sm（规范 §5） -->
+    <div op80 text-sm>
       {{ t('update-tip') }}
     </div>
 
@@ -104,7 +104,8 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 
     <div op40 text-sm text-center max-w-130 leading-6>
       玩法与词库来自 <a op70 hover:op100 href="https://github.com/antfu/handle" target="_blank" rel="noopener">汉兜 Handle</a>（Anthony Fu &amp; Inès，MIT）；<br>
-      诗句词库来自 <a op70 hover:op100 href="https://github.com/diuci/chinese-language-k12" target="_blank" rel="noopener">chinese-language-k12</a>（CC BY 4.0）
+      古诗文原文按公有领域使用，选目与注音来自 <a op70 hover:op100 href="https://github.com/diuci/chinese-language-k12" target="_blank" rel="noopener">chinese-language-k12</a>（CC BY 4.0）<br>
+      猜完字，去 <a op70 hover:op100 href="https://jiagu.diuci.com/stories/">画甲骨读字源故事</a> · <a op70 hover:op100 href="https://k12.diuci.com/zibian/">学语文字词辨析</a> · <a op70 hover:op100 href="https://zimi.diuci.com/book/lamp/">猜灯谜</a>
     </div>
   </div>
 </template>
