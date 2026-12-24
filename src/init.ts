@@ -5,7 +5,7 @@ import { START_DATE } from './logic/constants'
 import { tryFixAnswer } from './logic/answer-fix'
 
 // 浏览器标签标题与静态 SEO 模板保持一致，避免挂载后被上游文案覆盖。
-useTitle('汉兜 · 汉字 Wordle | 丢词夺理')
+useTitle('汉兜 · 每天猜一个成语 | 丢词夺理')
 
 if (!initialized.value)
   showHelp.value = true
