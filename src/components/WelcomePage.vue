@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { kind, showHelp, toggleTheme, useMask } from '~/state'
+import { kind, showHelp, useMask } from '~/state'
 import { initialized, inputMode } from '~/storage'
 import { t } from '~/i18n'
 import KindSwitch from './KindSwitch.vue'
@@ -25,18 +25,19 @@ const verseDemo = computed(() => kind.value === 'qiyan'
 
 <template>
   <div id="welcome-kind-panel" p="x5 y6" flex="~ col gap-2 y-center" relative>
-    <div absolute top-4 right-4 flex="~ gap-3">
-      <button v-if="!initialized" icon-btn aria-label="切换明暗模式" title="切换明暗模式" @click="toggleTheme()">
-        <div i-carbon-sun dark:i-carbon-moon />
-      </button>
-      <button v-else icon-btn aria-label="关闭" @click="start()">
+    <div v-if="initialized" absolute top-4 right-4 flex="~ gap-3">
+      <button icon-btn aria-label="关闭" @click="start()">
         <div i-carbon-close />
       </button>
     </div>
 
-    <AppName h="2.5rem" />
-    <div mt--1 op80 text-sm>
-      {{ t('description') }}
+    <!-- 品牌与主题按钮只在统一顶栏出现一次；这里只做内容页的标题块（胶囊眉题 + 标题 + 一句说明） -->
+    <div class="welcome-head">
+      <span class="dc-kicker">汉字 · 每天猜一个成语</span>
+      <div class="welcome-name">汉兜</div>
+      <div class="welcome-sub">
+        {{ t('description') }}
+      </div>
     </div>
 
     <div h-1px w-10 border="b base" m4 />
@@ -109,3 +110,9 @@ const verseDemo = computed(() => kind.value === 'qiyan'
     </div>
   </div>
 </template>
+
+<style scoped>
+.welcome-head { display: grid; gap: 8px; justify-items: center; }
+.welcome-name { font-family: var(--round); font-size: 2.4rem; line-height: 1.15; letter-spacing: .14em; color: var(--ink); }
+.welcome-sub { font-size: 15px; line-height: 1.7; color: var(--ink-soft); }
+</style>

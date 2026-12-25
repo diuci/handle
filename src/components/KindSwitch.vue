@@ -62,31 +62,34 @@ function move(delta: number) {
 </template>
 
 <style scoped>
+/* v2.2（第三轮 UI 归一）：换成全站统一的 46px 胶囊，朱砂实底表示当前玩法（与猜字谜/画甲骨的页签同款）。 */
 .kind-switch {
   display: inline-flex;
-  gap: 4px;
-  padding: 4px;
-  border: 1px solid var(--line);
-  border-radius: calc(var(--radius) - 4px);
-  background: var(--surface-3);
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
 }
 .kind-btn {
   appearance: none;
-  border: 0;
-  background: transparent;
+  border: 1px solid var(--line);
+  background: var(--surface-hi);
   color: var(--ink-soft);
-  font: inherit;
-  font-size: 0.95rem;
-  letter-spacing: 1px;
-  min-height:36px;padding:6px 14px;border-radius:10px;
+  font-family: var(--round);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
   cursor: pointer;
-  transition: background-color .2s ease, color .2s ease;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
 }
 .kind-btn:hover {
-  color: var(--ink);
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
 }
 .kind-btn.on {
   background: var(--cinnabar);
+  border-color: var(--cinnabar);
   color: var(--on-accent);
 }
 </style>
