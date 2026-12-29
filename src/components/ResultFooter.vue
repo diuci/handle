@@ -78,7 +78,7 @@ const relatedLinks = computed(() => {
   <div v-if="source" op60 my1 text-sm font-serif text-center>
     {{ t('verse-source') }}：{{ source }}
   </div>
-  <div v-if="!day && relatedLinks.length" flex="~ wrap" gap="x3 y1" justify-center my1 px2 text-xs text-center>
+  <div v-if="!day && relatedLinks.length" flex="~ wrap" gap="x3 y1" justify-center my1 px2 text-[13px] text-center>
     <a
       v-for="l in relatedLinks" :key="l.href"
       :href="l.href" target="_blank" rel="noopener"

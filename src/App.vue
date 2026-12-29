@@ -74,8 +74,8 @@ watchEffect(() => {
 }
 .handle-tools{display:flex;flex-wrap:wrap;gap:8px}
 .handle-tools button{
-  min-height:40px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;
-  background:var(--surface-hi);color:var(--ink-soft);font-family:var(--round);font-size:14px;cursor:pointer
+  display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface-hi);color:var(--ink-soft);font-family:var(--round);font-size:15px;cursor:pointer
 }
 .handle-tools button:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
 .handle-day{color:var(--ink-faint);font-size:13px;white-space:nowrap}

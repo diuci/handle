@@ -77,7 +77,7 @@ function move(delta: number) {
   font-family: var(--round);
   font-size: 15px;
   letter-spacing: 0.02em;
-  min-height: 46px;
+  min-height: 48px;
   padding: 0 22px;
   border-radius: 999px;
   cursor: pointer;

@@ -73,10 +73,10 @@ ul{list-style:disc}
 /* 抽屉面板：贴边那一侧保持直角，另一侧收圆角 */
 .dc-modal{scrollbar-width:none}
 .dc-modal::-webkit-scrollbar{display:none}
-.dc-modal.border-b{border-bottom-left-radius:var(--radius);border-bottom-right-radius:var(--radius)}
-.dc-modal.border-t{border-top-left-radius:var(--radius);border-top-right-radius:var(--radius)}
-.dc-modal.border-l{border-top-right-radius:var(--radius);border-bottom-right-radius:var(--radius)}
-.dc-modal.border-r{border-top-left-radius:var(--radius);border-bottom-left-radius:var(--radius)}
+.dc-modal.border-b{border-bottom-left-radius:var(--dc-card-radius);border-bottom-right-radius:var(--dc-card-radius)}
+.dc-modal.border-t{border-top-left-radius:var(--dc-card-radius);border-top-right-radius:var(--dc-card-radius)}
+.dc-modal.border-l{border-top-right-radius:var(--dc-card-radius);border-bottom-right-radius:var(--dc-card-radius)}
+.dc-modal.border-r{border-top-left-radius:var(--dc-card-radius);border-bottom-left-radius:var(--dc-card-radius)}
 
 /* Animation */
 .shake{animation:shake .4s}
@@ -88,3 +88,32 @@ ul{list-style:disc}
   80%{transform:translate(2px)}
   100%{transform:translate(-1px)}
 }
+
+/* ================================================================
+   v2.3（2026-12-29，UI 深度审计整改）
+   · 按钮统一：主按钮 48px 圆体；square-btn 一组收成「48px 胶囊」，
+     组内每个选项自身 ≥44px，不再出现 29px 的小热区。
+   · 抽屉四边圆角统一为卡片圆角 24px。
+   ================================================================ */
+html body .btn{
+  min-height:48px;padding:0 22px;line-height:1.2;letter-spacing:0;
+  font-family:var(--round);font-size:16px;border-radius:999px;
+}
+button[square-btn],a[square-btn],button.square-btn,a.square-btn{
+  min-height:48px;padding:0 18px;border-radius:999px;
+  font-family:var(--round);font-size:15px;line-height:1.2;
+}
+button[square-btn]:hover,a[square-btn]:hover,button.square-btn:hover,a.square-btn:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
+div[square-btn][square-btn],div.square-btn.square-btn{
+  min-height:0;padding:3px;gap:2px;border-radius:999px;background:var(--surface-hi);
+}
+div[square-btn][square-btn] > button,div.square-btn.square-btn > button{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;
+  font-family:var(--round);font-size:15px;line-height:1.2;
+  transition:background-color .15s ease,color .15s ease;
+}
+div[square-btn][square-btn] > button:hover,div.square-btn.square-btn > button:hover{background:var(--wash-2)}
+div[square-btn][square-btn] > button.text-primary,div.square-btn.square-btn > button.text-primary{background:var(--wash-1);font-weight:700}
+div[square-btn][square-btn] > div[w-1px],div.square-btn.square-btn > div[w-1px]{height:1.2em;opacity:.6}
+div[square-btn][square-btn] > [square-btn-mark],div.square-btn.square-btn > .square-btn-mark{top:.1rem;right:.1rem}

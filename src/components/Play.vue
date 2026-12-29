@@ -156,10 +156,10 @@ watchEffect(() => {
           </button>
 
           <div flex="~ center" mt4 :class="isFinished ? 'op0! pointer-events-none' : ''">
-            <button v-if="!useNoHint" mx2 icon-btn text-base pb2 gap-1 flex="~ center" @click="hint()">
+            <button v-if="!useNoHint" mx2 square-btn flex-gap-1 text-sm @click="hint()">
               <div i-carbon-idea /> {{ t('hint') }}
             </button>
-            <button mx2 icon-btn text-base pb2 gap-1 flex="~ center" @click="sheet()">
+            <button mx2 square-btn flex-gap-1 text-sm @click="sheet()">
               <div i-carbon-grid /> {{ t('cheatsheet') }}
             </button>
           </div>
