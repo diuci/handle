@@ -78,19 +78,25 @@
   "兒": "er3",
   "非": "fei",
   "分": "fen",
+  "亘": "gen",
   "公": "gong3",
   "共": "gong4",
   "何": "he2",
   "侯": "hou",
   "乎": "hu",
+  "亟": "ji2",
   "介": "jie",
   "今": "jin",
+  "侃": "kan",
+  "亢": "kang",
   "克": "ke",
   "利": "li4",
   "令": "ling",
   "名": "ming2",
   "莫": "mo",
+  "乃": "nai",
   "南": "nan",
+  "乞": "qi3",
   "其": "qi5",
   "且": "qie",
   "去": "qu",
@@ -100,6 +106,7 @@
   "事": "shi5",
   "使": "shi6",
   "王": "wang2",
+  "亡": "wang3",
   "未": "wei",
   "文": "wen",
   "勿": "wu",
@@ -108,17 +115,39 @@
   "先": "xian",
   "兄": "xiong",
   "言": "yan",
+  "亦": "yi4",
+  "以": "yi5",
+  "伊": "yi6",
+  "佑": "you",
+  "侑": "you2",
+  "于": "yu4",
+  "余": "yu5",
   "元": "yuan",
+  "允": "yun2",
+  "再": "zai",
+  "乍": "zha",
   "之": "zhi2",
   "中": "zhong",
   "左": "zuo",
   "多": "duo",
   "示": "shi3",
   "小": "xiao",
+  "並": "bing2",
+  "兌": "dui",
   "祭": "ji3",
+  "冏": "jiong",
+  "侖": "lun",
+  "係": "xi3",
+  "兮": "xi5",
+  "兇": "xiong2",
+  "亞": "ya",
   "八": "ba",
   "百": "bai",
+  "丙": "bing",
+  "丑": "chou",
+  "丁": "ding2",
   "二": "er",
+  "亥": "hai",
   "九": "jiu2",
   "六": "liu",
   "七": "qi2",
@@ -128,7 +157,10 @@
   "万": "wan",
   "五": "wu2",
   "一": "yi",
+  "乙": "yi3",
+  "仲": "zhong2",
   "白": "bai2",
+  "亳": "bo",
   "川": "chuan",
   "丹": "dan",
   "光": "guang",
@@ -137,6 +169,7 @@
   "京": "jing2",
   "明": "ming",
   "气": "qi",
+  "丘": "qiu",
   "日": "ri",
   "山": "shan",
   "石": "shi4",
@@ -1651,6 +1684,11 @@
    "title": "六州歌头·长怀望断",
    "author": "张孝祥",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%AE%8B%E8%AF%8D/%E5%85%AD%E5%B7%9E%E6%AD%8C%E5%A4%B4%C2%B7%E9%95%BF%E6%80%80%E6%9C%9B%E6%96%AD"
+  },
+  "ext-tang2-105": {
+   "title": "兰溪棹歌",
+   "author": "戴叔伦",
+   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E5%85%B0%E6%BA%AA%E6%A3%B9%E6%AD%8C"
   },
   "ext-tang2-003": {
    "title": "关山月",
@@ -3332,6 +3370,11 @@
    "author": "许浑",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%97%A9%E7%A7%8B%E4%B8%89%E9%A6%96%20%E4%B8%80"
   },
+  "ext-tang2-235": {
+   "title": "春兴",
+   "author": "武元衡",
+   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%98%A5%E5%85%B4"
+  },
   "ext-tang2-050": {
    "title": "春宫怨",
    "author": "杜荀鹤",
@@ -3416,6 +3459,11 @@
    "title": "晚春题远上人南亭·给园支遁隐",
    "author": "孟浩然",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%99%9A%E6%98%A5%E9%A2%98%E8%BF%9C%E4%B8%8A%E4%BA%BA%E5%8D%97%E4%BA%AD%C2%B7%E7%BB%99%E5%9B%AD%E6%94%AF%E9%81%81%E9%9A%90"
+  },
+  "ext-tang2-123": {
+   "title": "晚晴",
+   "author": "李商隐",
+   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%99%9A%E6%99%B4"
   },
   "ext-tang2-094": {
    "title": "晚次鄂州",
@@ -3612,11 +3660,6 @@
    "author": "佚名",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E8%AF%97%E7%BB%8F%E6%A5%9A%E8%BE%9E/%E6%9D%95%E6%9D%9C%C2%B7%E6%9C%89%E6%9D%95%E4%B9%8B%E6%9D%9C"
   },
-  "ext-tang2-160": {
-   "title": "杜少府之任蜀州",
-   "author": "王勃",
-   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%9D%9C%E5%B0%91%E5%BA%9C%E4%B9%8B%E4%BB%BB%E8%9C%80%E5%B7%9E"
-  },
   "ext-shijing-013": {
    "title": "柏舟",
    "author": "佚名",
@@ -3766,6 +3809,11 @@
    "title": "江州重别薛六柳八二员外",
    "author": "刘长卿",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%B1%9F%E5%B7%9E%E9%87%8D%E5%88%AB%E8%96%9B%E5%85%AD%E6%9F%B3%E5%85%AB%E4%BA%8C%E5%91%98%E5%A4%96"
+  },
+  "ext-tang2-160": {
+   "title": "江村即事",
+   "author": "司空曙",
+   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%B1%9F%E6%9D%91%E5%8D%B3%E4%BA%8B"
   },
   "ext-songci3-004": {
    "title": "江神子",
@@ -3936,11 +3984,6 @@
    "title": "渡江云三犯",
    "author": "吴文英",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%AE%8B%E8%AF%8D/%E6%B8%A1%E6%B1%9F%E4%BA%91%E4%B8%89%E7%8A%AF"
-  },
-  "ext-tang2-105": {
-   "title": "渭城曲",
-   "author": "王维",
-   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E6%B8%AD%E5%9F%8E%E6%9B%B2"
   },
   "ext-tang2-037": {
    "title": "渭川田家",
@@ -4587,11 +4630,6 @@
    "author": "杜甫",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E8%87%B3%E5%BE%B7%E4%BA%8C%E8%BD%BD%E7%94%AB%E8%87%AA%E4%BA%AC%E9%87%91%E5%85%89%E9%97%A8%E5%87%BA%E9%97%AE%E9%81%93%E5%BD%92%E5%87%A4%E7%BF%94%E4%B9%BE%E5%85%83%E5%88%9D%E4%BB%8E%E5%B7%A6%E6%8B%BE%E9%81%97%E7%A7%BB%E5%8D%8E%E5%B7%9E%E6%8E%BE%E4%B8%8E%E4%BA%B2%E6%95%85%E5%88%AB%E5%9B%A0%E5%87%BA%E6%AD%A4%E9%97%A8%E6%9C%89%E6%82%B2%E5%BE%80%E4%BA%8B"
   },
-  "ext-tang2-123": {
-   "title": "芙蓉楼送辛渐二首 一",
-   "author": "王昌龄",
-   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E8%8A%99%E8%93%89%E6%A5%BC%E9%80%81%E8%BE%9B%E6%B8%90%E4%BA%8C%E9%A6%96%20%E4%B8%80"
-  },
   "ext-songci3-104": {
    "title": "花心动·其2",
    "author": "方岳",
@@ -5171,11 +5209,6 @@
    "title": "送李少府贬峡中王少府贬长沙",
    "author": "高适",
    "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E9%80%81%E6%9D%8E%E5%B0%91%E5%BA%9C%E8%B4%AC%E5%B3%A1%E4%B8%AD%E7%8E%8B%E5%B0%91%E5%BA%9C%E8%B4%AC%E9%95%BF%E6%B2%99"
-  },
-  "ext-tang2-235": {
-   "title": "送李端",
-   "author": "卢纶",
-   "url": "https://k12.diuci.com/poems/%E8%AF%BE%E5%A4%96/%E5%94%90%E8%AF%97/%E9%80%81%E6%9D%8E%E7%AB%AF"
   },
   "ext-tang2-196": {
    "title": "送杨氏女",
@@ -10188,7 +10221,11 @@
  "idioms": {
   "画蛇添足": {
    "id": "cy-001",
-   "url": "https://ciju.diuci.com/chengyu/cy-001/"
+   "url": "https://ciju.diuci.com/chengyu/cy-001/",
+   "story": {
+    "slug": "hua-she-tian-zu",
+    "title": "画蛇添足"
+   }
   },
   "守株待兔": {
    "id": "cy-002",
@@ -10240,7 +10277,11 @@
   },
   "塞翁失马": {
    "id": "cy-008",
-   "url": "https://ciju.diuci.com/chengyu/cy-008/"
+   "url": "https://ciju.diuci.com/chengyu/cy-008/",
+   "story": {
+    "slug": "sai-weng-shi-ma",
+    "title": "塞翁失马"
+   }
   },
   "愚公移山": {
    "id": "cy-009",
@@ -10252,19 +10293,35 @@
   },
   "叶公好龙": {
    "id": "cy-010",
-   "url": "https://ciju.diuci.com/chengyu/cy-010/"
+   "url": "https://ciju.diuci.com/chengyu/cy-010/",
+   "story": {
+    "slug": "ye-gong-hao-long",
+    "title": "叶公好龙"
+   }
   },
   "买椟还珠": {
    "id": "cy-011",
-   "url": "https://ciju.diuci.com/chengyu/cy-011/"
+   "url": "https://ciju.diuci.com/chengyu/cy-011/",
+   "story": {
+    "slug": "mai-du-huan-zhu",
+    "title": "买椟还珠"
+   }
   },
   "滥竽充数": {
    "id": "cy-012",
-   "url": "https://ciju.diuci.com/chengyu/cy-012/"
+   "url": "https://ciju.diuci.com/chengyu/cy-012/",
+   "story": {
+    "slug": "lan-yu-chong-shu",
+    "title": "滥竽充数"
+   }
   },
   "自相矛盾": {
    "id": "cy-013",
-   "url": "https://ciju.diuci.com/chengyu/cy-013/"
+   "url": "https://ciju.diuci.com/chengyu/cy-013/",
+   "story": {
+    "slug": "zi-xiang-mao-dun",
+    "title": "自相矛盾"
+   }
   },
   "杞人忧天": {
    "id": "cy-014",
@@ -10276,15 +10333,27 @@
   },
   "杯弓蛇影": {
    "id": "cy-015",
-   "url": "https://ciju.diuci.com/chengyu/cy-015/"
+   "url": "https://ciju.diuci.com/chengyu/cy-015/",
+   "story": {
+    "slug": "bei-gong-she-ying",
+    "title": "杯弓蛇影"
+   }
   },
   "对牛弹琴": {
    "id": "cy-016",
-   "url": "https://ciju.diuci.com/chengyu/cy-016/"
+   "url": "https://ciju.diuci.com/chengyu/cy-016/",
+   "story": {
+    "slug": "dui-niu-tan-qin",
+    "title": "对牛弹琴"
+   }
   },
   "黔驴技穷": {
    "id": "cy-017",
-   "url": "https://ciju.diuci.com/chengyu/cy-017/"
+   "url": "https://ciju.diuci.com/chengyu/cy-017/",
+   "story": {
+    "slug": "qian-lv-ji-qiong",
+    "title": "黔驴技穷"
+   }
   },
   "望梅止渴": {
    "id": "cy-018",
@@ -10304,7 +10373,11 @@
   },
   "卧薪尝胆": {
    "id": "cy-020",
-   "url": "https://ciju.diuci.com/chengyu/cy-020/"
+   "url": "https://ciju.diuci.com/chengyu/cy-020/",
+   "story": {
+    "slug": "wo-xin-chang-dan",
+    "title": "卧薪尝胆"
+   }
   },
   "四面楚歌": {
    "id": "cy-021",
@@ -10340,23 +10413,43 @@
   },
   "唇亡齿寒": {
    "id": "cy-025",
-   "url": "https://ciju.diuci.com/chengyu/cy-025/"
+   "url": "https://ciju.diuci.com/chengyu/cy-025/",
+   "story": {
+    "slug": "chun-wang-chi-han",
+    "title": "唇亡齿寒"
+   }
   },
   "退避三舍": {
    "id": "cy-026",
-   "url": "https://ciju.diuci.com/chengyu/cy-026/"
+   "url": "https://ciju.diuci.com/chengyu/cy-026/",
+   "story": {
+    "slug": "tui-bi-san-she",
+    "title": "退避三舍"
+   }
   },
   "草木皆兵": {
    "id": "cy-027",
-   "url": "https://ciju.diuci.com/chengyu/cy-027/"
+   "url": "https://ciju.diuci.com/chengyu/cy-027/",
+   "story": {
+    "slug": "cao-mu-jie-bing",
+    "title": "草木皆兵"
+   }
   },
   "指鹿为马": {
    "id": "cy-028",
-   "url": "https://ciju.diuci.com/chengyu/cy-028/"
+   "url": "https://ciju.diuci.com/chengyu/cy-028/",
+   "story": {
+    "slug": "zhi-lu-wei-ma",
+    "title": "指鹿为马"
+   }
   },
   "一字千金": {
    "id": "cy-029",
-   "url": "https://ciju.diuci.com/chengyu/cy-029/"
+   "url": "https://ciju.diuci.com/chengyu/cy-029/",
+   "story": {
+    "slug": "yi-zi-qian-jin",
+    "title": "一字千金"
+   }
   },
   "毛遂自荐": {
    "id": "cy-030",
@@ -10368,103 +10461,203 @@
   },
   "图穷匕见": {
    "id": "cy-031",
-   "url": "https://ciju.diuci.com/chengyu/cy-031/"
+   "url": "https://ciju.diuci.com/chengyu/cy-031/",
+   "story": {
+    "slug": "tu-qiong-bi-xian",
+    "title": "图穷匕见"
+   }
   },
   "惊弓之鸟": {
    "id": "cy-032",
-   "url": "https://ciju.diuci.com/chengyu/cy-032/"
+   "url": "https://ciju.diuci.com/chengyu/cy-032/",
+   "story": {
+    "slug": "jing-gong-zhi-niao",
+    "title": "惊弓之鸟"
+   }
   },
   "鹬蚌相争": {
    "id": "cy-033",
-   "url": "https://ciju.diuci.com/chengyu/cy-033/"
+   "url": "https://ciju.diuci.com/chengyu/cy-033/",
+   "story": {
+    "slug": "yu-bang-xiang-zheng",
+    "title": "鹬蚌相争"
+   }
   },
   "螳螂捕蝉": {
    "id": "cy-034",
-   "url": "https://ciju.diuci.com/chengyu/cy-034/"
+   "url": "https://ciju.diuci.com/chengyu/cy-034/",
+   "story": {
+    "slug": "tang-lang-bu-chan",
+    "title": "螳螂捕蝉"
+   }
   },
   "朝三暮四": {
    "id": "cy-035",
-   "url": "https://ciju.diuci.com/chengyu/cy-035/"
+   "url": "https://ciju.diuci.com/chengyu/cy-035/",
+   "story": {
+    "slug": "chao-san-mu-si",
+    "title": "朝三暮四"
+   }
   },
   "东施效颦": {
    "id": "cy-036",
-   "url": "https://ciju.diuci.com/chengyu/cy-036/"
+   "url": "https://ciju.diuci.com/chengyu/cy-036/",
+   "story": {
+    "slug": "dong-shi-xiao-pin",
+    "title": "东施效颦"
+   }
   },
   "庖丁解牛": {
    "id": "cy-037",
-   "url": "https://ciju.diuci.com/chengyu/cy-037/"
+   "url": "https://ciju.diuci.com/chengyu/cy-037/",
+   "story": {
+    "slug": "pao-ding-jie-niu",
+    "title": "庖丁解牛"
+   }
   },
   "庄周梦蝶": {
    "id": "cy-038",
-   "url": "https://ciju.diuci.com/chengyu/cy-038/"
+   "url": "https://ciju.diuci.com/chengyu/cy-038/",
+   "story": {
+    "slug": "zhuang-zhou-meng-die",
+    "title": "庄周梦蝶"
+   }
   },
   "螳臂当车": {
    "id": "cy-039",
-   "url": "https://ciju.diuci.com/chengyu/cy-039/"
+   "url": "https://ciju.diuci.com/chengyu/cy-039/",
+   "story": {
+    "slug": "tang-bi-dang-che",
+    "title": "螳臂当车"
+   }
   },
   "相濡以沫": {
    "id": "cy-040",
-   "url": "https://ciju.diuci.com/chengyu/cy-040/"
+   "url": "https://ciju.diuci.com/chengyu/cy-040/",
+   "story": {
+    "slug": "xiang-ru-yi-mo",
+    "title": "相濡以沫"
+   }
   },
   "大器晚成": {
    "id": "cy-041",
-   "url": "https://ciju.diuci.com/chengyu/cy-041/"
+   "url": "https://ciju.diuci.com/chengyu/cy-041/",
+   "story": {
+    "slug": "da-qi-wan-cheng",
+    "title": "大器晚成"
+   }
   },
   "鹏程万里": {
    "id": "cy-042",
-   "url": "https://ciju.diuci.com/chengyu/cy-042/"
+   "url": "https://ciju.diuci.com/chengyu/cy-042/",
+   "story": {
+    "slug": "peng-cheng-wan-li",
+    "title": "鹏程万里"
+   }
   },
   "越俎代庖": {
    "id": "cy-043",
-   "url": "https://ciju.diuci.com/chengyu/cy-043/"
+   "url": "https://ciju.diuci.com/chengyu/cy-043/",
+   "story": {
+    "slug": "yue-zu-dai-pao",
+    "title": "越俎代庖"
+   }
   },
   "望洋兴叹": {
    "id": "cy-044",
-   "url": "https://ciju.diuci.com/chengyu/cy-044/"
+   "url": "https://ciju.diuci.com/chengyu/cy-044/",
+   "story": {
+    "slug": "wang-yang-xing-tan",
+    "title": "望洋兴叹"
+   }
   },
   "曲高和寡": {
    "id": "cy-045",
-   "url": "https://ciju.diuci.com/chengyu/cy-045/"
+   "url": "https://ciju.diuci.com/chengyu/cy-045/",
+   "story": {
+    "slug": "qu-gao-he-gua",
+    "title": "曲高和寡"
+   }
   },
   "高山流水": {
    "id": "cy-046",
-   "url": "https://ciju.diuci.com/chengyu/cy-046/"
+   "url": "https://ciju.diuci.com/chengyu/cy-046/",
+   "story": {
+    "slug": "gao-shan-liu-shui",
+    "title": "高山流水"
+   }
   },
   "熟能生巧": {
    "id": "cy-047",
-   "url": "https://ciju.diuci.com/chengyu/cy-047/"
+   "url": "https://ciju.diuci.com/chengyu/cy-047/",
+   "story": {
+    "slug": "shu-neng-sheng-qiao",
+    "title": "熟能生巧"
+   }
   },
   "三人成虎": {
    "id": "cy-048",
-   "url": "https://ciju.diuci.com/chengyu/cy-048/"
+   "url": "https://ciju.diuci.com/chengyu/cy-048/",
+   "story": {
+    "slug": "san-ren-cheng-hu",
+    "title": "三人成虎"
+   }
   },
   "半途而废": {
    "id": "cy-049",
-   "url": "https://ciju.diuci.com/chengyu/cy-049/"
+   "url": "https://ciju.diuci.com/chengyu/cy-049/",
+   "story": {
+    "slug": "ban-tu-er-fei",
+    "title": "半途而废"
+   }
   },
   "专心致志": {
    "id": "cy-050",
-   "url": "https://ciju.diuci.com/chengyu/cy-050/"
+   "url": "https://ciju.diuci.com/chengyu/cy-050/",
+   "story": {
+    "slug": "zhuan-xin-zhi-zhi",
+    "title": "专心致志"
+   }
   },
   "悬梁刺股": {
    "id": "cy-051",
-   "url": "https://ciju.diuci.com/chengyu/cy-051/"
+   "url": "https://ciju.diuci.com/chengyu/cy-051/",
+   "story": {
+    "slug": "xuan-liang-ci-gu",
+    "title": "悬梁刺股"
+   }
   },
   "凿壁偷光": {
    "id": "cy-052",
-   "url": "https://ciju.diuci.com/chengyu/cy-052/"
+   "url": "https://ciju.diuci.com/chengyu/cy-052/",
+   "story": {
+    "slug": "zao-bi-tou-guang",
+    "title": "凿壁偷光"
+   }
   },
   "囊萤映雪": {
    "id": "cy-053",
-   "url": "https://ciju.diuci.com/chengyu/cy-053/"
+   "url": "https://ciju.diuci.com/chengyu/cy-053/",
+   "story": {
+    "slug": "nang-ying-ying-xue",
+    "title": "囊萤映雪"
+   }
   },
   "闻鸡起舞": {
    "id": "cy-054",
-   "url": "https://ciju.diuci.com/chengyu/cy-054/"
+   "url": "https://ciju.diuci.com/chengyu/cy-054/",
+   "story": {
+    "slug": "wen-ji-qi-wu",
+    "title": "闻鸡起舞"
+   }
   },
   "程门立雪": {
    "id": "cy-055",
-   "url": "https://ciju.diuci.com/chengyu/cy-055/"
+   "url": "https://ciju.diuci.com/chengyu/cy-055/",
+   "story": {
+    "slug": "cheng-men-li-xue",
+    "title": "程门立雪"
+   }
   },
   "三顾茅庐": {
    "id": "cy-056",
@@ -10476,39 +10669,75 @@
   },
   "鞠躬尽瘁": {
    "id": "cy-057",
-   "url": "https://ciju.diuci.com/chengyu/cy-057/"
+   "url": "https://ciju.diuci.com/chengyu/cy-057/",
+   "story": {
+    "slug": "ju-gong-jin-cui",
+    "title": "鞠躬尽瘁"
+   }
   },
   "门庭若市": {
    "id": "cy-058",
-   "url": "https://ciju.diuci.com/chengyu/cy-058/"
+   "url": "https://ciju.diuci.com/chengyu/cy-058/",
+   "story": {
+    "slug": "men-ting-ruo-shi",
+    "title": "门庭若市"
+   }
   },
   "一鸣惊人": {
    "id": "cy-059",
-   "url": "https://ciju.diuci.com/chengyu/cy-059/"
+   "url": "https://ciju.diuci.com/chengyu/cy-059/",
+   "story": {
+    "slug": "yi-ming-jing-ren",
+    "title": "一鸣惊人"
+   }
   },
   "一鼓作气": {
    "id": "cy-060",
-   "url": "https://ciju.diuci.com/chengyu/cy-060/"
+   "url": "https://ciju.diuci.com/chengyu/cy-060/",
+   "story": {
+    "slug": "yi-gu-zuo-qi",
+    "title": "一鼓作气"
+   }
   },
   "入木三分": {
    "id": "cy-061",
-   "url": "https://ciju.diuci.com/chengyu/cy-061/"
+   "url": "https://ciju.diuci.com/chengyu/cy-061/",
+   "story": {
+    "slug": "ru-mu-san-fen",
+    "title": "入木三分"
+   }
   },
   "洛阳纸贵": {
    "id": "cy-062",
-   "url": "https://ciju.diuci.com/chengyu/cy-062/"
+   "url": "https://ciju.diuci.com/chengyu/cy-062/",
+   "story": {
+    "slug": "luo-yang-zhi-gui",
+    "title": "洛阳纸贵"
+   }
   },
   "江郎才尽": {
    "id": "cy-063",
-   "url": "https://ciju.diuci.com/chengyu/cy-063/"
+   "url": "https://ciju.diuci.com/chengyu/cy-063/",
+   "story": {
+    "slug": "jiang-lang-cai-jin",
+    "title": "江郎才尽"
+   }
   },
   "韦编三绝": {
    "id": "cy-064",
-   "url": "https://ciju.diuci.com/chengyu/cy-064/"
+   "url": "https://ciju.diuci.com/chengyu/cy-064/",
+   "story": {
+    "slug": "wei-bian-san-jue",
+    "title": "韦编三绝"
+   }
   },
   "开卷有益": {
    "id": "cy-065",
-   "url": "https://ciju.diuci.com/chengyu/cy-065/"
+   "url": "https://ciju.diuci.com/chengyu/cy-065/",
+   "story": {
+    "slug": "kai-juan-you-yi",
+    "title": "开卷有益"
+   }
   },
   "手不释卷": {
    "id": "cy-066",
@@ -10520,23 +10749,43 @@
   },
   "废寝忘食": {
    "id": "cy-067",
-   "url": "https://ciju.diuci.com/chengyu/cy-067/"
+   "url": "https://ciju.diuci.com/chengyu/cy-067/",
+   "story": {
+    "slug": "fei-qin-wang-shi",
+    "title": "废寝忘食"
+   }
   },
   "呕心沥血": {
    "id": "cy-068",
-   "url": "https://ciju.diuci.com/chengyu/cy-068/"
+   "url": "https://ciju.diuci.com/chengyu/cy-068/",
+   "story": {
+    "slug": "ou-xin-li-xue",
+    "title": "呕心沥血"
+   }
   },
   "锲而不舍": {
    "id": "cy-069",
-   "url": "https://ciju.diuci.com/chengyu/cy-069/"
+   "url": "https://ciju.diuci.com/chengyu/cy-069/",
+   "story": {
+    "slug": "qing-chu-yu-lan",
+    "title": "青出于蓝"
+   }
   },
   "持之以恒": {
    "id": "cy-070",
-   "url": "https://ciju.diuci.com/chengyu/cy-070/"
+   "url": "https://ciju.diuci.com/chengyu/cy-070/",
+   "story": {
+    "slug": "chi-zhi-yi-heng",
+    "title": "持之以恒"
+   }
   },
   "水滴石穿": {
    "id": "cy-071",
-   "url": "https://ciju.diuci.com/chengyu/cy-071/"
+   "url": "https://ciju.diuci.com/chengyu/cy-071/",
+   "story": {
+    "slug": "shui-di-shi-chuan",
+    "title": "水滴石穿"
+   }
   },
   "脱颖而出": {
    "id": "cy-072",
@@ -10548,15 +10797,27 @@
   },
   "锦上添花": {
    "id": "cy-073",
-   "url": "https://ciju.diuci.com/chengyu/cy-073/"
+   "url": "https://ciju.diuci.com/chengyu/cy-073/",
+   "story": {
+    "slug": "jin-shang-tian-hua",
+    "title": "锦上添花"
+   }
   },
   "雪中送炭": {
    "id": "cy-074",
-   "url": "https://ciju.diuci.com/chengyu/cy-074/"
+   "url": "https://ciju.diuci.com/chengyu/cy-074/",
+   "story": {
+    "slug": "xue-zhong-song-tan",
+    "title": "雪中送炭"
+   }
   },
   "画龙点睛": {
    "id": "cy-075",
-   "url": "https://ciju.diuci.com/chengyu/cy-075/"
+   "url": "https://ciju.diuci.com/chengyu/cy-075/",
+   "story": {
+    "slug": "hua-long-dian-jing",
+    "title": "画龙点睛"
+   }
   },
   "胸有成竹": {
    "id": "cy-076",
@@ -10568,31 +10829,59 @@
   },
   "点石成金": {
    "id": "cy-077",
-   "url": "https://ciju.diuci.com/chengyu/cy-077/"
+   "url": "https://ciju.diuci.com/chengyu/cy-077/",
+   "story": {
+    "slug": "dian-shi-cheng-jin",
+    "title": "点石成金"
+   }
   },
   "妙笔生花": {
    "id": "cy-078",
-   "url": "https://ciju.diuci.com/chengyu/cy-078/"
+   "url": "https://ciju.diuci.com/chengyu/cy-078/",
+   "story": {
+    "slug": "miao-bi-sheng-hua",
+    "title": "妙笔生花"
+   }
   },
   "望穿秋水": {
    "id": "cy-079",
-   "url": "https://ciju.diuci.com/chengyu/cy-079/"
+   "url": "https://ciju.diuci.com/chengyu/cy-079/",
+   "story": {
+    "slug": "wang-chuan-qiu-shui",
+    "title": "望穿秋水"
+   }
   },
   "沉鱼落雁": {
    "id": "cy-080",
-   "url": "https://ciju.diuci.com/chengyu/cy-080/"
+   "url": "https://ciju.diuci.com/chengyu/cy-080/",
+   "story": {
+    "slug": "chen-yu-luo-yan",
+    "title": "沉鱼落雁"
+   }
   },
   "才高八斗": {
    "id": "cy-081",
-   "url": "https://ciju.diuci.com/chengyu/cy-081/"
+   "url": "https://ciju.diuci.com/chengyu/cy-081/",
+   "story": {
+    "slug": "cai-gao-ba-dou",
+    "title": "才高八斗"
+   }
   },
   "学富五车": {
    "id": "cy-082",
-   "url": "https://ciju.diuci.com/chengyu/cy-082/"
+   "url": "https://ciju.diuci.com/chengyu/cy-082/",
+   "story": {
+    "slug": "xue-fu-wu-che",
+    "title": "学富五车"
+   }
   },
   "出口成章": {
    "id": "cy-083",
-   "url": "https://ciju.diuci.com/chengyu/cy-083/"
+   "url": "https://ciju.diuci.com/chengyu/cy-083/",
+   "story": {
+    "slug": "chu-kou-cheng-zhang",
+    "title": "出口成章"
+   }
   },
   "口若悬河": {
    "id": "cy-084",
@@ -10604,15 +10893,19 @@
   },
   "一诺千金": {
    "id": "cy-085",
-   "url": "https://ciju.diuci.com/chengyu/cy-085/"
+   "url": "https://ciju.diuci.com/chengyu/cy-085/",
+   "story": {
+    "slug": "yi-nuo-qian-jin",
+    "title": "一诺千金"
+   }
   },
   "同舟共济": {
    "id": "cy-086",
-   "url": "https://ciju.diuci.com/chengyu/cy-086/"
-  },
-  "众志成城": {
-   "id": "cy-087",
-   "url": "https://ciju.diuci.com/chengyu/cy-087/"
+   "url": "https://ciju.diuci.com/chengyu/cy-086/",
+   "story": {
+    "slug": "tong-zhou-gong-ji",
+    "title": "同舟共济"
+   }
   },
   "如鱼得水": {
    "id": "cy-088",
@@ -10630,173 +10923,1117 @@
     "title": "水落石出"
    }
   },
-  "水到渠成": {
-   "id": "cy-090",
-   "url": "https://ciju.diuci.com/chengyu/cy-090/"
-  },
   "独树一帜": {
    "id": "cy-091",
-   "url": "https://ciju.diuci.com/chengyu/cy-091/"
+   "url": "https://ciju.diuci.com/chengyu/cy-091/",
+   "story": {
+    "slug": "zheng-banqiao-hua-zhu",
+    "title": "郑板桥画竹"
+   }
   },
   "别开生面": {
    "id": "cy-092",
-   "url": "https://ciju.diuci.com/chengyu/cy-092/"
+   "url": "https://ciju.diuci.com/chengyu/cy-092/",
+   "story": {
+    "slug": "bie-kai-sheng-mian",
+    "title": "别开生面"
+   }
   },
   "明察秋毫": {
    "id": "cy-093",
-   "url": "https://ciju.diuci.com/chengyu/cy-093/"
+   "url": "https://ciju.diuci.com/chengyu/cy-093/",
+   "story": {
+    "slug": "mengzi-ming-cha-qiu-hao",
+    "title": "孟子明察秋毫"
+   }
   },
   "五十步笑百步": {
    "id": "cy-094",
-   "url": "https://ciju.diuci.com/chengyu/cy-094/"
+   "url": "https://ciju.diuci.com/chengyu/cy-094/",
+   "story": {
+    "slug": "wu-shi-bu-xiao-bai-bu",
+    "title": "五十步笑百步"
+   }
   },
   "缘木求鱼": {
    "id": "cy-095",
-   "url": "https://ciju.diuci.com/chengyu/cy-095/"
+   "url": "https://ciju.diuci.com/chengyu/cy-095/",
+   "story": {
+    "slug": "yuan-mu-qiu-yu",
+    "title": "缘木求鱼"
+   }
   },
   "出类拔萃": {
    "id": "cy-096",
    "url": "https://ciju.diuci.com/chengyu/cy-096/"
   },
-  "事半功倍": {
-   "id": "cy-097",
-   "url": "https://ciju.diuci.com/chengyu/cy-097/"
-  },
   "舍生取义": {
    "id": "cy-098",
-   "url": "https://ciju.diuci.com/chengyu/cy-098/"
+   "url": "https://ciju.diuci.com/chengyu/cy-098/",
+   "story": {
+    "slug": "she-sheng-qu-yi",
+    "title": "舍生取义"
+   }
   },
   "不耻下问": {
    "id": "cy-099",
-   "url": "https://ciju.diuci.com/chengyu/cy-099/"
+   "url": "https://ciju.diuci.com/chengyu/cy-099/",
+   "story": {
+    "slug": "bu-chi-xia-wen",
+    "title": "不耻下问"
+   }
   },
   "学而不厌": {
    "id": "cy-100",
    "url": "https://ciju.diuci.com/chengyu/cy-100/"
   },
+  "胯下之辱": {
+   "id": "cy-1001",
+   "url": "https://ciju.diuci.com/chengyu/cy-1001/",
+   "story": {
+    "slug": "kua-xia-zhi-ru",
+    "title": "胯下之辱"
+   }
+  },
+  "问鼎中原": {
+   "id": "cy-1002",
+   "url": "https://ciju.diuci.com/chengyu/cy-1002/",
+   "story": {
+    "slug": "wen-ding-zhong-yuan",
+    "title": "问鼎中原"
+   }
+  },
+  "焚书坑儒": {
+   "id": "cy-1003",
+   "url": "https://ciju.diuci.com/chengyu/cy-1003/",
+   "story": {
+    "slug": "fen-shu-keng-ru",
+    "title": "焚书坑儒"
+   }
+  },
+  "揭竿而起": {
+   "id": "cy-1004",
+   "url": "https://ciju.diuci.com/chengyu/cy-1004/",
+   "story": {
+    "slug": "jie-gan-er-qi",
+    "title": "揭竿而起"
+   }
+  },
+  "霸王别姬": {
+   "id": "cy-1005",
+   "url": "https://ciju.diuci.com/chengyu/cy-1005/",
+   "story": {
+    "slug": "ba-wang-bie-ji",
+    "title": "霸王别姬"
+   }
+  },
+  "嗟来之食": {
+   "id": "cy-1006",
+   "url": "https://ciju.diuci.com/chengyu/cy-1006/",
+   "story": {
+    "slug": "jie-lai-zhi-shi",
+    "title": "嗟来之食"
+   }
+  },
+  "七擒七纵": {
+   "id": "cy-1007",
+   "url": "https://ciju.diuci.com/chengyu/cy-1007/",
+   "story": {
+    "slug": "qi-qin-qi-zong",
+    "title": "七擒七纵"
+   }
+  },
+  "涸辙之鲋": {
+   "id": "cy-1008",
+   "url": "https://ciju.diuci.com/chengyu/cy-1008/",
+   "story": {
+    "slug": "he-zhe-zhi-fu",
+    "title": "涸辙之鲋"
+   }
+  },
+  "盘古开天": {
+   "id": "cy-1009",
+   "url": "https://ciju.diuci.com/chengyu/cy-1009/",
+   "story": {
+    "slug": "pan-gu-kai-tian",
+    "title": "盘古开天"
+   }
+  },
   "见贤思齐": {
    "id": "cy-101",
-   "url": "https://ciju.diuci.com/chengyu/cy-101/"
+   "url": "https://ciju.diuci.com/chengyu/cy-101/",
+   "story": {
+    "slug": "jian-xian-si-qi",
+    "title": "见贤思齐"
+   }
+  },
+  "女娲补天": {
+   "id": "cy-1010",
+   "url": "https://ciju.diuci.com/chengyu/cy-1010/",
+   "story": {
+    "slug": "nv-wa-bu-tian",
+    "title": "女娲补天"
+   }
+  },
+  "管宁割席": {
+   "id": "cy-1011",
+   "url": "https://ciju.diuci.com/chengyu/cy-1011/",
+   "story": {
+    "slug": "guan-ning-ge-xi",
+    "title": "管宁割席"
+   }
+  },
+  "咏絮之才": {
+   "id": "cy-1012",
+   "url": "https://ciju.diuci.com/chengyu/cy-1012/",
+   "story": {
+    "slug": "yong-xue",
+    "title": "咏雪"
+   }
+  },
+  "草船借箭": {
+   "id": "cy-1013",
+   "url": "https://ciju.diuci.com/chengyu/cy-1013/",
+   "story": {
+    "slug": "cao-chuan-jie-jian",
+    "title": "草船借箭"
+   }
+  },
+  "项庄舞剑": {
+   "id": "cy-1014",
+   "url": "https://ciju.diuci.com/chengyu/cy-1014/",
+   "story": {
+    "slug": "hong-men-yan",
+    "title": "鸿门宴"
+   }
+  },
+  "推敲": {
+   "id": "cy-1015",
+   "url": "https://ciju.diuci.com/chengyu/cy-1015/",
+   "story": {
+    "slug": "tui-qiao",
+    "title": "推敲"
+   }
+  },
+  "管鲍之交": {
+   "id": "cy-1016",
+   "url": "https://ciju.diuci.com/chengyu/cy-1016/",
+   "story": {
+    "slug": "guan-bao-zhi-jiao",
+    "title": "管鲍之交"
+   }
+  },
+  "老马识途": {
+   "id": "cy-1017",
+   "url": "https://ciju.diuci.com/chengyu/cy-1017/",
+   "story": {
+    "slug": "lao-ma-shi-tu",
+    "title": "老马识途"
+   }
+  },
+  "投桃报李": {
+   "id": "cy-1018",
+   "url": "https://ciju.diuci.com/chengyu/cy-1018/",
+   "story": {
+    "slug": "tou-tao-bao-li",
+    "title": "投桃报李"
+   }
+  },
+  "他山之石": {
+   "id": "cy-1019",
+   "url": "https://ciju.diuci.com/chengyu/cy-1019/",
+   "story": {
+    "slug": "tou-tao-bao-li",
+    "title": "投桃报李"
+   }
   },
   "任重道远": {
    "id": "cy-102",
-   "url": "https://ciju.diuci.com/chengyu/cy-102/"
+   "url": "https://ciju.diuci.com/chengyu/cy-102/",
+   "story": {
+    "slug": "ren-zhong-dao-yuan",
+    "title": "任重道远"
+   }
+  },
+  "玉不琢不成器": {
+   "id": "cy-1020",
+   "url": "https://ciju.diuci.com/chengyu/cy-1020/",
+   "story": {
+    "slug": "yu-bu-zhuo-bu-cheng-qi",
+    "title": "玉不琢不成器"
+   }
+  },
+  "上善若水": {
+   "id": "cy-1021",
+   "url": "https://ciju.diuci.com/chengyu/cy-1021/",
+   "story": {
+    "slug": "shang-shan-ruo-shui",
+    "title": "上善若水"
+   }
+  },
+  "千里之行": {
+   "id": "cy-1022",
+   "url": "https://ciju.diuci.com/chengyu/cy-1022/",
+   "story": {
+    "slug": "shang-shan-ruo-shui",
+    "title": "上善若水"
+   }
+  },
+  "后羿射日": {
+   "id": "cy-1023",
+   "url": "https://ciju.diuci.com/chengyu/cy-1023/",
+   "story": {
+    "slug": "hou-yi-she-ri",
+    "title": "后羿射日"
+   }
+  },
+  "嫦娥奔月": {
+   "id": "cy-1024",
+   "url": "https://ciju.diuci.com/chengyu/cy-1024/",
+   "story": {
+    "slug": "chang-e-ben-yue",
+    "title": "嫦娥奔月"
+   }
+  },
+  "大禹治水": {
+   "id": "cy-1025",
+   "url": "https://ciju.diuci.com/chengyu/cy-1025/",
+   "story": {
+    "slug": "da-yu-zhi-shui",
+    "title": "大禹治水"
+   }
+  },
+  "田忌赛马": {
+   "id": "cy-1026",
+   "url": "https://ciju.diuci.com/chengyu/cy-1026/",
+   "story": {
+    "slug": "tian-ji-sai-ma",
+    "title": "田忌赛马"
+   }
+  },
+  "孺子可教": {
+   "id": "cy-1027",
+   "url": "https://ciju.diuci.com/chengyu/cy-1027/",
+   "story": {
+    "slug": "ru-zi-ke-jiao",
+    "title": "孺子可教"
+   }
+  },
+  "一饭千金": {
+   "id": "cy-1028",
+   "url": "https://ciju.diuci.com/chengyu/cy-1028/",
+   "story": {
+    "slug": "yi-fan-qian-jin",
+    "title": "一饭千金"
+   }
+  },
+  "七步成诗": {
+   "id": "cy-1029",
+   "url": "https://ciju.diuci.com/chengyu/cy-1029/",
+   "story": {
+    "slug": "qi-bu-cheng-shi",
+    "title": "七步成诗"
+   }
   },
   "岁寒松柏": {
    "id": "cy-103",
-   "url": "https://ciju.diuci.com/chengyu/cy-103/"
+   "url": "https://ciju.diuci.com/chengyu/cy-103/",
+   "story": {
+    "slug": "sui-han-song-bai",
+    "title": "岁寒松柏"
+   }
+  },
+  "煮豆燃萁": {
+   "id": "cy-1030",
+   "url": "https://ciju.diuci.com/chengyu/cy-1030/",
+   "story": {
+    "slug": "qi-bu-cheng-shi",
+    "title": "七步成诗"
+   }
+  },
+  "东床快婿": {
+   "id": "cy-1031",
+   "url": "https://ciju.diuci.com/chengyu/cy-1031/",
+   "story": {
+    "slug": "dong-chuang-kuai-xu",
+    "title": "东床快婿"
+   }
+  },
+  "渐入佳境": {
+   "id": "cy-1032",
+   "url": "https://ciju.diuci.com/chengyu/cy-1032/",
+   "story": {
+    "slug": "jian-ru-jia-jing",
+    "title": "渐入佳境"
+   }
+  },
+  "一往情深": {
+   "id": "cy-1033",
+   "url": "https://ciju.diuci.com/chengyu/cy-1033/",
+   "story": {
+    "slug": "yi-wang-qing-shen",
+    "title": "一往情深"
+   }
+  },
+  "中流击楫": {
+   "id": "cy-1034",
+   "url": "https://ciju.diuci.com/chengyu/cy-1034/",
+   "story": {
+    "slug": "zhong-liu-ji-ji",
+    "title": "中流击楫"
+   }
+  },
+  "画荻教子": {
+   "id": "cy-1035",
+   "url": "https://ciju.diuci.com/chengyu/cy-1035/",
+   "story": {
+    "slug": "hua-di-jiao-zi",
+    "title": "画荻教子"
+   }
+  },
+  "苏武牧羊": {
+   "id": "cy-1036",
+   "url": "https://ciju.diuci.com/chengyu/cy-1036/",
+   "story": {
+    "slug": "su-wu-mu-yang",
+    "title": "苏武牧羊"
+   }
+  },
+  "萧规曹随": {
+   "id": "cy-1037",
+   "url": "https://ciju.diuci.com/chengyu/cy-1037/",
+   "story": {
+    "slug": "xiao-gui-cao-sui",
+    "title": "萧规曹随"
+   }
+  },
+  "封狼居胥": {
+   "id": "cy-1038",
+   "url": "https://ciju.diuci.com/chengyu/cy-1038/",
+   "story": {
+    "slug": "feng-lang-ju-xu",
+    "title": "封狼居胥"
+   }
+  },
+  "桃李成蹊": {
+   "id": "cy-1039",
+   "url": "https://ciju.diuci.com/chengyu/cy-1039/",
+   "story": {
+    "slug": "tao-li-cheng-xi",
+    "title": "桃李成蹊"
+   }
   },
   "择善而从": {
    "id": "cy-104",
-   "url": "https://ciju.diuci.com/chengyu/cy-104/"
+   "url": "https://ciju.diuci.com/chengyu/cy-104/",
+   "story": {
+    "slug": "jian-xian-si-qi",
+    "title": "见贤思齐"
+   }
+  },
+  "昭君出塞": {
+   "id": "cy-1040",
+   "url": "https://ciju.diuci.com/chengyu/cy-1040/",
+   "story": {
+    "slug": "zhao-jun-chu-sai",
+    "title": "昭君出塞"
+   }
+  },
+  "人面桃花": {
+   "id": "cy-1041",
+   "url": "https://ciju.diuci.com/chengyu/cy-1041/",
+   "story": {
+    "slug": "ren-mian-tao-hua",
+    "title": "人面桃花"
+   }
+  },
+  "一字之师": {
+   "id": "cy-1042",
+   "url": "https://ciju.diuci.com/chengyu/cy-1042/",
+   "story": {
+    "slug": "yi-zi-zhi-shi",
+    "title": "一字之师"
+   }
+  },
+  "近水楼台": {
+   "id": "cy-1043",
+   "url": "https://ciju.diuci.com/chengyu/cy-1043/",
+   "story": {
+    "slug": "jin-shui-lou-tai",
+    "title": "近水楼台"
+   }
+  },
+  "醉翁之意": {
+   "id": "cy-1044",
+   "url": "https://ciju.diuci.com/chengyu/cy-1044/",
+   "story": {
+    "slug": "zui-weng-zhi-yi",
+    "title": "醉翁之意"
+   }
+  },
+  "明日黄花": {
+   "id": "cy-1045",
+   "url": "https://ciju.diuci.com/chengyu/cy-1045/",
+   "story": {
+    "slug": "ming-ri-huang-hua",
+    "title": "明日黄花"
+   }
+  },
+  "雪泥鸿爪": {
+   "id": "cy-1046",
+   "url": "https://ciju.diuci.com/chengyu/cy-1046/",
+   "story": {
+    "slug": "xue-ni-hong-zhao",
+    "title": "雪泥鸿爪"
+   }
+  },
+  "出淤泥而不染": {
+   "id": "cy-1047",
+   "url": "https://ciju.diuci.com/chengyu/cy-1047/",
+   "story": {
+    "slug": "chu-yu-ni-er-bu-ran",
+    "title": "出淤泥而不染"
+   }
+  },
+  "精忠报国": {
+   "id": "cy-1048",
+   "url": "https://ciju.diuci.com/chengyu/cy-1048/",
+   "story": {
+    "slug": "jing-zhong-bao-guo",
+    "title": "精忠报国"
+   }
+  },
+  "知行合一": {
+   "id": "cy-1049",
+   "url": "https://ciju.diuci.com/chengyu/cy-1049/",
+   "story": {
+    "slug": "zhi-xing-he-yi",
+    "title": "知行合一"
+   }
   },
   "自强不息": {
    "id": "cy-105",
-   "url": "https://ciju.diuci.com/chengyu/cy-105/"
+   "url": "https://ciju.diuci.com/chengyu/cy-105/",
+   "story": {
+    "slug": "zi-qiang-bu-xi",
+    "title": "自强不息"
+   }
+  },
+  "替父从军": {
+   "id": "cy-1050",
+   "url": "https://ciju.diuci.com/chengyu/cy-1050/",
+   "story": {
+    "slug": "ti-fu-cong-jun",
+    "title": "替父从军"
+   }
+  },
+  "逼上梁山": {
+   "id": "cy-1051",
+   "url": "https://ciju.diuci.com/chengyu/cy-1051/",
+   "story": {
+    "slug": "bi-shang-liang-shan",
+    "title": "逼上梁山"
+   }
+  },
+  "世态炎凉": {
+   "id": "cy-1052",
+   "url": "https://ciju.diuci.com/chengyu/cy-1052/",
+   "story": {
+    "slug": "fan-jin-zhong-ju",
+    "title": "范进中举"
+   }
+  },
+  "急中生智": {
+   "id": "cy-1053",
+   "url": "https://ciju.diuci.com/chengyu/cy-1053/",
+   "story": {
+    "slug": "si-ma-guang-za-gang",
+    "title": "司马光砸缸"
+   }
+  },
+  "上下求索": {
+   "id": "cy-1054",
+   "url": "https://ciju.diuci.com/chengyu/cy-1054/",
+   "story": {
+    "slug": "shang-xia-qiu-suo",
+    "title": "上下求索"
+   }
+  },
+  "忍辱负重": {
+   "id": "cy-1055",
+   "url": "https://ciju.diuci.com/chengyu/cy-1055/",
+   "story": {
+    "slug": "ren-ru-fu-zhong",
+    "title": "忍辱负重"
+   }
+  },
+  "凿空西域": {
+   "id": "cy-1056",
+   "url": "https://ciju.diuci.com/chengyu/cy-1056/",
+   "story": {
+    "slug": "zao-kong-xi-yu",
+    "title": "凿空西域"
+   }
+  },
+  "董狐直笔": {
+   "id": "cy-1057",
+   "url": "https://ciju.diuci.com/chengyu/cy-1057/",
+   "story": {
+    "slug": "dong-hu-zhi-bi",
+    "title": "董狐直笔"
+   }
+  },
+  "刮骨疗毒": {
+   "id": "cy-1058",
+   "url": "https://ciju.diuci.com/chengyu/cy-1058/",
+   "story": {
+    "slug": "gua-gu-liao-du",
+    "title": "刮骨疗毒"
+   }
+  },
+  "世外桃源": {
+   "id": "cy-1059",
+   "url": "https://ciju.diuci.com/chengyu/cy-1059/",
+   "story": {
+    "slug": "shi-wai-tao-yuan",
+    "title": "世外桃源"
+   }
   },
   "厚德载物": {
    "id": "cy-106",
-   "url": "https://ciju.diuci.com/chengyu/cy-106/"
+   "url": "https://ciju.diuci.com/chengyu/cy-106/",
+   "story": {
+    "slug": "zi-qiang-bu-xi",
+    "title": "自强不息"
+   }
   },
-  "积少成多": {
-   "id": "cy-107",
-   "url": "https://ciju.diuci.com/chengyu/cy-107/"
+  "鹊桥相会": {
+   "id": "cy-1060",
+   "url": "https://ciju.diuci.com/chengyu/cy-1060/",
+   "story": {
+    "slug": "niu-lang-zhi-nv",
+    "title": "牛郎织女"
+   }
+  },
+  "孟母三迁": {
+   "id": "cy-1061",
+   "url": "https://ciju.diuci.com/chengyu/cy-1061/",
+   "story": {
+    "slug": "meng-mu-san-qian",
+    "title": "孟母三迁"
+   }
+  },
+  "孔融让梨": {
+   "id": "cy-1062",
+   "url": "https://ciju.diuci.com/chengyu/cy-1062/",
+   "story": {
+    "slug": "kong-rong-rang-li",
+    "title": "孔融让梨"
+   }
+  },
+  "徙木立信": {
+   "id": "cy-1063",
+   "url": "https://ciju.diuci.com/chengyu/cy-1063/",
+   "story": {
+    "slug": "shang-yang-li-mu",
+    "title": "商鞅徙木立信"
+   }
+  },
+  "鸡鸣狗盗": {
+   "id": "cy-1064",
+   "url": "https://ciju.diuci.com/chengyu/cy-1064/",
+   "story": {
+    "slug": "meng-chang-jun-ji-ming-gou-dao",
+    "title": "鸡鸣狗盗"
+   }
+  },
+  "老妪能解": {
+   "id": "cy-1065",
+   "url": "https://ciju.diuci.com/chengyu/cy-1065/",
+   "story": {
+    "slug": "bai-juyi-lao-yu-neng-jie",
+    "title": "白居易与老妪能解"
+   }
+  },
+  "乘风破浪": {
+   "id": "cy-1066",
+   "url": "https://ciju.diuci.com/chengyu/cy-1066/",
+   "story": {
+    "slug": "zong-que-chang-feng-po-lang",
+    "title": "宗悫乘风破浪"
+   }
+  },
+  "巧夺天工": {
+   "id": "cy-1067",
+   "url": "https://ciju.diuci.com/chengyu/cy-1067/",
+   "story": {
+    "slug": "lu-ban-qiao-duo-tian-gong",
+    "title": "鲁班巧夺天工"
+   }
+  },
+  "天下为公": {
+   "id": "cy-1068",
+   "url": "https://ciju.diuci.com/chengyu/cy-1068/",
+   "story": {
+    "slug": "yao-shun-shan-rang",
+    "title": "尧舜禅让"
+   }
+  },
+  "一匡天下": {
+   "id": "cy-1069",
+   "url": "https://ciju.diuci.com/chengyu/cy-1069/",
+   "story": {
+    "slug": "qi-huan-gong-cheng-ba",
+    "title": "齐桓公称霸"
+   }
+  },
+  "鸟尽弓藏": {
+   "id": "cy-1070",
+   "url": "https://ciju.diuci.com/chengyu/cy-1070/",
+   "story": {
+    "slug": "fan-li-gong-cheng-shen-tui",
+    "title": "范蠡功成身退"
+   }
+  },
+  "宽猛相济": {
+   "id": "cy-1071",
+   "url": "https://ciju.diuci.com/chengyu/cy-1071/",
+   "story": {
+    "slug": "zi-chan-zhu-xing-shu",
+    "title": "子产铸刑书"
+   }
+  },
+  "不贪为宝": {
+   "id": "cy-1072",
+   "url": "https://ciju.diuci.com/chengyu/cy-1072/",
+   "story": {
+    "slug": "zi-han-yi-bu-tan-wei-bao",
+    "title": "子罕以不贪为宝"
+   }
+  },
+  "纵横捭阖": {
+   "id": "cy-1073",
+   "url": "https://ciju.diuci.com/chengyu/cy-1073/",
+   "story": {
+    "slug": "su-qin-he-zong",
+    "title": "苏秦合纵"
+   }
+  },
+  "胡服骑射": {
+   "id": "cy-1074",
+   "url": "https://ciju.diuci.com/chengyu/cy-1074/",
+   "story": {
+    "slug": "zhao-wuling-wang-hufu-qishe",
+    "title": "赵武灵王胡服骑射"
+   }
+  },
+  "讳疾忌医": {
+   "id": "cy-1075",
+   "url": "https://ciju.diuci.com/chengyu/cy-1075/",
+   "story": {
+    "slug": "bian-que-jian-cai-huan-gong",
+    "title": "扁鹊见蔡桓公"
+   }
+  },
+  "窃符救赵": {
+   "id": "cy-1076",
+   "url": "https://ciju.diuci.com/chengyu/cy-1076/",
+   "story": {
+    "slug": "xinling-jun-qie-fu-jiu-zhao",
+    "title": "信陵君窃符救赵"
+   }
+  },
+  "狡兔三窟": {
+   "id": "cy-1077",
+   "url": "https://ciju.diuci.com/chengyu/cy-1077/",
+   "story": {
+    "slug": "feng-xuan-ke-meng-chang-jun",
+    "title": "冯谖客孟尝君"
+   }
+  },
+  "排难解纷": {
+   "id": "cy-1078",
+   "url": "https://ciju.diuci.com/chengyu/cy-1078/",
+   "story": {
+    "slug": "lu-zhonglian-yi-bu-di-qin",
+    "title": "鲁仲连义不帝秦"
+   }
+  },
+  "墨守成规": {
+   "id": "cy-1079",
+   "url": "https://ciju.diuci.com/chengyu/cy-1079/",
+   "story": {
+    "slug": "mo-zi-zhi-chu-gong-song",
+    "title": "墨子止楚攻宋"
+   }
   },
   "防微杜渐": {
    "id": "cy-108",
-   "url": "https://ciju.diuci.com/chengyu/cy-108/"
+   "url": "https://ciju.diuci.com/chengyu/cy-108/",
+   "story": {
+    "slug": "fang-wei-du-jian",
+    "title": "防微杜渐"
+   }
+  },
+  "国士无双": {
+   "id": "cy-1080",
+   "url": "https://ciju.diuci.com/chengyu/cy-1080/",
+   "story": {
+    "slug": "xiao-he-yue-xia-zhui-han-xin",
+    "title": "萧何月下追韩信"
+   }
+  },
+  "扇枕温席": {
+   "id": "cy-1081",
+   "url": "https://ciju.diuci.com/chengyu/cy-1081/",
+   "story": {
+    "slug": "huang-xiang-wen-xi",
+    "title": "黄香温席"
+   }
+  },
+  "不欺暗室": {
+   "id": "cy-1082",
+   "url": "https://ciju.diuci.com/chengyu/cy-1082/",
+   "story": {
+    "slug": "yang-zhen-mu-ye-que-jin",
+    "title": "杨震暮夜却金"
+   }
+  },
+  "白帝托孤": {
+   "id": "cy-1083",
+   "url": "https://ciju.diuci.com/chengyu/cy-1083/",
+   "story": {
+    "slug": "liu-bei-tuo-gu-bai-di-cheng",
+    "title": "白帝城托孤"
+   }
+  },
+  "新亭对泣": {
+   "id": "cy-1084",
+   "url": "https://ciju.diuci.com/chengyu/cy-1084/",
+   "story": {
+    "slug": "wang-dao-xin-ting-dui-qi",
+    "title": "王导新亭对泣"
+   }
+  },
+  "开科取士": {
+   "id": "cy-1085",
+   "url": "https://ciju.diuci.com/chengyu/cy-1085/",
+   "story": {
+    "slug": "sui-yangdi-chuang-jin-shi-ke",
+    "title": "隋炀帝设进士科"
+   }
+  },
+  "兼听则明": {
+   "id": "cy-1086",
+   "url": "https://ciju.diuci.com/chengyu/cy-1086/",
+   "story": {
+    "slug": "taizong-wei-zheng-jian",
+    "title": "唐太宗与魏征"
+   }
+  },
+  "以人为镜": {
+   "id": "cy-1087",
+   "url": "https://ciju.diuci.com/chengyu/cy-1087/",
+   "story": {
+    "slug": "taizong-wei-zheng-jian",
+    "title": "唐太宗与魏征"
+   }
+  },
+  "泯然众人": {
+   "id": "cy-1088",
+   "url": "https://ciju.diuci.com/chengyu/cy-1088/",
+   "story": {
+    "slug": "wang-anshi-shang-zhongyong",
+    "title": "王安石与《伤仲永》"
+   }
+  },
+  "格物致知": {
+   "id": "cy-1089",
+   "url": "https://ciju.diuci.com/chengyu/cy-1089/",
+   "story": {
+    "slug": "shen-kuo-mengxi-bitan",
+    "title": "沈括与《梦溪笔谈》"
+   }
   },
   "实事求是": {
    "id": "cy-109",
-   "url": "https://ciju.diuci.com/chengyu/cy-109/"
+   "url": "https://ciju.diuci.com/chengyu/cy-109/",
+   "story": {
+    "slug": "shi-shi-qiu-shi",
+    "title": "实事求是"
+   }
+  },
+  "文以载道": {
+   "id": "cy-1090",
+   "url": "https://ciju.diuci.com/chengyu/cy-1090/",
+   "story": {
+    "slug": "han-yu-jian-ying-fo-gu",
+    "title": "韩愈谏迎佛骨"
+   }
+  },
+  "浩然正气": {
+   "id": "cy-1091",
+   "url": "https://ciju.diuci.com/chengyu/cy-1091/",
+   "story": {
+    "slug": "wen-tianxiang-guoling-dingyang",
+    "title": "文天祥过零丁洋"
+   }
+  },
+  "感天动地": {
+   "id": "cy-1092",
+   "url": "https://ciju.diuci.com/chengyu/cy-1092/",
+   "story": {
+    "slug": "guan-hanqing-dou-e-yuan",
+    "title": "关汉卿与《窦娥冤》"
+   }
+  },
+  "独具匠心": {
+   "id": "cy-1093",
+   "url": "https://ciju.diuci.com/chengyu/cy-1093/",
+   "story": {
+    "slug": "wang-zhen-nongshu",
+    "title": "王祯与《农书》"
+   }
+  },
+  "书画同源": {
+   "id": "cy-1094",
+   "url": "https://ciju.diuci.com/chengyu/cy-1094/",
+   "story": {
+    "slug": "zhao-mengfu-shuhua",
+    "title": "赵孟頫书画双绝"
+   }
+  },
+  "家喻户晓": {
+   "id": "cy-1095",
+   "url": "https://ciju.diuci.com/chengyu/cy-1095/",
+   "story": {
+    "slug": "luo-guanzhong-sanguo-yanyi",
+    "title": "罗贯中与《三国演义》"
+   }
+  },
+  "中西合璧": {
+   "id": "cy-1096",
+   "url": "https://ciju.diuci.com/chengyu/cy-1096/",
+   "story": {
+    "slug": "xu-guangqi-yi-jihe-yuanben",
+    "title": "徐光启译《几何原本》"
+   }
+  },
+  "四海一家": {
+   "id": "cy-1097",
+   "url": "https://ciju.diuci.com/chengyu/cy-1097/",
+   "story": {
+    "slug": "zheng-he-xia-xiyang",
+    "title": "郑和七下西洋"
+   }
+  },
+  "力挽狂澜": {
+   "id": "cy-1098",
+   "url": "https://ciju.diuci.com/chengyu/cy-1098/",
+   "story": {
+    "slug": "yu-qian-baowei-beijing",
+    "title": "于谦保卫北京"
+   }
+  },
+  "不畏艰险": {
+   "id": "cy-1099",
+   "url": "https://ciju.diuci.com/chengyu/cy-1099/",
+   "story": {
+    "slug": "xu-xiake-youji",
+    "title": "徐霞客踏遍山河"
+   }
   },
   "铁杵磨针": {
    "id": "cy-110",
-   "url": "https://ciju.diuci.com/chengyu/cy-110/"
+   "url": "https://ciju.diuci.com/chengyu/cy-110/",
+   "story": {
+    "slug": "tie-chu-mo-zhen",
+    "title": "铁杵磨针"
+   }
+  },
+  "至情至性": {
+   "id": "cy-1100",
+   "url": "https://ciju.diuci.com/chengyu/cy-1100/",
+   "story": {
+    "slug": "tang-xianzu-mudanting",
+    "title": "汤显祖与《牡丹亭》"
+   }
+  },
+  "匹夫有责": {
+   "id": "cy-1101",
+   "url": "https://ciju.diuci.com/chengyu/cy-1101/",
+   "story": {
+    "slug": "gu-yanwu-tianxia-xingwang",
+    "title": "顾炎武天下兴亡"
+   }
+  },
+  "苦心孤诣": {
+   "id": "cy-1102",
+   "url": "https://ciju.diuci.com/chengyu/cy-1102/",
+   "story": {
+    "slug": "pu-songling-liuquan-chatan",
+    "title": "蒲松龄柳泉摆茶"
+   }
+  },
+  "物竞天择": {
+   "id": "cy-1103",
+   "url": "https://ciju.diuci.com/chengyu/cy-1103/",
+   "story": {
+    "slug": "yan-fu-tianyanlun",
+    "title": "严复译《天演论》"
+   }
+  },
+  "救亡图存": {
+   "id": "cy-1104",
+   "url": "https://ciju.diuci.com/chengyu/cy-1104/",
+   "story": {
+    "slug": "kang-youwei-gongche-shangshu",
+    "title": "康有为公车上书"
+   }
+  },
+  "赤子之心": {
+   "id": "cy-1105",
+   "url": "https://ciju.diuci.com/chengyu/cy-1105/",
+   "story": {
+    "slug": "qian-xuesen-gui-guo",
+    "title": "钱学森归国"
+   }
   },
   "拔苗助长": {
    "id": "cy-111",
-   "url": "https://ciju.diuci.com/chengyu/cy-111/"
+   "url": "https://ciju.diuci.com/chengyu/cy-111/",
+   "story": {
+    "slug": "ba-miao-zhu-zhang",
+    "title": "拔苗助长"
+   }
   },
   "南辕北辙": {
    "id": "cy-112",
-   "url": "https://ciju.diuci.com/chengyu/cy-112/"
+   "url": "https://ciju.diuci.com/chengyu/cy-112/",
+   "story": {
+    "slug": "nan-yuan-bei-zhe",
+    "title": "南辕北辙"
+   }
   },
   "画饼充饥": {
    "id": "cy-113",
-   "url": "https://ciju.diuci.com/chengyu/cy-113/"
+   "url": "https://ciju.diuci.com/chengyu/cy-113/",
+   "story": {
+    "slug": "hua-bing-chong-ji",
+    "title": "画饼充饥"
+   }
   },
   "名落孙山": {
    "id": "cy-114",
-   "url": "https://ciju.diuci.com/chengyu/cy-114/"
+   "url": "https://ciju.diuci.com/chengyu/cy-114/",
+   "story": {
+    "slug": "ming-luo-sun-shan",
+    "title": "名落孙山"
+   }
   },
   "一箭双雕": {
    "id": "cy-115",
-   "url": "https://ciju.diuci.com/chengyu/cy-115/"
+   "url": "https://ciju.diuci.com/chengyu/cy-115/",
+   "story": {
+    "slug": "yi-jian-shuang-diao",
+    "title": "一箭双雕"
+   }
   },
   "一毛不拔": {
    "id": "cy-116",
-   "url": "https://ciju.diuci.com/chengyu/cy-116/"
+   "url": "https://ciju.diuci.com/chengyu/cy-116/",
+   "story": {
+    "slug": "yi-mao-bu-ba",
+    "title": "一毛不拔"
+   }
   },
   "一暴十寒": {
    "id": "cy-117",
-   "url": "https://ciju.diuci.com/chengyu/cy-117/"
+   "url": "https://ciju.diuci.com/chengyu/cy-117/",
+   "story": {
+    "slug": "yi-pu-shi-han",
+    "title": "一暴十寒"
+   }
   },
   "一视同仁": {
    "id": "cy-118",
-   "url": "https://ciju.diuci.com/chengyu/cy-118/"
-  },
-  "一叶障目": {
-   "id": "cy-119",
-   "url": "https://ciju.diuci.com/chengyu/cy-119/"
+   "url": "https://ciju.diuci.com/chengyu/cy-118/",
+   "story": {
+    "slug": "yi-shi-tong-ren",
+    "title": "一视同仁"
+   }
   },
   "一衣带水": {
    "id": "cy-120",
-   "url": "https://ciju.diuci.com/chengyu/cy-120/"
-  },
-  "一败涂地": {
-   "id": "cy-121",
-   "url": "https://ciju.diuci.com/chengyu/cy-121/"
+   "url": "https://ciju.diuci.com/chengyu/cy-120/",
+   "story": {
+    "slug": "yi-yi-dai-shui",
+    "title": "一衣带水"
+   }
   },
   "一日千里": {
    "id": "cy-122",
-   "url": "https://ciju.diuci.com/chengyu/cy-122/"
+   "url": "https://ciju.diuci.com/chengyu/cy-122/",
+   "story": {
+    "slug": "yi-ri-qian-li",
+    "title": "一日千里"
+   }
   },
   "破镜重圆": {
    "id": "cy-123",
-   "url": "https://ciju.diuci.com/chengyu/cy-123/"
-  },
-  "中流砥柱": {
-   "id": "cy-124",
-   "url": "https://ciju.diuci.com/chengyu/cy-124/"
+   "url": "https://ciju.diuci.com/chengyu/cy-123/",
+   "story": {
+    "slug": "po-jing-chong-yuan",
+    "title": "破镜重圆"
+   }
   },
   "天衣无缝": {
    "id": "cy-125",
-   "url": "https://ciju.diuci.com/chengyu/cy-125/"
+   "url": "https://ciju.diuci.com/chengyu/cy-125/",
+   "story": {
+    "slug": "tian-yi-wu-feng",
+    "title": "天衣无缝"
+   }
   },
   "东窗事发": {
    "id": "cy-126",
-   "url": "https://ciju.diuci.com/chengyu/cy-126/"
-  },
-  "乐极生悲": {
-   "id": "cy-127",
-   "url": "https://ciju.diuci.com/chengyu/cy-127/"
+   "url": "https://ciju.diuci.com/chengyu/cy-126/",
+   "story": {
+    "slug": "dong-chuang-shi-fa",
+    "title": "东窗事发"
+   }
   },
   "百发百中": {
    "id": "cy-128",
-   "url": "https://ciju.diuci.com/chengyu/cy-128/"
+   "url": "https://ciju.diuci.com/chengyu/cy-128/",
+   "story": {
+    "slug": "bai-fa-bai-zhong",
+    "title": "百发百中"
+   }
   },
   "百折不挠": {
    "id": "cy-129",
-   "url": "https://ciju.diuci.com/chengyu/cy-129/"
+   "url": "https://ciju.diuci.com/chengyu/cy-129/",
+   "story": {
+    "slug": "xuan-zang-xi-xing",
+    "title": "玄奘西行"
+   }
   },
   "班门弄斧": {
    "id": "cy-130",
-   "url": "https://ciju.diuci.com/chengyu/cy-130/"
+   "url": "https://ciju.diuci.com/chengyu/cy-130/",
+   "story": {
+    "slug": "ban-men-nong-fu",
+    "title": "班门弄斧"
+   }
   },
   "杯水车薪": {
    "id": "cy-131",
-   "url": "https://ciju.diuci.com/chengyu/cy-131/"
+   "url": "https://ciju.diuci.com/chengyu/cy-131/",
+   "story": {
+    "slug": "bei-shui-che-xin",
+    "title": "杯水车薪"
+   }
   },
   "背水一战": {
    "id": "cy-132",
@@ -10808,67 +12045,75 @@
   },
   "兵不厌诈": {
    "id": "cy-133",
-   "url": "https://ciju.diuci.com/chengyu/cy-133/"
-  },
-  "不寒而栗": {
-   "id": "cy-134",
-   "url": "https://ciju.diuci.com/chengyu/cy-134/"
-  },
-  "不胫而走": {
-   "id": "cy-135",
-   "url": "https://ciju.diuci.com/chengyu/cy-135/"
-  },
-  "不约而同": {
-   "id": "cy-136",
-   "url": "https://ciju.diuci.com/chengyu/cy-136/"
-  },
-  "差强人意": {
-   "id": "cy-137",
-   "url": "https://ciju.diuci.com/chengyu/cy-137/"
+   "url": "https://ciju.diuci.com/chengyu/cy-133/",
+   "story": {
+    "slug": "bing-bu-yan-zha",
+    "title": "兵不厌诈"
+   }
   },
   "车水马龙": {
    "id": "cy-138",
-   "url": "https://ciju.diuci.com/chengyu/cy-138/"
+   "url": "https://ciju.diuci.com/chengyu/cy-138/",
+   "story": {
+    "slug": "che-shui-ma-long",
+    "title": "车水马龙"
+   }
   },
   "出人头地": {
    "id": "cy-139",
-   "url": "https://ciju.diuci.com/chengyu/cy-139/"
+   "url": "https://ciju.diuci.com/chengyu/cy-139/",
+   "story": {
+    "slug": "chu-ren-tou-di",
+    "title": "出人头地"
+   }
   },
   "东山再起": {
    "id": "cy-140",
-   "url": "https://ciju.diuci.com/chengyu/cy-140/"
-  },
-  "耳濡目染": {
-   "id": "cy-141",
-   "url": "https://ciju.diuci.com/chengyu/cy-141/"
-  },
-  "耳熟能详": {
-   "id": "cy-142",
-   "url": "https://ciju.diuci.com/chengyu/cy-142/"
+   "url": "https://ciju.diuci.com/chengyu/cy-140/",
+   "story": {
+    "slug": "dong-shan-zai-qi",
+    "title": "东山再起"
+   }
   },
   "飞黄腾达": {
    "id": "cy-143",
-   "url": "https://ciju.diuci.com/chengyu/cy-143/"
-  },
-  "分道扬镳": {
-   "id": "cy-144",
-   "url": "https://ciju.diuci.com/chengyu/cy-144/"
+   "url": "https://ciju.diuci.com/chengyu/cy-143/",
+   "story": {
+    "slug": "fei-huang-teng-da",
+    "title": "飞黄腾达"
+   }
   },
   "风驰电掣": {
    "id": "cy-145",
-   "url": "https://ciju.diuci.com/chengyu/cy-145/"
+   "url": "https://ciju.diuci.com/chengyu/cy-145/",
+   "story": {
+    "slug": "feng-chi-dian-che",
+    "title": "风驰电掣"
+   }
   },
   "负隅顽抗": {
    "id": "cy-146",
-   "url": "https://ciju.diuci.com/chengyu/cy-146/"
+   "url": "https://ciju.diuci.com/chengyu/cy-146/",
+   "story": {
+    "slug": "fu-yu-wan-kang",
+    "title": "负隅顽抗"
+   }
   },
   "高枕无忧": {
    "id": "cy-147",
-   "url": "https://ciju.diuci.com/chengyu/cy-147/"
+   "url": "https://ciju.diuci.com/chengyu/cy-147/",
+   "story": {
+    "slug": "gao-zhen-wu-you",
+    "title": "高枕无忧"
+   }
   },
   "功亏一篑": {
    "id": "cy-148",
-   "url": "https://ciju.diuci.com/chengyu/cy-148/"
+   "url": "https://ciju.diuci.com/chengyu/cy-148/",
+   "story": {
+    "slug": "gong-kui-yi-kui",
+    "title": "功亏一篑"
+   }
   },
   "刮目相看": {
    "id": "cy-149",
@@ -10880,227 +12125,67 @@
   },
   "后来居上": {
    "id": "cy-150",
-   "url": "https://ciju.diuci.com/chengyu/cy-150/"
-  },
-  "一举两得": {
-   "id": "cy-151",
-   "url": "https://ciju.diuci.com/chengyu/cy-151/"
-  },
-  "一叶知秋": {
-   "id": "cy-152",
-   "url": "https://ciju.diuci.com/chengyu/cy-152/"
-  },
-  "一尘不染": {
-   "id": "cy-153",
-   "url": "https://ciju.diuci.com/chengyu/cy-153/"
-  },
-  "一帆风顺": {
-   "id": "cy-154",
-   "url": "https://ciju.diuci.com/chengyu/cy-154/"
-  },
-  "一马当先": {
-   "id": "cy-155",
-   "url": "https://ciju.diuci.com/chengyu/cy-155/"
+   "url": "https://ciju.diuci.com/chengyu/cy-150/",
+   "story": {
+    "slug": "hou-lai-ju-shang",
+    "title": "后来居上"
+   }
   },
   "一丝不苟": {
    "id": "cy-156",
-   "url": "https://ciju.diuci.com/chengyu/cy-156/"
-  },
-  "一言九鼎": {
-   "id": "cy-157",
-   "url": "https://ciju.diuci.com/chengyu/cy-157/"
-  },
-  "一往无前": {
-   "id": "cy-158",
-   "url": "https://ciju.diuci.com/chengyu/cy-158/"
+   "url": "https://ciju.diuci.com/chengyu/cy-156/",
+   "story": {
+    "slug": "cai-lun-zao-zhi",
+    "title": "蔡伦造纸"
+   }
   },
   "一贫如洗": {
    "id": "cy-159",
-   "url": "https://ciju.diuci.com/chengyu/cy-159/"
-  },
-  "一窍不通": {
-   "id": "cy-160",
-   "url": "https://ciju.diuci.com/chengyu/cy-160/"
-  },
-  "一塌糊涂": {
-   "id": "cy-161",
-   "url": "https://ciju.diuci.com/chengyu/cy-161/"
-  },
-  "一意孤行": {
-   "id": "cy-162",
-   "url": "https://ciju.diuci.com/chengyu/cy-162/"
-  },
-  "一曝十寒": {
-   "id": "cy-163",
-   "url": "https://ciju.diuci.com/chengyu/cy-163/"
-  },
-  "一落千丈": {
-   "id": "cy-164",
-   "url": "https://ciju.diuci.com/chengyu/cy-164/"
-  },
-  "三心二意": {
-   "id": "cy-165",
-   "url": "https://ciju.diuci.com/chengyu/cy-165/"
+   "url": "https://ciju.diuci.com/chengyu/cy-159/",
+   "story": {
+    "slug": "fan-zhongyan-duan-ji-hua-zhou",
+    "title": "范仲淹断齑画粥"
+   }
   },
   "三令五申": {
    "id": "cy-166",
-   "url": "https://ciju.diuci.com/chengyu/cy-166/"
-  },
-  "三思而行": {
-   "id": "cy-167",
-   "url": "https://ciju.diuci.com/chengyu/cy-167/"
+   "url": "https://ciju.diuci.com/chengyu/cy-166/",
+   "story": {
+    "slug": "san-ling-wu-shen",
+    "title": "三令五申"
+   }
   },
   "三头六臂": {
    "id": "cy-168",
-   "url": "https://ciju.diuci.com/chengyu/cy-168/"
-  },
-  "三生有幸": {
-   "id": "cy-169",
-   "url": "https://ciju.diuci.com/chengyu/cy-169/"
-  },
-  "四通八达": {
-   "id": "cy-170",
-   "url": "https://ciju.diuci.com/chengyu/cy-170/"
-  },
-  "四海为家": {
-   "id": "cy-171",
-   "url": "https://ciju.diuci.com/chengyu/cy-171/"
-  },
-  "五湖四海": {
-   "id": "cy-172",
-   "url": "https://ciju.diuci.com/chengyu/cy-172/"
-  },
-  "五光十色": {
-   "id": "cy-173",
-   "url": "https://ciju.diuci.com/chengyu/cy-173/"
-  },
-  "五体投地": {
-   "id": "cy-174",
-   "url": "https://ciju.diuci.com/chengyu/cy-174/"
-  },
-  "五颜六色": {
-   "id": "cy-175",
-   "url": "https://ciju.diuci.com/chengyu/cy-175/"
-  },
-  "六神无主": {
-   "id": "cy-176",
-   "url": "https://ciju.diuci.com/chengyu/cy-176/"
-  },
-  "七上八下": {
-   "id": "cy-177",
-   "url": "https://ciju.diuci.com/chengyu/cy-177/"
-  },
-  "七嘴八舌": {
-   "id": "cy-178",
-   "url": "https://ciju.diuci.com/chengyu/cy-178/"
-  },
-  "七零八落": {
-   "id": "cy-179",
-   "url": "https://ciju.diuci.com/chengyu/cy-179/"
-  },
-  "八面玲珑": {
-   "id": "cy-180",
-   "url": "https://ciju.diuci.com/chengyu/cy-180/"
+   "url": "https://ciju.diuci.com/chengyu/cy-168/",
+   "story": {
+    "slug": "ne-zha-nao-hai",
+    "title": "哪吒闹海"
+   }
   },
   "八仙过海": {
    "id": "cy-181",
-   "url": "https://ciju.diuci.com/chengyu/cy-181/"
-  },
-  "九牛一毛": {
-   "id": "cy-182",
-   "url": "https://ciju.diuci.com/chengyu/cy-182/"
-  },
-  "九死一生": {
-   "id": "cy-183",
-   "url": "https://ciju.diuci.com/chengyu/cy-183/"
-  },
-  "十全十美": {
-   "id": "cy-184",
-   "url": "https://ciju.diuci.com/chengyu/cy-184/"
-  },
-  "十拿九稳": {
-   "id": "cy-185",
-   "url": "https://ciju.diuci.com/chengyu/cy-185/"
-  },
-  "十万火急": {
-   "id": "cy-186",
-   "url": "https://ciju.diuci.com/chengyu/cy-186/"
-  },
-  "百川归海": {
-   "id": "cy-187",
-   "url": "https://ciju.diuci.com/chengyu/cy-187/"
-  },
-  "百感交集": {
-   "id": "cy-188",
-   "url": "https://ciju.diuci.com/chengyu/cy-188/"
-  },
-  "百思不解": {
-   "id": "cy-189",
-   "url": "https://ciju.diuci.com/chengyu/cy-189/"
-  },
-  "百闻不如一见": {
-   "id": "cy-190",
-   "url": "https://ciju.diuci.com/chengyu/cy-190/"
-  },
-  "千方百计": {
-   "id": "cy-191",
-   "url": "https://ciju.diuci.com/chengyu/cy-191/"
+   "url": "https://ciju.diuci.com/chengyu/cy-181/",
+   "story": {
+    "slug": "ba-xian-guo-hai",
+    "title": "八仙过海"
+   }
   },
   "千钧一发": {
    "id": "cy-192",
-   "url": "https://ciju.diuci.com/chengyu/cy-192/"
-  },
-  "千变万化": {
-   "id": "cy-193",
-   "url": "https://ciju.diuci.com/chengyu/cy-193/"
+   "url": "https://ciju.diuci.com/chengyu/cy-192/",
+   "story": {
+    "slug": "zhu-zhi-wu-tui-qin-shi",
+    "title": "烛之武退秦师"
+   }
   },
   "千辛万苦": {
    "id": "cy-194",
-   "url": "https://ciju.diuci.com/chengyu/cy-194/"
-  },
-  "千载难逢": {
-   "id": "cy-195",
-   "url": "https://ciju.diuci.com/chengyu/cy-195/"
-  },
-  "千言万语": {
-   "id": "cy-196",
-   "url": "https://ciju.diuci.com/chengyu/cy-196/"
-  },
-  "千姿百态": {
-   "id": "cy-197",
-   "url": "https://ciju.diuci.com/chengyu/cy-197/"
-  },
-  "千丝万缕": {
-   "id": "cy-198",
-   "url": "https://ciju.diuci.com/chengyu/cy-198/"
-  },
-  "万紫千红": {
-   "id": "cy-199",
-   "url": "https://ciju.diuci.com/chengyu/cy-199/"
-  },
-  "万无一失": {
-   "id": "cy-200",
-   "url": "https://ciju.diuci.com/chengyu/cy-200/"
-  },
-  "万众一心": {
-   "id": "cy-201",
-   "url": "https://ciju.diuci.com/chengyu/cy-201/"
-  },
-  "万象更新": {
-   "id": "cy-202",
-   "url": "https://ciju.diuci.com/chengyu/cy-202/"
-  },
-  "万马奔腾": {
-   "id": "cy-203",
-   "url": "https://ciju.diuci.com/chengyu/cy-203/"
-  },
-  "万古长青": {
-   "id": "cy-204",
-   "url": "https://ciju.diuci.com/chengyu/cy-204/"
-  },
-  "人山人海": {
-   "id": "cy-205",
-   "url": "https://ciju.diuci.com/chengyu/cy-205/"
+   "url": "https://ciju.diuci.com/chengyu/cy-194/",
+   "story": {
+    "slug": "li-shizhen-bencao-gangmu",
+    "title": "李时珍修《本草纲目》"
+   }
   },
   "人杰地灵": {
    "id": "cy-206",
@@ -11110,57 +12195,21 @@
     "title": "人杰地灵"
    }
   },
-  "人云亦云": {
-   "id": "cy-207",
-   "url": "https://ciju.diuci.com/chengyu/cy-207/"
-  },
-  "人仰马翻": {
-   "id": "cy-208",
-   "url": "https://ciju.diuci.com/chengyu/cy-208/"
-  },
-  "入乡随俗": {
-   "id": "cy-209",
-   "url": "https://ciju.diuci.com/chengyu/cy-209/"
-  },
-  "出神入化": {
-   "id": "cy-210",
-   "url": "https://ciju.diuci.com/chengyu/cy-210/"
-  },
   "出奇制胜": {
    "id": "cy-211",
-   "url": "https://ciju.diuci.com/chengyu/cy-211/"
-  },
-  "出生入死": {
-   "id": "cy-212",
-   "url": "https://ciju.diuci.com/chengyu/cy-212/"
+   "url": "https://ciju.diuci.com/chengyu/cy-211/",
+   "story": {
+    "slug": "tian-dan-huo-niu",
+    "title": "田单火牛阵"
+   }
   },
   "青出于蓝": {
    "id": "cy-213",
-   "url": "https://ciju.diuci.com/chengyu/cy-213/"
-  },
-  "冰天雪地": {
-   "id": "cy-214",
-   "url": "https://ciju.diuci.com/chengyu/cy-214/"
-  },
-  "冰清玉洁": {
-   "id": "cy-215",
-   "url": "https://ciju.diuci.com/chengyu/cy-215/"
-  },
-  "冰消瓦解": {
-   "id": "cy-216",
-   "url": "https://ciju.diuci.com/chengyu/cy-216/"
-  },
-  "望尘莫及": {
-   "id": "cy-217",
-   "url": "https://ciju.diuci.com/chengyu/cy-217/"
-  },
-  "望眼欲穿": {
-   "id": "cy-218",
-   "url": "https://ciju.diuci.com/chengyu/cy-218/"
-  },
-  "望而生畏": {
-   "id": "cy-219",
-   "url": "https://ciju.diuci.com/chengyu/cy-219/"
+   "url": "https://ciju.diuci.com/chengyu/cy-213/",
+   "story": {
+    "slug": "qing-chu-yu-lan",
+    "title": "青出于蓝"
+   }
   },
   "精卫填海": {
    "id": "cy-220",
@@ -11180,99 +12229,59 @@
   },
   "郑人买履": {
    "id": "cy-222",
-   "url": "https://ciju.diuci.com/chengyu/cy-222/"
+   "url": "https://ciju.diuci.com/chengyu/cy-222/",
+   "story": {
+    "slug": "zheng-ren-mai-lv",
+    "title": "郑人买履"
+   }
   },
   "邯郸学步": {
    "id": "cy-223",
-   "url": "https://ciju.diuci.com/chengyu/cy-223/"
-  },
-  "抛砖引玉": {
-   "id": "cy-224",
-   "url": "https://ciju.diuci.com/chengyu/cy-224/"
-  },
-  "雪上加霜": {
-   "id": "cy-225",
-   "url": "https://ciju.diuci.com/chengyu/cy-225/"
-  },
-  "落井下石": {
-   "id": "cy-226",
-   "url": "https://ciju.diuci.com/chengyu/cy-226/"
-  },
-  "全神贯注": {
-   "id": "cy-227",
-   "url": "https://ciju.diuci.com/chengyu/cy-227/"
-  },
-  "聚精会神": {
-   "id": "cy-228",
-   "url": "https://ciju.diuci.com/chengyu/cy-228/"
-  },
-  "心无旁骛": {
-   "id": "cy-229",
-   "url": "https://ciju.diuci.com/chengyu/cy-229/"
+   "url": "https://ciju.diuci.com/chengyu/cy-223/",
+   "story": {
+    "slug": "han-dan-xue-bu",
+    "title": "邯郸学步"
+   }
   },
   "坚持不懈": {
    "id": "cy-230",
-   "url": "https://ciju.diuci.com/chengyu/cy-230/"
+   "url": "https://ciju.diuci.com/chengyu/cy-230/",
+   "story": {
+    "slug": "pu-songling-liaozhai",
+    "title": "蒲松龄写《聊斋志异》"
+   }
   },
   "精益求精": {
    "id": "cy-231",
-   "url": "https://ciju.diuci.com/chengyu/cy-231/"
-  },
-  "日积月累": {
-   "id": "cy-232",
-   "url": "https://ciju.diuci.com/chengyu/cy-232/"
+   "url": "https://ciju.diuci.com/chengyu/cy-231/",
+   "story": {
+    "slug": "zu-chong-zhi-yuan-zhou-lv",
+    "title": "祖冲之与圆周率"
+   }
   },
   "循序渐进": {
    "id": "cy-233",
-   "url": "https://ciju.diuci.com/chengyu/cy-233/"
-  },
-  "温故知新": {
-   "id": "cy-234",
-   "url": "https://ciju.diuci.com/chengyu/cy-234/"
-  },
-  "举一反三": {
-   "id": "cy-235",
-   "url": "https://ciju.diuci.com/chengyu/cy-235/"
-  },
-  "触类旁通": {
-   "id": "cy-236",
-   "url": "https://ciju.diuci.com/chengyu/cy-236/"
-  },
-  "融会贯通": {
-   "id": "cy-237",
-   "url": "https://ciju.diuci.com/chengyu/cy-237/"
+   "url": "https://ciju.diuci.com/chengyu/cy-233/",
+   "story": {
+    "slug": "zhu-xi-xun-xu-jian-jin",
+    "title": "朱熹循序渐进"
+   }
   },
   "学以致用": {
    "id": "cy-238",
-   "url": "https://ciju.diuci.com/chengyu/cy-238/"
-  },
-  "学无止境": {
-   "id": "cy-239",
-   "url": "https://ciju.diuci.com/chengyu/cy-239/"
+   "url": "https://ciju.diuci.com/chengyu/cy-238/",
+   "story": {
+    "slug": "lu-you-xue-yi-zhi-yong",
+    "title": "陆游教子：纸上得来终觉浅"
+   }
   },
   "博学多才": {
    "id": "cy-240",
-   "url": "https://ciju.diuci.com/chengyu/cy-240/"
-  },
-  "博古通今": {
-   "id": "cy-241",
-   "url": "https://ciju.diuci.com/chengyu/cy-241/"
-  },
-  "满腹经纶": {
-   "id": "cy-242",
-   "url": "https://ciju.diuci.com/chengyu/cy-242/"
-  },
-  "学贯中西": {
-   "id": "cy-243",
-   "url": "https://ciju.diuci.com/chengyu/cy-243/"
-  },
-  "金榜题名": {
-   "id": "cy-244",
-   "url": "https://ciju.diuci.com/chengyu/cy-244/"
-  },
-  "功成名就": {
-   "id": "cy-245",
-   "url": "https://ciju.diuci.com/chengyu/cy-245/"
+   "url": "https://ciju.diuci.com/chengyu/cy-240/",
+   "story": {
+    "slug": "ban-zhao-xu-hanshu",
+    "title": "班昭续成《汉书》"
+   }
   },
   "春风得意": {
    "id": "cy-246",
@@ -11282,229 +12291,77 @@
     "title": "春风得意"
    }
   },
-  "马到成功": {
-   "id": "cy-247",
-   "url": "https://ciju.diuci.com/chengyu/cy-247/"
-  },
-  "旗开得胜": {
-   "id": "cy-248",
-   "url": "https://ciju.diuci.com/chengyu/cy-248/"
-  },
-  "厚积薄发": {
-   "id": "cy-249",
-   "url": "https://ciju.diuci.com/chengyu/cy-249/"
-  },
-  "瓜熟蒂落": {
-   "id": "cy-250",
-   "url": "https://ciju.diuci.com/chengyu/cy-250/"
-  },
-  "顺理成章": {
-   "id": "cy-251",
-   "url": "https://ciju.diuci.com/chengyu/cy-251/"
-  },
-  "真相大白": {
-   "id": "cy-252",
-   "url": "https://ciju.diuci.com/chengyu/cy-252/"
-  },
-  "一清二楚": {
-   "id": "cy-253",
-   "url": "https://ciju.diuci.com/chengyu/cy-253/"
-  },
-  "一目了然": {
-   "id": "cy-254",
-   "url": "https://ciju.diuci.com/chengyu/cy-254/"
-  },
-  "洞若观火": {
-   "id": "cy-255",
-   "url": "https://ciju.diuci.com/chengyu/cy-255/"
-  },
   "火眼金睛": {
    "id": "cy-256",
-   "url": "https://ciju.diuci.com/chengyu/cy-256/"
-  },
-  "明辨是非": {
-   "id": "cy-257",
-   "url": "https://ciju.diuci.com/chengyu/cy-257/"
-  },
-  "深思熟虑": {
-   "id": "cy-258",
-   "url": "https://ciju.diuci.com/chengyu/cy-258/"
+   "url": "https://ciju.diuci.com/chengyu/cy-256/",
+   "story": {
+    "slug": "san-da-bai-gu-jing",
+    "title": "三打白骨精"
+   }
   },
   "足智多谋": {
    "id": "cy-259",
-   "url": "https://ciju.diuci.com/chengyu/cy-259/"
-  },
-  "神机妙算": {
-   "id": "cy-260",
-   "url": "https://ciju.diuci.com/chengyu/cy-260/"
+   "url": "https://ciju.diuci.com/chengyu/cy-259/",
+   "story": {
+    "slug": "yan-zi-shi-chu",
+    "title": "晏子使楚"
+   }
   },
   "运筹帷幄": {
    "id": "cy-261",
-   "url": "https://ciju.diuci.com/chengyu/cy-261/"
-  },
-  "决胜千里": {
-   "id": "cy-262",
-   "url": "https://ciju.diuci.com/chengyu/cy-262/"
-  },
-  "高瞻远瞩": {
-   "id": "cy-263",
-   "url": "https://ciju.diuci.com/chengyu/cy-263/"
-  },
-  "未雨绸缪": {
-   "id": "cy-264",
-   "url": "https://ciju.diuci.com/chengyu/cy-264/"
-  },
-  "防患未然": {
-   "id": "cy-265",
-   "url": "https://ciju.diuci.com/chengyu/cy-265/"
-  },
-  "居安思危": {
-   "id": "cy-266",
-   "url": "https://ciju.diuci.com/chengyu/cy-266/"
-  },
-  "有备无患": {
-   "id": "cy-267",
-   "url": "https://ciju.diuci.com/chengyu/cy-267/"
+   "url": "https://ciju.diuci.com/chengyu/cy-261/",
+   "story": {
+    "slug": "yun-chou-wei-wo",
+    "title": "运筹帷幄"
+   }
   },
   "临危不惧": {
    "id": "cy-268",
-   "url": "https://ciju.diuci.com/chengyu/cy-268/"
-  },
-  "从容不迫": {
-   "id": "cy-269",
-   "url": "https://ciju.diuci.com/chengyu/cy-269/"
-  },
-  "泰然自若": {
-   "id": "cy-270",
-   "url": "https://ciju.diuci.com/chengyu/cy-270/"
-  },
-  "面不改色": {
-   "id": "cy-271",
-   "url": "https://ciju.diuci.com/chengyu/cy-271/"
-  },
-  "不动声色": {
-   "id": "cy-272",
-   "url": "https://ciju.diuci.com/chengyu/cy-272/"
-  },
-  "不露声色": {
-   "id": "cy-273",
-   "url": "https://ciju.diuci.com/chengyu/cy-273/"
-  },
-  "若无其事": {
-   "id": "cy-274",
-   "url": "https://ciju.diuci.com/chengyu/cy-274/"
-  },
-  "谈笑风生": {
-   "id": "cy-275",
-   "url": "https://ciju.diuci.com/chengyu/cy-275/"
-  },
-  "谈笑自若": {
-   "id": "cy-276",
-   "url": "https://ciju.diuci.com/chengyu/cy-276/"
-  },
-  "势在必行": {
-   "id": "cy-277",
-   "url": "https://ciju.diuci.com/chengyu/cy-277/"
+   "url": "https://ciju.diuci.com/chengyu/cy-268/",
+   "story": {
+    "slug": "qi-jiguang-kang-wo",
+    "title": "戚继光练兵抗倭"
+   }
   },
   "势如破竹": {
    "id": "cy-278",
-   "url": "https://ciju.diuci.com/chengyu/cy-278/"
-  },
-  "所向披靡": {
-   "id": "cy-279",
-   "url": "https://ciju.diuci.com/chengyu/cy-279/"
+   "url": "https://ciju.diuci.com/chengyu/cy-278/",
+   "story": {
+    "slug": "du-yu-po-zhu",
+    "title": "杜预势如破竹"
+   }
   },
   "勇往直前": {
    "id": "cy-280",
-   "url": "https://ciju.diuci.com/chengyu/cy-280/"
-  },
-  "知难而进": {
-   "id": "cy-281",
-   "url": "https://ciju.diuci.com/chengyu/cy-281/"
-  },
-  "发愤图强": {
-   "id": "cy-282",
-   "url": "https://ciju.diuci.com/chengyu/cy-282/"
+   "url": "https://ciju.diuci.com/chengyu/cy-280/",
+   "story": {
+    "slug": "jian-zhen-dong-du",
+    "title": "鉴真东渡"
+   }
   },
   "奋发图强": {
    "id": "cy-283",
-   "url": "https://ciju.diuci.com/chengyu/cy-283/"
+   "url": "https://ciju.diuci.com/chengyu/cy-283/",
+   "story": {
+    "slug": "di-qing-mian-nie",
+    "title": "狄青面涅"
+   }
   },
   "励精图治": {
    "id": "cy-284",
-   "url": "https://ciju.diuci.com/chengyu/cy-284/"
-  },
-  "卧虎藏龙": {
-   "id": "cy-285",
-   "url": "https://ciju.diuci.com/chengyu/cy-285/"
-  },
-  "龙腾虎跃": {
-   "id": "cy-286",
-   "url": "https://ciju.diuci.com/chengyu/cy-286/"
-  },
-  "龙飞凤舞": {
-   "id": "cy-287",
-   "url": "https://ciju.diuci.com/chengyu/cy-287/"
-  },
-  "龙马精神": {
-   "id": "cy-288",
-   "url": "https://ciju.diuci.com/chengyu/cy-288/"
-  },
-  "生龙活虎": {
-   "id": "cy-289",
-   "url": "https://ciju.diuci.com/chengyu/cy-289/"
-  },
-  "藏龙卧虎": {
-   "id": "cy-290",
-   "url": "https://ciju.diuci.com/chengyu/cy-290/"
-  },
-  "如虎添翼": {
-   "id": "cy-291",
-   "url": "https://ciju.diuci.com/chengyu/cy-291/"
-  },
-  "虎头蛇尾": {
-   "id": "cy-292",
-   "url": "https://ciju.diuci.com/chengyu/cy-292/"
-  },
-  "画虎类犬": {
-   "id": "cy-293",
-   "url": "https://ciju.diuci.com/chengyu/cy-293/"
-  },
-  "照猫画虎": {
-   "id": "cy-294",
-   "url": "https://ciju.diuci.com/chengyu/cy-294/"
-  },
-  "谈虎色变": {
-   "id": "cy-295",
-   "url": "https://ciju.diuci.com/chengyu/cy-295/"
-  },
-  "骑虎难下": {
-   "id": "cy-296",
-   "url": "https://ciju.diuci.com/chengyu/cy-296/"
-  },
-  "放虎归山": {
-   "id": "cy-297",
-   "url": "https://ciju.diuci.com/chengyu/cy-297/"
-  },
-  "养虎遗患": {
-   "id": "cy-298",
-   "url": "https://ciju.diuci.com/chengyu/cy-298/"
-  },
-  "引狼入室": {
-   "id": "cy-299",
-   "url": "https://ciju.diuci.com/chengyu/cy-299/"
-  },
-  "声东击西": {
-   "id": "cy-300",
-   "url": "https://ciju.diuci.com/chengyu/cy-300/"
-  },
-  "调虎离山": {
-   "id": "cy-301",
-   "url": "https://ciju.diuci.com/chengyu/cy-301/"
+   "url": "https://ciju.diuci.com/chengyu/cy-284/",
+   "story": {
+    "slug": "shang-yang-bian-fa",
+    "title": "商鞅变法"
+   }
   },
   "围魏救赵": {
    "id": "cy-302",
-   "url": "https://ciju.diuci.com/chengyu/cy-302/"
+   "url": "https://ciju.diuci.com/chengyu/cy-302/",
+   "story": {
+    "slug": "wei-wei-jiu-zhao",
+    "title": "围魏救赵"
+   }
   },
   "暗度陈仓": {
    "id": "cy-303",
@@ -11514,321 +12371,45 @@
     "title": "暗度陈仓"
    }
   },
-  "金蝉脱壳": {
-   "id": "cy-304",
-   "url": "https://ciju.diuci.com/chengyu/cy-304/"
-  },
-  "釜底抽薪": {
-   "id": "cy-305",
-   "url": "https://ciju.diuci.com/chengyu/cy-305/"
-  },
-  "浑水摸鱼": {
-   "id": "cy-306",
-   "url": "https://ciju.diuci.com/chengyu/cy-306/"
-  },
-  "顺手牵羊": {
-   "id": "cy-307",
-   "url": "https://ciju.diuci.com/chengyu/cy-307/"
-  },
-  "打草惊蛇": {
-   "id": "cy-308",
-   "url": "https://ciju.diuci.com/chengyu/cy-308/"
-  },
-  "借刀杀人": {
-   "id": "cy-309",
-   "url": "https://ciju.diuci.com/chengyu/cy-309/"
-  },
-  "反客为主": {
-   "id": "cy-310",
-   "url": "https://ciju.diuci.com/chengyu/cy-310/"
-  },
-  "先发制人": {
-   "id": "cy-311",
-   "url": "https://ciju.diuci.com/chengyu/cy-311/"
-  },
-  "后发制人": {
-   "id": "cy-312",
-   "url": "https://ciju.diuci.com/chengyu/cy-312/"
-  },
   "以逸待劳": {
    "id": "cy-313",
-   "url": "https://ciju.diuci.com/chengyu/cy-313/"
-  },
-  "出其不意": {
-   "id": "cy-314",
-   "url": "https://ciju.diuci.com/chengyu/cy-314/"
-  },
-  "攻其不备": {
-   "id": "cy-315",
-   "url": "https://ciju.diuci.com/chengyu/cy-315/"
-  },
-  "速战速决": {
-   "id": "cy-316",
-   "url": "https://ciju.diuci.com/chengyu/cy-316/"
-  },
-  "稳扎稳打": {
-   "id": "cy-317",
-   "url": "https://ciju.diuci.com/chengyu/cy-317/"
-  },
-  "步步为营": {
-   "id": "cy-318",
-   "url": "https://ciju.diuci.com/chengyu/cy-318/"
-  },
-  "有条不紊": {
-   "id": "cy-319",
-   "url": "https://ciju.diuci.com/chengyu/cy-319/"
-  },
-  "井井有条": {
-   "id": "cy-320",
-   "url": "https://ciju.diuci.com/chengyu/cy-320/"
-  },
-  "井然有序": {
-   "id": "cy-321",
-   "url": "https://ciju.diuci.com/chengyu/cy-321/"
-  },
-  "按部就班": {
-   "id": "cy-322",
-   "url": "https://ciju.diuci.com/chengyu/cy-322/"
-  },
-  "循规蹈矩": {
-   "id": "cy-323",
-   "url": "https://ciju.diuci.com/chengyu/cy-323/"
+   "url": "https://ciju.diuci.com/chengyu/cy-313/",
+   "story": {
+    "slug": "lu-xun-huo-shao-lian-ying",
+    "title": "陆逊火烧连营"
+   }
   },
   "脚踏实地": {
    "id": "cy-324",
-   "url": "https://ciju.diuci.com/chengyu/cy-324/"
-  },
-  "名副其实": {
-   "id": "cy-325",
-   "url": "https://ciju.diuci.com/chengyu/cy-325/"
-  },
-  "名正言顺": {
-   "id": "cy-326",
-   "url": "https://ciju.diuci.com/chengyu/cy-326/"
-  },
-  "理直气壮": {
-   "id": "cy-327",
-   "url": "https://ciju.diuci.com/chengyu/cy-327/"
-  },
-  "义正词严": {
-   "id": "cy-328",
-   "url": "https://ciju.diuci.com/chengyu/cy-328/"
-  },
-  "理所当然": {
-   "id": "cy-329",
-   "url": "https://ciju.diuci.com/chengyu/cy-329/"
-  },
-  "天经地义": {
-   "id": "cy-330",
-   "url": "https://ciju.diuci.com/chengyu/cy-330/"
-  },
-  "名不虚传": {
-   "id": "cy-331",
-   "url": "https://ciju.diuci.com/chengyu/cy-331/"
-  },
-  "货真价实": {
-   "id": "cy-332",
-   "url": "https://ciju.diuci.com/chengyu/cy-332/"
-  },
-  "表里如一": {
-   "id": "cy-333",
-   "url": "https://ciju.diuci.com/chengyu/cy-333/"
+   "url": "https://ciju.diuci.com/chengyu/cy-324/",
+   "story": {
+    "slug": "si-ma-guang-zizhi-tongjian",
+    "title": "司马光编《资治通鉴》"
+   }
   },
   "言行一致": {
    "id": "cy-334",
-   "url": "https://ciju.diuci.com/chengyu/cy-334/"
-  },
-  "心口如一": {
-   "id": "cy-335",
-   "url": "https://ciju.diuci.com/chengyu/cy-335/"
+   "url": "https://ciju.diuci.com/chengyu/cy-334/",
+   "story": {
+    "slug": "zeng-zi-sha-zhu",
+    "title": "曾子杀猪"
+   }
   },
   "始终如一": {
    "id": "cy-336",
-   "url": "https://ciju.diuci.com/chengyu/cy-336/"
-  },
-  "表里不一": {
-   "id": "cy-337",
-   "url": "https://ciju.diuci.com/chengyu/cy-337/"
-  },
-  "口是心非": {
-   "id": "cy-338",
-   "url": "https://ciju.diuci.com/chengyu/cy-338/"
-  },
-  "阳奉阴违": {
-   "id": "cy-339",
-   "url": "https://ciju.diuci.com/chengyu/cy-339/"
-  },
-  "两面三刀": {
-   "id": "cy-340",
-   "url": "https://ciju.diuci.com/chengyu/cy-340/"
-  },
-  "口蜜腹剑": {
-   "id": "cy-341",
-   "url": "https://ciju.diuci.com/chengyu/cy-341/"
-  },
-  "笑里藏刀": {
-   "id": "cy-342",
-   "url": "https://ciju.diuci.com/chengyu/cy-342/"
-  },
-  "绵里藏针": {
-   "id": "cy-343",
-   "url": "https://ciju.diuci.com/chengyu/cy-343/"
-  },
-  "外强中干": {
-   "id": "cy-344",
-   "url": "https://ciju.diuci.com/chengyu/cy-344/"
-  },
-  "色厉内荏": {
-   "id": "cy-345",
-   "url": "https://ciju.diuci.com/chengyu/cy-345/"
-  },
-  "虚有其表": {
-   "id": "cy-346",
-   "url": "https://ciju.diuci.com/chengyu/cy-346/"
-  },
-  "华而不实": {
-   "id": "cy-347",
-   "url": "https://ciju.diuci.com/chengyu/cy-347/"
-  },
-  "有名无实": {
-   "id": "cy-348",
-   "url": "https://ciju.diuci.com/chengyu/cy-348/"
-  },
-  "徒有虚名": {
-   "id": "cy-349",
-   "url": "https://ciju.diuci.com/chengyu/cy-349/"
-  },
-  "名存实亡": {
-   "id": "cy-350",
-   "url": "https://ciju.diuci.com/chengyu/cy-350/"
-  },
-  "一纸空文": {
-   "id": "cy-351",
-   "url": "https://ciju.diuci.com/chengyu/cy-351/"
-  },
-  "空中楼阁": {
-   "id": "cy-352",
-   "url": "https://ciju.diuci.com/chengyu/cy-352/"
-  },
-  "海市蜃楼": {
-   "id": "cy-353",
-   "url": "https://ciju.diuci.com/chengyu/cy-353/"
-  },
-  "镜花水月": {
-   "id": "cy-354",
-   "url": "https://ciju.diuci.com/chengyu/cy-354/"
-  },
-  "昙花一现": {
-   "id": "cy-355",
-   "url": "https://ciju.diuci.com/chengyu/cy-355/"
-  },
-  "稍纵即逝": {
-   "id": "cy-356",
-   "url": "https://ciju.diuci.com/chengyu/cy-356/"
-  },
-  "白驹过隙": {
-   "id": "cy-357",
-   "url": "https://ciju.diuci.com/chengyu/cy-357/"
-  },
-  "光阴似箭": {
-   "id": "cy-358",
-   "url": "https://ciju.diuci.com/chengyu/cy-358/"
-  },
-  "日月如梭": {
-   "id": "cy-359",
-   "url": "https://ciju.diuci.com/chengyu/cy-359/"
-  },
-  "岁月如流": {
-   "id": "cy-360",
-   "url": "https://ciju.diuci.com/chengyu/cy-360/"
-  },
-  "时过境迁": {
-   "id": "cy-361",
-   "url": "https://ciju.diuci.com/chengyu/cy-361/"
-  },
-  "物是人非": {
-   "id": "cy-362",
-   "url": "https://ciju.diuci.com/chengyu/cy-362/"
-  },
-  "沧海桑田": {
-   "id": "cy-363",
-   "url": "https://ciju.diuci.com/chengyu/cy-363/"
-  },
-  "翻天覆地": {
-   "id": "cy-364",
-   "url": "https://ciju.diuci.com/chengyu/cy-364/"
-  },
-  "日新月异": {
-   "id": "cy-365",
-   "url": "https://ciju.diuci.com/chengyu/cy-365/"
-  },
-  "焕然一新": {
-   "id": "cy-366",
-   "url": "https://ciju.diuci.com/chengyu/cy-366/"
-  },
-  "面目一新": {
-   "id": "cy-367",
-   "url": "https://ciju.diuci.com/chengyu/cy-367/"
-  },
-  "耳目一新": {
-   "id": "cy-368",
-   "url": "https://ciju.diuci.com/chengyu/cy-368/"
-  },
-  "改头换面": {
-   "id": "cy-369",
-   "url": "https://ciju.diuci.com/chengyu/cy-369/"
-  },
-  "脱胎换骨": {
-   "id": "cy-370",
-   "url": "https://ciju.diuci.com/chengyu/cy-370/"
-  },
-  "洗心革面": {
-   "id": "cy-371",
-   "url": "https://ciju.diuci.com/chengyu/cy-371/"
-  },
-  "痛改前非": {
-   "id": "cy-372",
-   "url": "https://ciju.diuci.com/chengyu/cy-372/"
+   "url": "https://ciju.diuci.com/chengyu/cy-336/",
+   "story": {
+    "slug": "li-daoyuan-shui-jing-zhu",
+    "title": "郦道元写《水经注》"
+   }
   },
   "改过自新": {
    "id": "cy-373",
-   "url": "https://ciju.diuci.com/chengyu/cy-373/"
-  },
-  "浪子回头": {
-   "id": "cy-374",
-   "url": "https://ciju.diuci.com/chengyu/cy-374/"
-  },
-  "迷途知返": {
-   "id": "cy-375",
-   "url": "https://ciju.diuci.com/chengyu/cy-375/"
-  },
-  "悬崖勒马": {
-   "id": "cy-376",
-   "url": "https://ciju.diuci.com/chengyu/cy-376/"
-  },
-  "回头是岸": {
-   "id": "cy-377",
-   "url": "https://ciju.diuci.com/chengyu/cy-377/"
-  },
-  "恍然大悟": {
-   "id": "cy-378",
-   "url": "https://ciju.diuci.com/chengyu/cy-378/"
-  },
-  "茅塞顿开": {
-   "id": "cy-379",
-   "url": "https://ciju.diuci.com/chengyu/cy-379/"
-  },
-  "豁然开朗": {
-   "id": "cy-380",
-   "url": "https://ciju.diuci.com/chengyu/cy-380/"
-  },
-  "如梦初醒": {
-   "id": "cy-381",
-   "url": "https://ciju.diuci.com/chengyu/cy-381/"
-  },
-  "醍醐灌顶": {
-   "id": "cy-382",
-   "url": "https://ciju.diuci.com/chengyu/cy-382/"
+   "url": "https://ciju.diuci.com/chengyu/cy-373/",
+   "story": {
+    "slug": "ti-ying-jiu-fu",
+    "title": "缇萦救父"
+   }
   },
   "心旷神怡": {
    "id": "cy-383",
@@ -11838,125 +12419,13 @@
     "title": "岳阳楼记"
    }
   },
-  "赏心悦目": {
-   "id": "cy-384",
-   "url": "https://ciju.diuci.com/chengyu/cy-384/"
-  },
-  "美不胜收": {
-   "id": "cy-385",
-   "url": "https://ciju.diuci.com/chengyu/cy-385/"
-  },
   "目不暇接": {
    "id": "cy-386",
-   "url": "https://ciju.diuci.com/chengyu/cy-386/"
-  },
-  "琳琅满目": {
-   "id": "cy-387",
-   "url": "https://ciju.diuci.com/chengyu/cy-387/"
-  },
-  "应有尽有": {
-   "id": "cy-388",
-   "url": "https://ciju.diuci.com/chengyu/cy-388/"
-  },
-  "五花八门": {
-   "id": "cy-389",
-   "url": "https://ciju.diuci.com/chengyu/cy-389/"
-  },
-  "形形色色": {
-   "id": "cy-390",
-   "url": "https://ciju.diuci.com/chengyu/cy-390/"
-  },
-  "千奇百怪": {
-   "id": "cy-391",
-   "url": "https://ciju.diuci.com/chengyu/cy-391/"
-  },
-  "无奇不有": {
-   "id": "cy-392",
-   "url": "https://ciju.diuci.com/chengyu/cy-392/"
-  },
-  "层出不穷": {
-   "id": "cy-393",
-   "url": "https://ciju.diuci.com/chengyu/cy-393/"
-  },
-  "接连不断": {
-   "id": "cy-394",
-   "url": "https://ciju.diuci.com/chengyu/cy-394/"
-  },
-  "络绎不绝": {
-   "id": "cy-395",
-   "url": "https://ciju.diuci.com/chengyu/cy-395/"
-  },
-  "川流不息": {
-   "id": "cy-396",
-   "url": "https://ciju.diuci.com/chengyu/cy-396/"
-  },
-  "人声鼎沸": {
-   "id": "cy-397",
-   "url": "https://ciju.diuci.com/chengyu/cy-397/"
-  },
-  "熙熙攘攘": {
-   "id": "cy-398",
-   "url": "https://ciju.diuci.com/chengyu/cy-398/"
-  },
-  "沸沸扬扬": {
-   "id": "cy-399",
-   "url": "https://ciju.diuci.com/chengyu/cy-399/"
-  },
-  "风起云涌": {
-   "id": "cy-400",
-   "url": "https://ciju.diuci.com/chengyu/cy-400/"
-  },
-  "波澜壮阔": {
-   "id": "cy-401",
-   "url": "https://ciju.diuci.com/chengyu/cy-401/"
-  },
-  "气势磅礴": {
-   "id": "cy-402",
-   "url": "https://ciju.diuci.com/chengyu/cy-402/"
-  },
-  "排山倒海": {
-   "id": "cy-403",
-   "url": "https://ciju.diuci.com/chengyu/cy-403/"
-  },
-  "惊天动地": {
-   "id": "cy-404",
-   "url": "https://ciju.diuci.com/chengyu/cy-404/"
-  },
-  "震耳欲聋": {
-   "id": "cy-405",
-   "url": "https://ciju.diuci.com/chengyu/cy-405/"
-  },
-  "响彻云霄": {
-   "id": "cy-406",
-   "url": "https://ciju.diuci.com/chengyu/cy-406/"
-  },
-  "可歌可泣": {
-   "id": "cy-407",
-   "url": "https://ciju.diuci.com/chengyu/cy-407/"
-  },
-  "感人肺腑": {
-   "id": "cy-408",
-   "url": "https://ciju.diuci.com/chengyu/cy-408/"
-  },
-  "刻骨铭心": {
-   "id": "cy-409",
-   "url": "https://ciju.diuci.com/chengyu/cy-409/"
-  },
-  "念念不忘": {
-   "id": "cy-410",
-   "url": "https://ciju.diuci.com/chengyu/cy-410/"
-  },
-  "依依不舍": {
-   "id": "cy-411",
-   "url": "https://ciju.diuci.com/chengyu/cy-411/"
-  },
-  "恋恋不舍": {
-   "id": "cy-412",
-   "url": "https://ciju.diuci.com/chengyu/cy-412/"
-  },
-  "流连忘返": {
-   "id": "cy-413",
-   "url": "https://ciju.diuci.com/chengyu/cy-413/"
+   "url": "https://ciju.diuci.com/chengyu/cy-386/",
+   "story": {
+    "slug": "liu-laolao-jin-daguanyuan",
+    "title": "刘姥姥进大观园"
+   }
   },
   "乐不思蜀": {
    "id": "cy-414",
@@ -11966,2085 +12435,141 @@
     "title": "乐不思蜀"
    }
   },
-  "心花怒放": {
-   "id": "cy-415",
-   "url": "https://ciju.diuci.com/chengyu/cy-415/"
-  },
-  "喜出望外": {
-   "id": "cy-416",
-   "url": "https://ciju.diuci.com/chengyu/cy-416/"
-  },
-  "喜笑颜开": {
-   "id": "cy-417",
-   "url": "https://ciju.diuci.com/chengyu/cy-417/"
-  },
-  "眉开眼笑": {
-   "id": "cy-418",
-   "url": "https://ciju.diuci.com/chengyu/cy-418/"
-  },
-  "笑逐颜开": {
-   "id": "cy-419",
-   "url": "https://ciju.diuci.com/chengyu/cy-419/"
-  },
-  "兴致勃勃": {
-   "id": "cy-420",
-   "url": "https://ciju.diuci.com/chengyu/cy-420/"
-  },
-  "兴高采烈": {
-   "id": "cy-421",
-   "url": "https://ciju.diuci.com/chengyu/cy-421/"
-  },
-  "欢天喜地": {
-   "id": "cy-422",
-   "url": "https://ciju.diuci.com/chengyu/cy-422/"
-  },
-  "喜气洋洋": {
-   "id": "cy-423",
-   "url": "https://ciju.diuci.com/chengyu/cy-423/"
-  },
-  "忧心忡忡": {
-   "id": "cy-424",
-   "url": "https://ciju.diuci.com/chengyu/cy-424/"
-  },
-  "心急如焚": {
-   "id": "cy-425",
-   "url": "https://ciju.diuci.com/chengyu/cy-425/"
-  },
-  "坐立不安": {
-   "id": "cy-426",
-   "url": "https://ciju.diuci.com/chengyu/cy-426/"
-  },
-  "忐忑不安": {
-   "id": "cy-427",
-   "url": "https://ciju.diuci.com/chengyu/cy-427/"
-  },
-  "惶恐不安": {
-   "id": "cy-428",
-   "url": "https://ciju.diuci.com/chengyu/cy-428/"
-  },
-  "惊魂未定": {
-   "id": "cy-429",
-   "url": "https://ciju.diuci.com/chengyu/cy-429/"
-  },
-  "心惊肉跳": {
-   "id": "cy-430",
-   "url": "https://ciju.diuci.com/chengyu/cy-430/"
-  },
-  "胆战心惊": {
-   "id": "cy-431",
-   "url": "https://ciju.diuci.com/chengyu/cy-431/"
-  },
-  "提心吊胆": {
-   "id": "cy-432",
-   "url": "https://ciju.diuci.com/chengyu/cy-432/"
-  },
-  "垂头丧气": {
-   "id": "cy-433",
-   "url": "https://ciju.diuci.com/chengyu/cy-433/"
-  },
-  "灰心丧气": {
-   "id": "cy-434",
-   "url": "https://ciju.diuci.com/chengyu/cy-434/"
-  },
-  "心灰意冷": {
-   "id": "cy-435",
-   "url": "https://ciju.diuci.com/chengyu/cy-435/"
-  },
-  "万念俱灰": {
-   "id": "cy-436",
-   "url": "https://ciju.diuci.com/chengyu/cy-436/"
-  },
-  "悲痛欲绝": {
-   "id": "cy-437",
-   "url": "https://ciju.diuci.com/chengyu/cy-437/"
-  },
-  "肝肠寸断": {
-   "id": "cy-438",
-   "url": "https://ciju.diuci.com/chengyu/cy-438/"
-  },
-  "痛不欲生": {
-   "id": "cy-439",
-   "url": "https://ciju.diuci.com/chengyu/cy-439/"
-  },
-  "泪如雨下": {
-   "id": "cy-440",
-   "url": "https://ciju.diuci.com/chengyu/cy-440/"
-  },
-  "泣不成声": {
-   "id": "cy-441",
-   "url": "https://ciju.diuci.com/chengyu/cy-441/"
-  },
-  "斤斤计较": {
-   "id": "cy-442",
-   "url": "https://ciju.diuci.com/chengyu/cy-442/"
-  },
-  "耿耿于怀": {
-   "id": "cy-443",
-   "url": "https://ciju.diuci.com/chengyu/cy-443/"
-  },
-  "愤愤不平": {
-   "id": "cy-444",
-   "url": "https://ciju.diuci.com/chengyu/cy-444/"
-  },
-  "怒气冲冲": {
-   "id": "cy-445",
-   "url": "https://ciju.diuci.com/chengyu/cy-445/"
-  },
-  "火冒三丈": {
-   "id": "cy-446",
-   "url": "https://ciju.diuci.com/chengyu/cy-446/"
-  },
-  "大发雷霆": {
-   "id": "cy-447",
-   "url": "https://ciju.diuci.com/chengyu/cy-447/"
-  },
-  "暴跳如雷": {
-   "id": "cy-448",
-   "url": "https://ciju.diuci.com/chengyu/cy-448/"
-  },
-  "气急败坏": {
-   "id": "cy-449",
-   "url": "https://ciju.diuci.com/chengyu/cy-449/"
-  },
-  "和颜悦色": {
-   "id": "cy-450",
-   "url": "https://ciju.diuci.com/chengyu/cy-450/"
-  },
-  "平易近人": {
-   "id": "cy-451",
-   "url": "https://ciju.diuci.com/chengyu/cy-451/"
-  },
-  "和蔼可亲": {
-   "id": "cy-452",
-   "url": "https://ciju.diuci.com/chengyu/cy-452/"
-  },
-  "温柔敦厚": {
-   "id": "cy-453",
-   "url": "https://ciju.diuci.com/chengyu/cy-453/"
-  },
-  "彬彬有礼": {
-   "id": "cy-454",
-   "url": "https://ciju.diuci.com/chengyu/cy-454/"
-  },
-  "落落大方": {
-   "id": "cy-455",
-   "url": "https://ciju.diuci.com/chengyu/cy-455/"
-  },
-  "风度翩翩": {
-   "id": "cy-456",
-   "url": "https://ciju.diuci.com/chengyu/cy-456/"
-  },
-  "文质彬彬": {
-   "id": "cy-457",
-   "url": "https://ciju.diuci.com/chengyu/cy-457/"
-  },
-  "温文尔雅": {
-   "id": "cy-458",
-   "url": "https://ciju.diuci.com/chengyu/cy-458/"
-  },
   "谦虚谨慎": {
    "id": "cy-459",
-   "url": "https://ciju.diuci.com/chengyu/cy-459/"
-  },
-  "虚怀若谷": {
-   "id": "cy-460",
-   "url": "https://ciju.diuci.com/chengyu/cy-460/"
-  },
-  "诲人不倦": {
-   "id": "cy-461",
-   "url": "https://ciju.diuci.com/chengyu/cy-461/"
-  },
-  "循循善诱": {
-   "id": "cy-462",
-   "url": "https://ciju.diuci.com/chengyu/cy-462/"
+   "url": "https://ciju.diuci.com/chengyu/cy-459/",
+   "story": {
+    "slug": "wei-qing-qian-rang",
+    "title": "卫青谦让"
+   }
   },
   "因材施教": {
    "id": "cy-463",
-   "url": "https://ciju.diuci.com/chengyu/cy-463/"
+   "url": "https://ciju.diuci.com/chengyu/cy-463/",
+   "story": {
+    "slug": "kongzi-yin-cai-shi-jiao",
+    "title": "孔子因材施教"
+   }
   },
   "教学相长": {
    "id": "cy-464",
-   "url": "https://ciju.diuci.com/chengyu/cy-464/"
-  },
-  "良师益友": {
-   "id": "cy-465",
-   "url": "https://ciju.diuci.com/chengyu/cy-465/"
+   "url": "https://ciju.diuci.com/chengyu/cy-464/",
+   "story": {
+    "slug": "yu-bu-zhuo-bu-cheng-qi",
+    "title": "玉不琢不成器"
+   }
   },
   "春风化雨": {
    "id": "cy-466",
-   "url": "https://ciju.diuci.com/chengyu/cy-466/"
-  },
-  "助人为乐": {
-   "id": "cy-467",
-   "url": "https://ciju.diuci.com/chengyu/cy-467/"
-  },
-  "慷慨解囊": {
-   "id": "cy-468",
-   "url": "https://ciju.diuci.com/chengyu/cy-468/"
-  },
-  "拾金不昧": {
-   "id": "cy-469",
-   "url": "https://ciju.diuci.com/chengyu/cy-469/"
-  },
-  "路不拾遗": {
-   "id": "cy-470",
-   "url": "https://ciju.diuci.com/chengyu/cy-470/"
-  },
-  "见义勇为": {
-   "id": "cy-471",
-   "url": "https://ciju.diuci.com/chengyu/cy-471/"
+   "url": "https://ciju.diuci.com/chengyu/cy-466/",
+   "story": {
+    "slug": "chu-long-shui-zhao-taihou",
+    "title": "触龙说赵太后"
+   }
   },
   "挺身而出": {
    "id": "cy-472",
-   "url": "https://ciju.diuci.com/chengyu/cy-472/"
+   "url": "https://ciju.diuci.com/chengyu/cy-472/",
+   "story": {
+    "slug": "kou-zhun-chan-yuan-zhi-meng",
+    "title": "寇准澶渊之盟"
+   }
   },
   "舍己为人": {
    "id": "cy-473",
-   "url": "https://ciju.diuci.com/chengyu/cy-473/"
+   "url": "https://ciju.diuci.com/chengyu/cy-473/",
+   "story": {
+    "slug": "shen-nong-chang-bai-cao",
+    "title": "神农尝百草"
+   }
   },
   "大公无私": {
    "id": "cy-474",
-   "url": "https://ciju.diuci.com/chengyu/cy-474/"
-  },
-  "克己奉公": {
-   "id": "cy-475",
-   "url": "https://ciju.diuci.com/chengyu/cy-475/"
+   "url": "https://ciju.diuci.com/chengyu/cy-474/",
+   "story": {
+    "slug": "qi-huangyang-jian-xian",
+    "title": "祁黄羊荐贤"
+   }
   },
   "两袖清风": {
    "id": "cy-476",
-   "url": "https://ciju.diuci.com/chengyu/cy-476/"
-  },
-  "光明磊落": {
-   "id": "cy-477",
-   "url": "https://ciju.diuci.com/chengyu/cy-477/"
-  },
-  "堂堂正正": {
-   "id": "cy-478",
-   "url": "https://ciju.diuci.com/chengyu/cy-478/"
+   "url": "https://ciju.diuci.com/chengyu/cy-476/",
+   "story": {
+    "slug": "liang-xiu-qing-feng",
+    "title": "两袖清风"
+   }
   },
   "刚正不阿": {
    "id": "cy-479",
-   "url": "https://ciju.diuci.com/chengyu/cy-479/"
+   "url": "https://ciju.diuci.com/chengyu/cy-479/",
+   "story": {
+    "slug": "yan-zhenqing-gang-zheng-bu-e",
+    "title": "颜真卿刚正不阿"
+   }
   },
   "铁面无私": {
    "id": "cy-480",
-   "url": "https://ciju.diuci.com/chengyu/cy-480/"
-  },
-  "明哲保身": {
-   "id": "cy-481",
-   "url": "https://ciju.diuci.com/chengyu/cy-481/"
-  },
-  "阿鼻地狱": {
-   "id": "cy-482",
-   "url": "https://ciju.diuci.com/chengyu/cy-482/"
-  },
-  "阿党比周": {
-   "id": "cy-483",
-   "url": "https://ciju.diuci.com/chengyu/cy-483/"
-  },
-  "阿党相为": {
-   "id": "cy-484",
-   "url": "https://ciju.diuci.com/chengyu/cy-484/"
-  },
-  "阿狗阿猫": {
-   "id": "cy-485",
-   "url": "https://ciju.diuci.com/chengyu/cy-485/"
-  },
-  "阿家阿翁": {
-   "id": "cy-486",
-   "url": "https://ciju.diuci.com/chengyu/cy-486/"
-  },
-  "阿娇金屋": {
-   "id": "cy-487",
-   "url": "https://ciju.diuci.com/chengyu/cy-487/"
-  },
-  "阿猫阿狗": {
-   "id": "cy-488",
-   "url": "https://ciju.diuci.com/chengyu/cy-488/"
-  },
-  "阿弥陀佛": {
-   "id": "cy-489",
-   "url": "https://ciju.diuci.com/chengyu/cy-489/"
-  },
-  "阿平绝倒": {
-   "id": "cy-490",
-   "url": "https://ciju.diuci.com/chengyu/cy-490/"
-  },
-  "阿其所好": {
-   "id": "cy-491",
-   "url": "https://ciju.diuci.com/chengyu/cy-491/"
-  },
-  "阿世盗名": {
-   "id": "cy-492",
-   "url": "https://ciju.diuci.com/chengyu/cy-492/"
-  },
-  "阿谀谄媚": {
-   "id": "cy-493",
-   "url": "https://ciju.diuci.com/chengyu/cy-493/"
-  },
-  "阿谀逢迎": {
-   "id": "cy-494",
-   "url": "https://ciju.diuci.com/chengyu/cy-494/"
-  },
-  "阿谀奉承": {
-   "id": "cy-495",
-   "url": "https://ciju.diuci.com/chengyu/cy-495/"
-  },
-  "阿谀取容": {
-   "id": "cy-496",
-   "url": "https://ciju.diuci.com/chengyu/cy-496/"
-  },
-  "哀哀父母": {
-   "id": "cy-497",
-   "url": "https://ciju.diuci.com/chengyu/cy-497/"
-  },
-  "哀哀欲绝": {
-   "id": "cy-498",
-   "url": "https://ciju.diuci.com/chengyu/cy-498/"
-  },
-  "哀兵必胜": {
-   "id": "cy-499",
-   "url": "https://ciju.diuci.com/chengyu/cy-499/"
-  },
-  "哀而不伤": {
-   "id": "cy-500",
-   "url": "https://ciju.diuci.com/chengyu/cy-500/"
+   "url": "https://ciju.diuci.com/chengyu/cy-480/",
+   "story": {
+    "slug": "bao-zheng-tie-mian",
+    "title": "包拯铁面无私"
+   }
   },
   "孜孜不倦": {
    "id": "cy-501",
-   "url": "https://ciju.diuci.com/chengyu/cy-501/"
-  },
-  "孳孳不倦": {
-   "id": "cy-502",
-   "url": "https://ciju.diuci.com/chengyu/cy-502/"
-  },
-  "慈明无双": {
-   "id": "cy-503",
-   "url": "https://ciju.diuci.com/chengyu/cy-503/"
-  },
-  "沽名钓誉": {
-   "id": "cy-504",
-   "url": "https://ciju.diuci.com/chengyu/cy-504/"
-  },
-  "牛角之歌": {
-   "id": "cy-505",
-   "url": "https://ciju.diuci.com/chengyu/cy-505/"
-  },
-  "四战之地": {
-   "id": "cy-506",
-   "url": "https://ciju.diuci.com/chengyu/cy-506/"
-  },
-  "心腹之患": {
-   "id": "cy-507",
-   "url": "https://ciju.diuci.com/chengyu/cy-507/"
-  },
-  "一班一级": {
-   "id": "cy-508",
-   "url": "https://ciju.diuci.com/chengyu/cy-508/"
-  },
-  "以古为鉴": {
-   "id": "cy-509",
-   "url": "https://ciju.diuci.com/chengyu/cy-509/"
-  },
-  "春华秋实": {
-   "id": "cy-510",
-   "url": "https://ciju.diuci.com/chengyu/cy-510/"
-  },
-  "地坼天崩": {
-   "id": "cy-511",
-   "url": "https://ciju.diuci.com/chengyu/cy-511/"
-  },
-  "钓名沽誉": {
-   "id": "cy-512",
-   "url": "https://ciju.diuci.com/chengyu/cy-512/"
-  },
-  "凤毛麟角": {
-   "id": "cy-513",
-   "url": "https://ciju.diuci.com/chengyu/cy-513/"
-  },
-  "牛角书生": {
-   "id": "cy-514",
-   "url": "https://ciju.diuci.com/chengyu/cy-514/"
-  },
-  "磬笔难书": {
-   "id": "cy-515",
-   "url": "https://ciju.diuci.com/chengyu/cy-515/"
-  },
-  "闲情逸致": {
-   "id": "cy-516",
-   "url": "https://ciju.diuci.com/chengyu/cy-516/"
-  },
-  "以铢程镒": {
-   "id": "cy-517",
-   "url": "https://ciju.diuci.com/chengyu/cy-517/"
-  },
-  "斫雕为朴": {
-   "id": "cy-518",
-   "url": "https://ciju.diuci.com/chengyu/cy-518/"
-  },
-  "拔十得五": {
-   "id": "cy-519",
-   "url": "https://ciju.diuci.com/chengyu/cy-519/"
-  },
-  "博闻强记": {
-   "id": "cy-520",
-   "url": "https://ciju.diuci.com/chengyu/cy-520/"
-  },
-  "刺虎持鹬": {
-   "id": "cy-521",
-   "url": "https://ciju.diuci.com/chengyu/cy-521/"
-  },
-  "摧枯拉朽": {
-   "id": "cy-522",
-   "url": "https://ciju.diuci.com/chengyu/cy-522/"
-  },
-  "大雅君子": {
-   "id": "cy-523",
-   "url": "https://ciju.diuci.com/chengyu/cy-523/"
-  },
-  "吊誉沽名": {
-   "id": "cy-524",
-   "url": "https://ciju.diuci.com/chengyu/cy-524/"
-  },
-  "堕甑不顾": {
-   "id": "cy-525",
-   "url": "https://ciju.diuci.com/chengyu/cy-525/"
-  },
-  "搤臂啮指": {
-   "id": "cy-526",
-   "url": "https://ciju.diuci.com/chengyu/cy-526/"
-  },
-  "孤雏腐鼠": {
-   "id": "cy-527",
-   "url": "https://ciju.diuci.com/chengyu/cy-527/"
-  },
-  "光天化日": {
-   "id": "cy-528",
-   "url": "https://ciju.diuci.com/chengyu/cy-528/"
-  },
-  "悔过自新": {
-   "id": "cy-529",
-   "url": "https://ciju.diuci.com/chengyu/cy-529/"
-  },
-  "讳恶不悛": {
-   "id": "cy-530",
-   "url": "https://ciju.diuci.com/chengyu/cy-530/"
+   "url": "https://ciju.diuci.com/chengyu/cy-501/",
+   "story": {
+    "slug": "ban-zhao-xu-han-shu",
+    "title": "班昭续写《汉书》"
+   }
   },
   "礼贤下士": {
    "id": "cy-531",
-   "url": "https://ciju.diuci.com/chengyu/cy-531/"
-  },
-  "旁观者清": {
-   "id": "cy-532",
-   "url": "https://ciju.diuci.com/chengyu/cy-532/"
-  },
-  "秋毫不犯": {
-   "id": "cy-533",
-   "url": "https://ciju.diuci.com/chengyu/cy-533/"
-  },
-  "去甚去泰": {
-   "id": "cy-534",
-   "url": "https://ciju.diuci.com/chengyu/cy-534/"
-  },
-  "射像止啼": {
-   "id": "cy-535",
-   "url": "https://ciju.diuci.com/chengyu/cy-535/"
-  },
-  "深厉浅揭": {
-   "id": "cy-536",
-   "url": "https://ciju.diuci.com/chengyu/cy-536/"
-  },
-  "硕学通儒": {
-   "id": "cy-537",
-   "url": "https://ciju.diuci.com/chengyu/cy-537/"
-  },
-  "惘然若失": {
-   "id": "cy-538",
-   "url": "https://ciju.diuci.com/chengyu/cy-538/"
-  },
-  "忘年之交": {
-   "id": "cy-539",
-   "url": "https://ciju.diuci.com/chengyu/cy-539/"
-  },
-  "羞与为伍": {
-   "id": "cy-540",
-   "url": "https://ciju.diuci.com/chengyu/cy-540/"
-  },
-  "一言丧邦": {
-   "id": "cy-541",
-   "url": "https://ciju.diuci.com/chengyu/cy-541/"
-  },
-  "薏苡之谤": {
-   "id": "cy-542",
-   "url": "https://ciju.diuci.com/chengyu/cy-542/"
-  },
-  "映雪囊萤": {
-   "id": "cy-543",
-   "url": "https://ciju.diuci.com/chengyu/cy-543/"
-  },
-  "原始见终": {
-   "id": "cy-544",
-   "url": "https://ciju.diuci.com/chengyu/cy-544/"
-  },
-  "指麾可定": {
-   "id": "cy-545",
-   "url": "https://ciju.diuci.com/chengyu/cy-545/"
-  },
-  "逐近弃远": {
-   "id": "cy-546",
-   "url": "https://ciju.diuci.com/chengyu/cy-546/"
-  },
-  "爱素好古": {
-   "id": "cy-547",
-   "url": "https://ciju.diuci.com/chengyu/cy-547/"
-  },
-  "白云孤飞": {
-   "id": "cy-548",
-   "url": "https://ciju.diuci.com/chengyu/cy-548/"
-  },
-  "白云亲舍": {
-   "id": "cy-549",
-   "url": "https://ciju.diuci.com/chengyu/cy-549/"
-  },
-  "百步穿杨": {
-   "id": "cy-550",
-   "url": "https://ciju.diuci.com/chengyu/cy-550/"
-  },
-  "百福具臻": {
-   "id": "cy-551",
-   "url": "https://ciju.diuci.com/chengyu/cy-551/"
-  },
-  "百年之柄": {
-   "id": "cy-552",
-   "url": "https://ciju.diuci.com/chengyu/cy-552/"
-  },
-  "北郭先生": {
-   "id": "cy-553",
-   "url": "https://ciju.diuci.com/chengyu/cy-553/"
-  },
-  "比肩系踵": {
-   "id": "cy-554",
-   "url": "https://ciju.diuci.com/chengyu/cy-554/"
-  },
-  "鄙吝复萌": {
-   "id": "cy-555",
-   "url": "https://ciju.diuci.com/chengyu/cy-555/"
-  },
-  "闭门扫轨": {
-   "id": "cy-556",
-   "url": "https://ciju.diuci.com/chengyu/cy-556/"
-  },
-  "剥肤及髓": {
-   "id": "cy-557",
-   "url": "https://ciju.diuci.com/chengyu/cy-557/"
-  },
-  "博闻强识": {
-   "id": "cy-558",
-   "url": "https://ciju.diuci.com/chengyu/cy-558/"
-  },
-  "博物君子": {
-   "id": "cy-559",
-   "url": "https://ciju.diuci.com/chengyu/cy-559/"
-  },
-  "不得人心": {
-   "id": "cy-560",
-   "url": "https://ciju.diuci.com/chengyu/cy-560/"
-  },
-  "不经之谈": {
-   "id": "cy-561",
-   "url": "https://ciju.diuci.com/chengyu/cy-561/"
-  },
-  "不拘小节": {
-   "id": "cy-562",
-   "url": "https://ciju.diuci.com/chengyu/cy-562/"
-  },
-  "不谋同辞": {
-   "id": "cy-563",
-   "url": "https://ciju.diuci.com/chengyu/cy-563/"
-  },
-  "不世之功": {
-   "id": "cy-564",
-   "url": "https://ciju.diuci.com/chengyu/cy-564/"
-  },
-  "不祥之兆": {
-   "id": "cy-565",
-   "url": "https://ciju.diuci.com/chengyu/cy-565/"
-  },
-  "不易一字": {
-   "id": "cy-566",
-   "url": "https://ciju.diuci.com/chengyu/cy-566/"
-  },
-  "才疏意广": {
-   "id": "cy-567",
-   "url": "https://ciju.diuci.com/chengyu/cy-567/"
-  },
-  "残膏剩馥": {
-   "id": "cy-568",
-   "url": "https://ciju.diuci.com/chengyu/cy-568/"
-  },
-  "草木俱朽": {
-   "id": "cy-569",
-   "url": "https://ciju.diuci.com/chengyu/cy-569/"
-  },
-  "策名就列": {
-   "id": "cy-570",
-   "url": "https://ciju.diuci.com/chengyu/cy-570/"
-  },
-  "超尘拔俗": {
-   "id": "cy-571",
-   "url": "https://ciju.diuci.com/chengyu/cy-571/"
-  },
-  "巢毁卵破": {
-   "id": "cy-572",
-   "url": "https://ciju.diuci.com/chengyu/cy-572/"
-  },
-  "沉灶产蛙": {
-   "id": "cy-573",
-   "url": "https://ciju.diuci.com/chengyu/cy-573/"
-  },
-  "乘人之危": {
-   "id": "cy-574",
-   "url": "https://ciju.diuci.com/chengyu/cy-574/"
-  },
-  "鸱张鱼烂": {
-   "id": "cy-575",
-   "url": "https://ciju.diuci.com/chengyu/cy-575/"
-  },
-  "嗤之以鼻": {
-   "id": "cy-576",
-   "url": "https://ciju.diuci.com/chengyu/cy-576/"
-  },
-  "齿弊舌存": {
-   "id": "cy-577",
-   "url": "https://ciju.diuci.com/chengyu/cy-577/"
-  },
-  "出幽升高": {
-   "id": "cy-578",
-   "url": "https://ciju.diuci.com/chengyu/cy-578/"
-  },
-  "垂帘听政": {
-   "id": "cy-579",
-   "url": "https://ciju.diuci.com/chengyu/cy-579/"
-  },
-  "垂头塞耳": {
-   "id": "cy-580",
-   "url": "https://ciju.diuci.com/chengyu/cy-580/"
-  },
-  "雌雄未决": {
-   "id": "cy-581",
-   "url": "https://ciju.diuci.com/chengyu/cy-581/"
-  },
-  "摧锋陷坚": {
-   "id": "cy-582",
-   "url": "https://ciju.diuci.com/chengyu/cy-582/"
-  },
-  "大渐弥留": {
-   "id": "cy-583",
-   "url": "https://ciju.diuci.com/chengyu/cy-583/"
-  },
-  "胆大心小": {
-   "id": "cy-584",
-   "url": "https://ciju.diuci.com/chengyu/cy-584/"
-  },
-  "党邪陷正": {
-   "id": "cy-585",
-   "url": "https://ciju.diuci.com/chengyu/cy-585/"
-  },
-  "道听途说": {
-   "id": "cy-586",
-   "url": "https://ciju.diuci.com/chengyu/cy-586/"
-  },
-  "登锋履刃": {
-   "id": "cy-587",
-   "url": "https://ciju.diuci.com/chengyu/cy-587/"
-  },
-  "夺席谈经": {
-   "id": "cy-588",
-   "url": "https://ciju.diuci.com/chengyu/cy-588/"
-  },
-  "而今而后": {
-   "id": "cy-589",
-   "url": "https://ciju.diuci.com/chengyu/cy-589/"
-  },
-  "发号施令": {
-   "id": "cy-590",
-   "url": "https://ciju.diuci.com/chengyu/cy-590/"
-  },
-  "伐异党同": {
-   "id": "cy-591",
-   "url": "https://ciju.diuci.com/chengyu/cy-591/"
-  },
-  "反水不收": {
-   "id": "cy-592",
-   "url": "https://ciju.diuci.com/chengyu/cy-592/"
-  },
-  "反听内视": {
-   "id": "cy-593",
-   "url": "https://ciju.diuci.com/chengyu/cy-593/"
-  },
-  "富国安民": {
-   "id": "cy-594",
-   "url": "https://ciju.diuci.com/chengyu/cy-594/"
-  },
-  "改往修来": {
-   "id": "cy-595",
-   "url": "https://ciju.diuci.com/chengyu/cy-595/"
-  },
-  "甘败下风": {
-   "id": "cy-596",
-   "url": "https://ciju.diuci.com/chengyu/cy-596/"
-  },
-  "甘雨随车": {
-   "id": "cy-597",
-   "url": "https://ciju.diuci.com/chengyu/cy-597/"
-  },
-  "高楼大厦": {
-   "id": "cy-598",
-   "url": "https://ciju.diuci.com/chengyu/cy-598/"
-  },
-  "高门大户": {
-   "id": "cy-599",
-   "url": "https://ciju.diuci.com/chengyu/cy-599/"
-  },
-  "格杀不论": {
-   "id": "cy-600",
-   "url": "https://ciju.diuci.com/chengyu/cy-600/"
-  },
-  "功败垂成": {
-   "id": "cy-601",
-   "url": "https://ciju.diuci.com/chengyu/cy-601/"
-  },
-  "孤立无援": {
-   "id": "cy-602",
-   "url": "https://ciju.diuci.com/chengyu/cy-602/"
-  },
-  "孤立无助": {
-   "id": "cy-603",
-   "url": "https://ciju.diuci.com/chengyu/cy-603/"
-  },
-  "寡不敌众": {
-   "id": "cy-604",
-   "url": "https://ciju.diuci.com/chengyu/cy-604/"
-  },
-  "冠履倒易": {
-   "id": "cy-605",
-   "url": "https://ciju.diuci.com/chengyu/cy-605/"
-  },
-  "贯鱼之次": {
-   "id": "cy-606",
-   "url": "https://ciju.diuci.com/chengyu/cy-606/"
-  },
-  "国富兵强": {
-   "id": "cy-607",
-   "url": "https://ciju.diuci.com/chengyu/cy-607/"
-  },
-  "含垢忍辱": {
-   "id": "cy-608",
-   "url": "https://ciju.diuci.com/chengyu/cy-608/"
-  },
-  "含饴弄孙": {
-   "id": "cy-609",
-   "url": "https://ciju.diuci.com/chengyu/cy-609/"
-  },
-  "合浦珠还": {
-   "id": "cy-610",
-   "url": "https://ciju.diuci.com/chengyu/cy-610/"
-  },
-  "何足介意": {
-   "id": "cy-611",
-   "url": "https://ciju.diuci.com/chengyu/cy-611/"
-  },
-  "和衷共济": {
-   "id": "cy-612",
-   "url": "https://ciju.diuci.com/chengyu/cy-612/"
-  },
-  "黑白混淆": {
-   "id": "cy-613",
-   "url": "https://ciju.diuci.com/chengyu/cy-613/"
-  },
-  "互相标榜": {
-   "id": "cy-614",
-   "url": "https://ciju.diuci.com/chengyu/cy-614/"
-  },
-  "画一之法": {
-   "id": "cy-615",
-   "url": "https://ciju.diuci.com/chengyu/cy-615/"
-  },
-  "荒诞不经": {
-   "id": "cy-616",
-   "url": "https://ciju.diuci.com/chengyu/cy-616/"
-  },
-  "恢廓大度": {
-   "id": "cy-617",
-   "url": "https://ciju.diuci.com/chengyu/cy-617/"
-  },
-  "毁冠裂裳": {
-   "id": "cy-618",
-   "url": "https://ciju.diuci.com/chengyu/cy-618/"
-  },
-  "饥附饱飏": {
-   "id": "cy-619",
-   "url": "https://ciju.diuci.com/chengyu/cy-619/"
-  },
-  "积甲山齐": {
-   "id": "cy-620",
-   "url": "https://ciju.diuci.com/chengyu/cy-620/"
-  },
-  "疾言厉色": {
-   "id": "cy-621",
-   "url": "https://ciju.diuci.com/chengyu/cy-621/"
-  },
-  "计功受赏": {
-   "id": "cy-622",
-   "url": "https://ciju.diuci.com/chengyu/cy-622/"
-  },
-  "家至户晓": {
-   "id": "cy-623",
-   "url": "https://ciju.diuci.com/chengyu/cy-623/"
-  },
-  "监主自盗": {
-   "id": "cy-624",
-   "url": "https://ciju.diuci.com/chengyu/cy-624/"
-  },
-  "简落狐狸": {
-   "id": "cy-625",
-   "url": "https://ciju.diuci.com/chengyu/cy-625/"
-  },
-  "蹇人上天": {
-   "id": "cy-626",
-   "url": "https://ciju.diuci.com/chengyu/cy-626/"
-  },
-  "进退无据": {
-   "id": "cy-627",
-   "url": "https://ciju.diuci.com/chengyu/cy-627/"
-  },
-  "噤若寒蝉": {
-   "id": "cy-628",
-   "url": "https://ciju.diuci.com/chengyu/cy-628/"
-  },
-  "卷席而葬": {
-   "id": "cy-629",
-   "url": "https://ciju.diuci.com/chengyu/cy-629/"
-  },
-  "开诚相见": {
-   "id": "cy-630",
-   "url": "https://ciju.diuci.com/chengyu/cy-630/"
-  },
-  "开心见诚": {
-   "id": "cy-631",
-   "url": "https://ciju.diuci.com/chengyu/cy-631/"
-  },
-  "狂妄自大": {
-   "id": "cy-632",
-   "url": "https://ciju.diuci.com/chengyu/cy-632/"
-  },
-  "乐此不疲": {
-   "id": "cy-633",
-   "url": "https://ciju.diuci.com/chengyu/cy-633/"
-  },
-  "乐极悲生": {
-   "id": "cy-634",
-   "url": "https://ciju.diuci.com/chengyu/cy-634/"
-  },
-  "力学不倦": {
-   "id": "cy-635",
-   "url": "https://ciju.diuci.com/chengyu/cy-635/"
-  },
-  "厉兵粟马": {
-   "id": "cy-636",
-   "url": "https://ciju.diuci.com/chengyu/cy-636/"
-  },
-  "立功赎罪": {
-   "id": "cy-637",
-   "url": "https://ciju.diuci.com/chengyu/cy-637/"
-  },
-  "梁孟相敬": {
-   "id": "cy-638",
-   "url": "https://ciju.diuci.com/chengyu/cy-638/"
-  },
-  "列风淫雨": {
-   "id": "cy-639",
-   "url": "https://ciju.diuci.com/chengyu/cy-639/"
-  },
-  "临池学书": {
-   "id": "cy-640",
-   "url": "https://ciju.diuci.com/chengyu/cy-640/"
-  },
-  "令人切齿": {
-   "id": "cy-641",
-   "url": "https://ciju.diuci.com/chengyu/cy-641/"
-  },
-  "流离颠沛": {
-   "id": "cy-642",
-   "url": "https://ciju.diuci.com/chengyu/cy-642/"
-  },
-  "流水游龙": {
-   "id": "cy-643",
-   "url": "https://ciju.diuci.com/chengyu/cy-643/"
-  },
-  "鲁鱼亥豕": {
-   "id": "cy-644",
-   "url": "https://ciju.diuci.com/chengyu/cy-644/"
+   "url": "https://ciju.diuci.com/chengyu/cy-531/",
+   "story": {
+    "slug": "xinling-jun-qie-fu-jiu-zhao",
+    "title": "信陵君窃符救赵"
+   }
   },
   "马革裹尸": {
    "id": "cy-645",
-   "url": "https://ciju.diuci.com/chengyu/cy-645/"
-  },
-  "马鹿易形": {
-   "id": "cy-646",
-   "url": "https://ciju.diuci.com/chengyu/cy-646/"
-  },
-  "茫然自失": {
-   "id": "cy-647",
-   "url": "https://ciju.diuci.com/chengyu/cy-647/"
-  },
-  "冒名接脚": {
-   "id": "cy-648",
-   "url": "https://ciju.diuci.com/chengyu/cy-648/"
-  },
-  "门户之见": {
-   "id": "cy-649",
-   "url": "https://ciju.diuci.com/chengyu/cy-649/"
-  },
-  "民生国计": {
-   "id": "cy-650",
-   "url": "https://ciju.diuci.com/chengyu/cy-650/"
-  },
-  "明见万里": {
-   "id": "cy-651",
-   "url": "https://ciju.diuci.com/chengyu/cy-651/"
-  },
-  "摩顶放踵": {
-   "id": "cy-652",
-   "url": "https://ciju.diuci.com/chengyu/cy-652/"
-  },
-  "目不识丁": {
-   "id": "cy-653",
-   "url": "https://ciju.diuci.com/chengyu/cy-653/"
-  },
-  "内视反听": {
-   "id": "cy-654",
-   "url": "https://ciju.diuci.com/chengyu/cy-654/"
-  },
-  "难舍难分": {
-   "id": "cy-655",
-   "url": "https://ciju.diuci.com/chengyu/cy-655/"
-  },
-  "捏脚捏手": {
-   "id": "cy-656",
-   "url": "https://ciju.diuci.com/chengyu/cy-656/"
-  },
-  "牛角挂书": {
-   "id": "cy-657",
-   "url": "https://ciju.diuci.com/chengyu/cy-657/"
-  },
-  "盘根错节": {
-   "id": "cy-658",
-   "url": "https://ciju.diuci.com/chengyu/cy-658/"
-  },
-  "盘木朽株": {
-   "id": "cy-659",
-   "url": "https://ciju.diuci.com/chengyu/cy-659/"
-  },
-  "槃根错节": {
-   "id": "cy-660",
-   "url": "https://ciju.diuci.com/chengyu/cy-660/"
-  },
-  "披荆斩棘": {
-   "id": "cy-661",
-   "url": "https://ciju.diuci.com/chengyu/cy-661/"
-  },
-  "扑杀此獠": {
-   "id": "cy-662",
-   "url": "https://ciju.diuci.com/chengyu/cy-662/"
-  },
-  "漆身吞炭": {
-   "id": "cy-663",
-   "url": "https://ciju.diuci.com/chengyu/cy-663/"
-  },
-  "旗鼓相当": {
-   "id": "cy-664",
-   "url": "https://ciju.diuci.com/chengyu/cy-664/"
-  },
-  "千古不磨": {
-   "id": "cy-665",
-   "url": "https://ciju.diuci.com/chengyu/cy-665/"
-  },
-  "千条万端": {
-   "id": "cy-666",
-   "url": "https://ciju.diuci.com/chengyu/cy-666/"
-  },
-  "青钱学士": {
-   "id": "cy-667",
-   "url": "https://ciju.diuci.com/chengyu/cy-667/"
-  },
-  "清心寡欲": {
-   "id": "cy-668",
-   "url": "https://ciju.diuci.com/chengyu/cy-668/"
-  },
-  "穷当益坚": {
-   "id": "cy-669",
-   "url": "https://ciju.diuci.com/chengyu/cy-669/"
-  },
-  "秋毫无犯": {
-   "id": "cy-670",
-   "url": "https://ciju.diuci.com/chengyu/cy-670/"
-  },
-  "全军覆没": {
-   "id": "cy-671",
-   "url": "https://ciju.diuci.com/chengyu/cy-671/"
-  },
-  "权衡轻重": {
-   "id": "cy-672",
-   "url": "https://ciju.diuci.com/chengyu/cy-672/"
-  },
-  "让枣推梨": {
-   "id": "cy-673",
-   "url": "https://ciju.diuci.com/chengyu/cy-673/"
-  },
-  "仁浆义粟": {
-   "id": "cy-674",
-   "url": "https://ciju.diuci.com/chengyu/cy-674/"
-  },
-  "忍辱含垢": {
-   "id": "cy-675",
-   "url": "https://ciju.diuci.com/chengyu/cy-675/"
-  },
-  "日角龙庭": {
-   "id": "cy-676",
-   "url": "https://ciju.diuci.com/chengyu/cy-676/"
-  },
-  "容头过身": {
-   "id": "cy-677",
-   "url": "https://ciju.diuci.com/chengyu/cy-677/"
-  },
-  "柔而不犯": {
-   "id": "cy-678",
-   "url": "https://ciju.diuci.com/chengyu/cy-678/"
-  },
-  "若释重负": {
-   "id": "cy-679",
-   "url": "https://ciju.diuci.com/chengyu/cy-679/"
-  },
-  "舍近求远": {
-   "id": "cy-680",
-   "url": "https://ciju.diuci.com/chengyu/cy-680/"
-  },
-  "身先士卒": {
-   "id": "cy-681",
-   "url": "https://ciju.diuci.com/chengyu/cy-681/"
-  },
-  "升山采珠": {
-   "id": "cy-682",
-   "url": "https://ciju.diuci.com/chengyu/cy-682/"
-  },
-  "事无大小": {
-   "id": "cy-683",
-   "url": "https://ciju.diuci.com/chengyu/cy-683/"
-  },
-  "势不可当": {
-   "id": "cy-684",
-   "url": "https://ciju.diuci.com/chengyu/cy-684/"
-  },
-  "室怒市色": {
-   "id": "cy-685",
-   "url": "https://ciju.diuci.com/chengyu/cy-685/"
-  },
-  "手胼足胝": {
-   "id": "cy-686",
-   "url": "https://ciju.diuci.com/chengyu/cy-686/"
-  },
-  "手足重茧": {
-   "id": "cy-687",
-   "url": "https://ciju.diuci.com/chengyu/cy-687/"
-  },
-  "淑质英才": {
-   "id": "cy-688",
-   "url": "https://ciju.diuci.com/chengyu/cy-688/"
-  },
-  "随车致雨": {
-   "id": "cy-689",
-   "url": "https://ciju.diuci.com/chengyu/cy-689/"
-  },
-  "太丘道广": {
-   "id": "cy-690",
-   "url": "https://ciju.diuci.com/chengyu/cy-690/"
-  },
-  "韬光晦迹": {
-   "id": "cy-691",
-   "url": "https://ciju.diuci.com/chengyu/cy-691/"
-  },
-  "韬光养晦": {
-   "id": "cy-692",
-   "url": "https://ciju.diuci.com/chengyu/cy-692/"
-  },
-  "韬晦之计": {
-   "id": "cy-693",
-   "url": "https://ciju.diuci.com/chengyu/cy-693/"
-  },
-  "鶗鴂雕卉": {
-   "id": "cy-694",
-   "url": "https://ciju.diuci.com/chengyu/cy-694/"
-  },
-  "天夺之魄": {
-   "id": "cy-695",
-   "url": "https://ciju.diuci.com/chengyu/cy-695/"
-  },
-  "天怒人怨": {
-   "id": "cy-696",
-   "url": "https://ciju.diuci.com/chengyu/cy-696/"
-  },
-  "恬淡无欲": {
-   "id": "cy-697",
-   "url": "https://ciju.diuci.com/chengyu/cy-697/"
+   "url": "https://ciju.diuci.com/chengyu/cy-645/",
+   "story": {
+    "slug": "ma-yuan-ma-ge-guo-shi",
+    "title": "马援马革裹尸"
+   }
   },
   "投笔从戎": {
    "id": "cy-698",
-   "url": "https://ciju.diuci.com/chengyu/cy-698/"
-  },
-  "吞舟之鱼": {
-   "id": "cy-699",
-   "url": "https://ciju.diuci.com/chengyu/cy-699/"
-  },
-  "外方内圆": {
-   "id": "cy-700",
-   "url": "https://ciju.diuci.com/chengyu/cy-700/"
-  },
-  "外圆内方": {
-   "id": "cy-701",
-   "url": "https://ciju.diuci.com/chengyu/cy-701/"
-  },
-  "望断白云": {
-   "id": "cy-702",
-   "url": "https://ciju.diuci.com/chengyu/cy-702/"
-  },
-  "望云之情": {
-   "id": "cy-703",
-   "url": "https://ciju.diuci.com/chengyu/cy-703/"
-  },
-  "危于累卵": {
-   "id": "cy-704",
-   "url": "https://ciju.diuci.com/chengyu/cy-704/"
-  },
-  "文武双全": {
-   "id": "cy-705",
-   "url": "https://ciju.diuci.com/chengyu/cy-705/"
-  },
-  "文行出处": {
-   "id": "cy-706",
-   "url": "https://ciju.diuci.com/chengyu/cy-706/"
-  },
-  "握手言欢": {
-   "id": "cy-707",
-   "url": "https://ciju.diuci.com/chengyu/cy-707/"
-  },
-  "物阜民安": {
-   "id": "cy-708",
-   "url": "https://ciju.diuci.com/chengyu/cy-708/"
-  },
-  "犀顶龟文": {
-   "id": "cy-709",
-   "url": "https://ciju.diuci.com/chengyu/cy-709/"
-  },
-  "下笔如神": {
-   "id": "cy-710",
-   "url": "https://ciju.diuci.com/chengyu/cy-710/"
-  },
-  "先见之明": {
-   "id": "cy-711",
-   "url": "https://ciju.diuci.com/chengyu/cy-711/"
-  },
-  "献可替否": {
-   "id": "cy-712",
-   "url": "https://ciju.diuci.com/chengyu/cy-712/"
-  },
-  "象箸玉杯": {
-   "id": "cy-713",
-   "url": "https://ciju.diuci.com/chengyu/cy-713/"
-  },
-  "雄飞雌伏": {
-   "id": "cy-714",
-   "url": "https://ciju.diuci.com/chengyu/cy-714/"
-  },
-  "轩轩甚得": {
-   "id": "cy-715",
-   "url": "https://ciju.diuci.com/chengyu/cy-715/"
-  },
-  "悬河泻水": {
-   "id": "cy-716",
-   "url": "https://ciju.diuci.com/chengyu/cy-716/"
-  },
-  "选贤任能": {
-   "id": "cy-717",
-   "url": "https://ciju.diuci.com/chengyu/cy-717/"
-  },
-  "炫玉贾石": {
-   "id": "cy-718",
-   "url": "https://ciju.diuci.com/chengyu/cy-718/"
-  },
-  "学非所用": {
-   "id": "cy-719",
-   "url": "https://ciju.diuci.com/chengyu/cy-719/"
-  },
-  "严刑峻法": {
-   "id": "cy-720",
-   "url": "https://ciju.diuci.com/chengyu/cy-720/"
-  },
-  "言出祸从": {
-   "id": "cy-721",
-   "url": "https://ciju.diuci.com/chengyu/cy-721/"
-  },
-  "言从计行": {
-   "id": "cy-722",
-   "url": "https://ciju.diuci.com/chengyu/cy-722/"
-  },
-  "研京练都": {
-   "id": "cy-723",
-   "url": "https://ciju.diuci.com/chengyu/cy-723/"
-  },
-  "研精致思": {
-   "id": "cy-724",
-   "url": "https://ciju.diuci.com/chengyu/cy-724/"
-  },
-  "偃革尚文": {
-   "id": "cy-725",
-   "url": "https://ciju.diuci.com/chengyu/cy-725/"
-  },
-  "偃武息戈": {
-   "id": "cy-726",
-   "url": "https://ciju.diuci.com/chengyu/cy-726/"
-  },
-  "晏开之警": {
-   "id": "cy-727",
-   "url": "https://ciju.diuci.com/chengyu/cy-727/"
-  },
-  "燕昭好马": {
-   "id": "cy-728",
-   "url": "https://ciju.diuci.com/chengyu/cy-728/"
-  },
-  "药笼中物": {
-   "id": "cy-729",
-   "url": "https://ciju.diuci.com/chengyu/cy-729/"
-  },
-  "业业兢兢": {
-   "id": "cy-730",
-   "url": "https://ciju.diuci.com/chengyu/cy-730/"
-  },
-  "一代楷模": {
-   "id": "cy-731",
-   "url": "https://ciju.diuci.com/chengyu/cy-731/"
-  },
-  "一飞冲天": {
-   "id": "cy-732",
-   "url": "https://ciju.diuci.com/chengyu/cy-732/"
-  },
-  "一浆十饼": {
-   "id": "cy-733",
-   "url": "https://ciju.diuci.com/chengyu/cy-733/"
-  },
-  "一谦四益": {
-   "id": "cy-734",
-   "url": "https://ciju.diuci.com/chengyu/cy-734/"
-  },
-  "一时之秀": {
-   "id": "cy-735",
-   "url": "https://ciju.diuci.com/chengyu/cy-735/"
-  },
-  "衣锦过乡": {
-   "id": "cy-736",
-   "url": "https://ciju.diuci.com/chengyu/cy-736/"
-  },
-  "移山跨海": {
-   "id": "cy-737",
-   "url": "https://ciju.diuci.com/chengyu/cy-737/"
-  },
-  "以夷伐夷": {
-   "id": "cy-738",
-   "url": "https://ciju.diuci.com/chengyu/cy-738/"
-  },
-  "鹰扬虎视": {
-   "id": "cy-739",
-   "url": "https://ciju.diuci.com/chengyu/cy-739/"
-  },
-  "蝇随骥尾": {
-   "id": "cy-740",
-   "url": "https://ciju.diuci.com/chengyu/cy-740/"
-  },
-  "鱼肉百姓": {
-   "id": "cy-741",
-   "url": "https://ciju.diuci.com/chengyu/cy-741/"
-  },
-  "鱼肉乡里": {
-   "id": "cy-742",
-   "url": "https://ciju.diuci.com/chengyu/cy-742/"
-  },
-  "郁郁葱葱": {
-   "id": "cy-743",
-   "url": "https://ciju.diuci.com/chengyu/cy-743/"
-  },
-  "圆颅方趾": {
-   "id": "cy-744",
-   "url": "https://ciju.diuci.com/chengyu/cy-744/"
-  },
-  "陨雹飞霜": {
-   "id": "cy-745",
-   "url": "https://ciju.diuci.com/chengyu/cy-745/"
-  },
-  "糟糠之妻": {
-   "id": "cy-746",
-   "url": "https://ciju.diuci.com/chengyu/cy-746/"
-  },
-  "甑尘釜鱼": {
-   "id": "cy-747",
-   "url": "https://ciju.diuci.com/chengyu/cy-747/"
-  },
-  "掷鼠忌器": {
-   "id": "cy-748",
-   "url": "https://ciju.diuci.com/chengyu/cy-748/"
-  },
-  "忠贯日月": {
-   "id": "cy-749",
-   "url": "https://ciju.diuci.com/chengyu/cy-749/"
-  },
-  "终其天年": {
-   "id": "cy-750",
-   "url": "https://ciju.diuci.com/chengyu/cy-750/"
-  },
-  "自拔来归": {
-   "id": "cy-751",
-   "url": "https://ciju.diuci.com/chengyu/cy-751/"
-  },
-  "自给自足": {
-   "id": "cy-752",
-   "url": "https://ciju.diuci.com/chengyu/cy-752/"
-  },
-  "自郐而下": {
-   "id": "cy-753",
-   "url": "https://ciju.diuci.com/chengyu/cy-753/"
-  },
-  "左右图史": {
-   "id": "cy-754",
-   "url": "https://ciju.diuci.com/chengyu/cy-754/"
-  },
-  "作舍道边": {
-   "id": "cy-755",
-   "url": "https://ciju.diuci.com/chengyu/cy-755/"
-  },
-  "坐以待旦": {
-   "id": "cy-756",
-   "url": "https://ciju.diuci.com/chengyu/cy-756/"
-  },
-  "爱民如子": {
-   "id": "cy-757",
-   "url": "https://ciju.diuci.com/chengyu/cy-757/"
-  },
-  "安土重旧": {
-   "id": "cy-758",
-   "url": "https://ciju.diuci.com/chengyu/cy-758/"
+   "url": "https://ciju.diuci.com/chengyu/cy-698/",
+   "story": {
+    "slug": "tou-bi-cong-rong",
+    "title": "投笔从戎"
+   }
   },
   "跋山涉水": {
    "id": "cy-759",
-   "url": "https://ciju.diuci.com/chengyu/cy-759/"
-  },
-  "百舍重趼": {
-   "id": "cy-760",
-   "url": "https://ciju.diuci.com/chengyu/cy-760/"
-  },
-  "百世不磨": {
-   "id": "cy-761",
-   "url": "https://ciju.diuci.com/chengyu/cy-761/"
-  },
-  "班功行赏": {
-   "id": "cy-762",
-   "url": "https://ciju.diuci.com/chengyu/cy-762/"
-  },
-  "伴食宰相": {
-   "id": "cy-763",
-   "url": "https://ciju.diuci.com/chengyu/cy-763/"
-  },
-  "暴虎冯河": {
-   "id": "cy-764",
-   "url": "https://ciju.diuci.com/chengyu/cy-764/"
-  },
-  "背义负恩": {
-   "id": "cy-765",
-   "url": "https://ciju.diuci.com/chengyu/cy-765/"
-  },
-  "奔走之友": {
-   "id": "cy-766",
-   "url": "https://ciju.diuci.com/chengyu/cy-766/"
-  },
-  "比肩皆是": {
-   "id": "cy-767",
-   "url": "https://ciju.diuci.com/chengyu/cy-767/"
-  },
-  "弊车羸马": {
-   "id": "cy-768",
-   "url": "https://ciju.diuci.com/chengyu/cy-768/"
-  },
-  "辩口利辞": {
-   "id": "cy-769",
-   "url": "https://ciju.diuci.com/chengyu/cy-769/"
-  },
-  "不恤人言": {
-   "id": "cy-770",
-   "url": "https://ciju.diuci.com/chengyu/cy-770/"
-  },
-  "不遗余力": {
-   "id": "cy-771",
-   "url": "https://ciju.diuci.com/chengyu/cy-771/"
-  },
-  "不翼而飞": {
-   "id": "cy-772",
-   "url": "https://ciju.diuci.com/chengyu/cy-772/"
-  },
-  "不知纪极": {
-   "id": "cy-773",
-   "url": "https://ciju.diuci.com/chengyu/cy-773/"
-  },
-  "长命富贵": {
-   "id": "cy-774",
-   "url": "https://ciju.diuci.com/chengyu/cy-774/"
-  },
-  "常胜将军": {
-   "id": "cy-775",
-   "url": "https://ciju.diuci.com/chengyu/cy-775/"
-  },
-  "超尘出俗": {
-   "id": "cy-776",
-   "url": "https://ciju.diuci.com/chengyu/cy-776/"
-  },
-  "巢倾卵破": {
-   "id": "cy-777",
-   "url": "https://ciju.diuci.com/chengyu/cy-777/"
-  },
-  "陈师鞠旅": {
-   "id": "cy-778",
-   "url": "https://ciju.diuci.com/chengyu/cy-778/"
-  },
-  "成仁取义": {
-   "id": "cy-779",
-   "url": "https://ciju.diuci.com/chengyu/cy-779/"
-  },
-  "诚心诚意": {
-   "id": "cy-780",
-   "url": "https://ciju.diuci.com/chengyu/cy-780/"
-  },
-  "尺寸之地": {
-   "id": "cy-781",
-   "url": "https://ciju.diuci.com/chengyu/cy-781/"
-  },
-  "耻居王后": {
-   "id": "cy-782",
-   "url": "https://ciju.diuci.com/chengyu/cy-782/"
-  },
-  "冲冠怒发": {
-   "id": "cy-783",
-   "url": "https://ciju.diuci.com/chengyu/cy-783/"
-  },
-  "崇雅黜浮": {
-   "id": "cy-784",
-   "url": "https://ciju.diuci.com/chengyu/cy-784/"
-  },
-  "出何经典": {
-   "id": "cy-785",
-   "url": "https://ciju.diuci.com/chengyu/cy-785/"
-  },
-  "杵臼之交": {
-   "id": "cy-786",
-   "url": "https://ciju.diuci.com/chengyu/cy-786/"
-  },
-  "触机便发": {
-   "id": "cy-787",
-   "url": "https://ciju.diuci.com/chengyu/cy-787/"
-  },
-  "啜菽饮水": {
-   "id": "cy-788",
-   "url": "https://ciju.diuci.com/chengyu/cy-788/"
-  },
-  "从容自若": {
-   "id": "cy-789",
-   "url": "https://ciju.diuci.com/chengyu/cy-789/"
-  },
-  "大腹便便": {
-   "id": "cy-790",
-   "url": "https://ciju.diuci.com/chengyu/cy-790/"
-  },
-  "荡检逾闲": {
-   "id": "cy-791",
-   "url": "https://ciju.diuci.com/chengyu/cy-791/"
-  },
-  "刀耕火种": {
-   "id": "cy-792",
-   "url": "https://ciju.diuci.com/chengyu/cy-792/"
-  },
-  "倒持干戈": {
-   "id": "cy-793",
-   "url": "https://ciju.diuci.com/chengyu/cy-793/"
-  },
-  "倒悬之急": {
-   "id": "cy-794",
-   "url": "https://ciju.diuci.com/chengyu/cy-794/"
-  },
-  "道不举遗": {
-   "id": "cy-795",
-   "url": "https://ciju.diuci.com/chengyu/cy-795/"
-  },
-  "得不酬失": {
-   "id": "cy-796",
-   "url": "https://ciju.diuci.com/chengyu/cy-796/"
-  },
-  "登高望远": {
-   "id": "cy-797",
-   "url": "https://ciju.diuci.com/chengyu/cy-797/"
-  },
-  "涤地无类": {
-   "id": "cy-798",
-   "url": "https://ciju.diuci.com/chengyu/cy-798/"
-  },
-  "东西南北": {
-   "id": "cy-799",
-   "url": "https://ciju.diuci.com/chengyu/cy-799/"
-  },
-  "斗酒学士": {
-   "id": "cy-800",
-   "url": "https://ciju.diuci.com/chengyu/cy-800/"
-  },
-  "斗南一人": {
-   "id": "cy-801",
-   "url": "https://ciju.diuci.com/chengyu/cy-801/"
-  },
-  "杜断房谋": {
-   "id": "cy-802",
-   "url": "https://ciju.diuci.com/chengyu/cy-802/"
-  },
-  "断织劝学": {
-   "id": "cy-803",
-   "url": "https://ciju.diuci.com/chengyu/cy-803/"
-  },
-  "多多益办": {
-   "id": "cy-804",
-   "url": "https://ciju.diuci.com/chengyu/cy-804/"
-  },
-  "反老还童": {
-   "id": "cy-805",
-   "url": "https://ciju.diuci.com/chengyu/cy-805/"
-  },
-  "飞鹰走狗": {
-   "id": "cy-806",
-   "url": "https://ciju.diuci.com/chengyu/cy-806/"
-  },
-  "废书而叹": {
-   "id": "cy-807",
-   "url": "https://ciju.diuci.com/chengyu/cy-807/"
-  },
-  "焚林而猎": {
-   "id": "cy-808",
-   "url": "https://ciju.diuci.com/chengyu/cy-808/"
-  },
-  "风云际会": {
-   "id": "cy-809",
-   "url": "https://ciju.diuci.com/chengyu/cy-809/"
-  },
-  "桴鼓相应": {
-   "id": "cy-810",
-   "url": "https://ciju.diuci.com/chengyu/cy-810/"
-  },
-  "釜底游鱼": {
-   "id": "cy-811",
-   "url": "https://ciju.diuci.com/chengyu/cy-811/"
-  },
-  "负地矜才": {
-   "id": "cy-812",
-   "url": "https://ciju.diuci.com/chengyu/cy-812/"
-  },
-  "覆水难收": {
-   "id": "cy-813",
-   "url": "https://ciju.diuci.com/chengyu/cy-813/"
-  },
-  "改行迁善": {
-   "id": "cy-814",
-   "url": "https://ciju.diuci.com/chengyu/cy-814/"
-  },
-  "肝髓流野": {
-   "id": "cy-815",
-   "url": "https://ciju.diuci.com/chengyu/cy-815/"
-  },
-  "刚愎自用": {
-   "id": "cy-816",
-   "url": "https://ciju.diuci.com/chengyu/cy-816/"
-  },
-  "高门大屋": {
-   "id": "cy-817",
-   "url": "https://ciju.diuci.com/chengyu/cy-817/"
-  },
-  "各尽所能": {
-   "id": "cy-818",
-   "url": "https://ciju.diuci.com/chengyu/cy-818/"
-  },
-  "根深蒂固": {
-   "id": "cy-819",
-   "url": "https://ciju.diuci.com/chengyu/cy-819/"
-  },
-  "共挽鹿车": {
-   "id": "cy-820",
-   "url": "https://ciju.diuci.com/chengyu/cy-820/"
-  },
-  "钩深图远": {
-   "id": "cy-821",
-   "url": "https://ciju.diuci.com/chengyu/cy-821/"
-  },
-  "固执己见": {
-   "id": "cy-822",
-   "url": "https://ciju.diuci.com/chengyu/cy-822/"
-  },
-  "瓜分鼎峙": {
-   "id": "cy-823",
-   "url": "https://ciju.diuci.com/chengyu/cy-823/"
-  },
-  "汉官威仪": {
-   "id": "cy-824",
-   "url": "https://ciju.diuci.com/chengyu/cy-824/"
-  },
-  "汗血盐车": {
-   "id": "cy-825",
-   "url": "https://ciju.diuci.com/chengyu/cy-825/"
-  },
-  "合两为一": {
-   "id": "cy-826",
-   "url": "https://ciju.diuci.com/chengyu/cy-826/"
-  },
-  "后悔莫及": {
-   "id": "cy-827",
-   "url": "https://ciju.diuci.com/chengyu/cy-827/"
-  },
-  "狐假鸱张": {
-   "id": "cy-828",
-   "url": "https://ciju.diuci.com/chengyu/cy-828/"
-  },
-  "回天之力": {
-   "id": "cy-829",
-   "url": "https://ciju.diuci.com/chengyu/cy-829/"
-  },
-  "火耕流种": {
-   "id": "cy-830",
-   "url": "https://ciju.diuci.com/chengyu/cy-830/"
-  },
-  "获陇望蜀": {
-   "id": "cy-831",
-   "url": "https://ciju.diuci.com/chengyu/cy-831/"
-  },
-  "祸从天降": {
-   "id": "cy-832",
-   "url": "https://ciju.diuci.com/chengyu/cy-832/"
-  },
-  "积不相能": {
-   "id": "cy-833",
-   "url": "https://ciju.diuci.com/chengyu/cy-833/"
-  },
-  "积劳成疾": {
-   "id": "cy-834",
-   "url": "https://ciju.diuci.com/chengyu/cy-834/"
-  },
-  "急人之难": {
-   "id": "cy-835",
-   "url": "https://ciju.diuci.com/chengyu/cy-835/"
-  },
-  "疾恶如风": {
-   "id": "cy-836",
-   "url": "https://ciju.diuci.com/chengyu/cy-836/"
-  },
-  "继绝存亡": {
-   "id": "cy-837",
-   "url": "https://ciju.diuci.com/chengyu/cy-837/"
-  },
-  "假手于人": {
-   "id": "cy-838",
-   "url": "https://ciju.diuci.com/chengyu/cy-838/"
+   "url": "https://ciju.diuci.com/chengyu/cy-759/",
+   "story": {
+    "slug": "xu-xiake-you-ji",
+    "title": "徐霞客游历山川"
+   }
   },
   "坚贞不屈": {
    "id": "cy-839",
-   "url": "https://ciju.diuci.com/chengyu/cy-839/"
-  },
-  "见羹见墙": {
-   "id": "cy-840",
-   "url": "https://ciju.diuci.com/chengyu/cy-840/"
-  },
-  "进退失据": {
-   "id": "cy-841",
-   "url": "https://ciju.diuci.com/chengyu/cy-841/"
-  },
-  "精明能干": {
-   "id": "cy-842",
-   "url": "https://ciju.diuci.com/chengyu/cy-842/"
-  },
-  "精锐之师": {
-   "id": "cy-843",
-   "url": "https://ciju.diuci.com/chengyu/cy-843/"
-  },
-  "酒色财气": {
-   "id": "cy-844",
-   "url": "https://ciju.diuci.com/chengyu/cy-844/"
-  },
-  "聚米为谷": {
-   "id": "cy-845",
-   "url": "https://ciju.diuci.com/chengyu/cy-845/"
-  },
-  "空谷足音": {
-   "id": "cy-846",
-   "url": "https://ciju.diuci.com/chengyu/cy-846/"
-  },
-  "狼顾麕惊": {
-   "id": "cy-847",
-   "url": "https://ciju.diuci.com/chengyu/cy-847/"
-  },
-  "李郭仙舟": {
-   "id": "cy-848",
-   "url": "https://ciju.diuci.com/chengyu/cy-848/"
-  },
-  "力不从心": {
-   "id": "cy-849",
-   "url": "https://ciju.diuci.com/chengyu/cy-849/"
-  },
-  "立锥之地": {
-   "id": "cy-850",
-   "url": "https://ciju.diuci.com/chengyu/cy-850/"
-  },
-  "利深祸速": {
-   "id": "cy-851",
-   "url": "https://ciju.diuci.com/chengyu/cy-851/"
-  },
-  "连鳌跨鲸": {
-   "id": "cy-852",
-   "url": "https://ciju.diuci.com/chengyu/cy-852/"
-  },
-  "两虎相斗": {
-   "id": "cy-853",
-   "url": "https://ciju.diuci.com/chengyu/cy-853/"
-  },
-  "流芳百世": {
-   "id": "cy-854",
-   "url": "https://ciju.diuci.com/chengyu/cy-854/"
-  },
-  "龙门点额": {
-   "id": "cy-855",
-   "url": "https://ciju.diuci.com/chengyu/cy-855/"
-  },
-  "麦穗两歧": {
-   "id": "cy-856",
-   "url": "https://ciju.diuci.com/chengyu/cy-856/"
-  },
-  "眉目如画": {
-   "id": "cy-857",
-   "url": "https://ciju.diuci.com/chengyu/cy-857/"
-  },
-  "靡靡之乐": {
-   "id": "cy-858",
-   "url": "https://ciju.diuci.com/chengyu/cy-858/"
-  },
-  "名士风流": {
-   "id": "cy-859",
-   "url": "https://ciju.diuci.com/chengyu/cy-859/"
-  },
-  "名震一时": {
-   "id": "cy-860",
-   "url": "https://ciju.diuci.com/chengyu/cy-860/"
-  },
-  "模棱两可": {
-   "id": "cy-861",
-   "url": "https://ciju.diuci.com/chengyu/cy-861/"
-  },
-  "目使颐令": {
-   "id": "cy-862",
-   "url": "https://ciju.diuci.com/chengyu/cy-862/"
-  },
-  "目无余子": {
-   "id": "cy-863",
-   "url": "https://ciju.diuci.com/chengyu/cy-863/"
-  },
-  "牛鼎烹鸡": {
-   "id": "cy-864",
-   "url": "https://ciju.diuci.com/chengyu/cy-864/"
-  },
-  "驽马铅刀": {
-   "id": "cy-865",
-   "url": "https://ciju.diuci.com/chengyu/cy-865/"
-  },
-  "拍案惊奇": {
-   "id": "cy-866",
-   "url": "https://ciju.diuci.com/chengyu/cy-866/"
-  },
-  "匹夫小谅": {
-   "id": "cy-867",
-   "url": "https://ciju.diuci.com/chengyu/cy-867/"
-  },
-  "屏气凝神": {
-   "id": "cy-868",
-   "url": "https://ciju.diuci.com/chengyu/cy-868/"
-  },
-  "迫在眉睫": {
-   "id": "cy-869",
-   "url": "https://ciju.diuci.com/chengyu/cy-869/"
-  },
-  "破矩为圆": {
-   "id": "cy-870",
-   "url": "https://ciju.diuci.com/chengyu/cy-870/"
-  },
-  "破桐之叶": {
-   "id": "cy-871",
-   "url": "https://ciju.diuci.com/chengyu/cy-871/"
-  },
-  "破甑不顾": {
-   "id": "cy-872",
-   "url": "https://ciju.diuci.com/chengyu/cy-872/"
-  },
-  "剖肝泣血": {
-   "id": "cy-873",
-   "url": "https://ciju.diuci.com/chengyu/cy-873/"
-  },
-  "蒲鞭之罚": {
-   "id": "cy-874",
-   "url": "https://ciju.diuci.com/chengyu/cy-874/"
-  },
-  "倩人捉刀": {
-   "id": "cy-875",
-   "url": "https://ciju.diuci.com/chengyu/cy-875/"
-  },
-  "挈瓶之知": {
-   "id": "cy-876",
-   "url": "https://ciju.diuci.com/chengyu/cy-876/"
-  },
-  "情有可原": {
-   "id": "cy-877",
-   "url": "https://ciju.diuci.com/chengyu/cy-877/"
-  },
-  "罄竹难书": {
-   "id": "cy-878",
-   "url": "https://ciju.diuci.com/chengyu/cy-878/"
-  },
-  "穷奢极侈": {
-   "id": "cy-879",
-   "url": "https://ciju.diuci.com/chengyu/cy-879/"
-  },
-  "求忠出孝": {
-   "id": "cy-880",
-   "url": "https://ciju.diuci.com/chengyu/cy-880/"
-  },
-  "忍辱含羞": {
-   "id": "cy-881",
-   "url": "https://ciju.diuci.com/chengyu/cy-881/"
-  },
-  "搔头弄姿": {
-   "id": "cy-882",
-   "url": "https://ciju.diuci.com/chengyu/cy-882/"
-  },
-  "身操井臼": {
-   "id": "cy-883",
-   "url": "https://ciju.diuci.com/chengyu/cy-883/"
-  },
-  "身轻言微": {
-   "id": "cy-884",
-   "url": "https://ciju.diuci.com/chengyu/cy-884/"
-  },
-  "施而不费": {
-   "id": "cy-885",
-   "url": "https://ciju.diuci.com/chengyu/cy-885/"
-  },
-  "时移俗易": {
-   "id": "cy-886",
-   "url": "https://ciju.diuci.com/chengyu/cy-886/"
-  },
-  "食租衣税": {
-   "id": "cy-887",
-   "url": "https://ciju.diuci.com/chengyu/cy-887/"
-  },
-  "士农工商": {
-   "id": "cy-888",
-   "url": "https://ciju.diuci.com/chengyu/cy-888/"
-  },
-  "市井之臣": {
-   "id": "cy-889",
-   "url": "https://ciju.diuci.com/chengyu/cy-889/"
-  },
-  "市井之徒": {
-   "id": "cy-890",
-   "url": "https://ciju.diuci.com/chengyu/cy-890/"
-  },
-  "收之桑榆": {
-   "id": "cy-891",
-   "url": "https://ciju.diuci.com/chengyu/cy-891/"
-  },
-  "手足胼胝": {
-   "id": "cy-892",
-   "url": "https://ciju.diuci.com/chengyu/cy-892/"
-  },
-  "鼠目獐头": {
-   "id": "cy-893",
-   "url": "https://ciju.diuci.com/chengyu/cy-893/"
-  },
-  "束身自好": {
-   "id": "cy-894",
-   "url": "https://ciju.diuci.com/chengyu/cy-894/"
-  },
-  "思如涌泉": {
-   "id": "cy-895",
-   "url": "https://ciju.diuci.com/chengyu/cy-895/"
-  },
-  "素不相能": {
-   "id": "cy-896",
-   "url": "https://ciju.diuci.com/chengyu/cy-896/"
-  },
-  "损人利己": {
-   "id": "cy-897",
-   "url": "https://ciju.diuci.com/chengyu/cy-897/"
-  },
-  "跳梁小丑": {
-   "id": "cy-898",
-   "url": "https://ciju.diuci.com/chengyu/cy-898/"
-  },
-  "铁中铮铮": {
-   "id": "cy-899",
-   "url": "https://ciju.diuci.com/chengyu/cy-899/"
-  },
-  "投传而去": {
-   "id": "cy-900",
-   "url": "https://ciju.diuci.com/chengyu/cy-900/"
+   "url": "https://ciju.diuci.com/chengyu/cy-839/",
+   "story": {
+    "slug": "shen-bao-xu-ku-qin-ting",
+    "title": "申包胥哭秦庭"
+   }
   },
   "徒劳无功": {
    "id": "cy-901",
-   "url": "https://ciju.diuci.com/chengyu/cy-901/"
-  },
-  "推心置腹": {
-   "id": "cy-902",
-   "url": "https://ciju.diuci.com/chengyu/cy-902/"
-  },
-  "托骥之蝇": {
-   "id": "cy-903",
-   "url": "https://ciju.diuci.com/chengyu/cy-903/"
-  },
-  "违法乱纪": {
-   "id": "cy-904",
-   "url": "https://ciju.diuci.com/chengyu/cy-904/"
-  },
-  "渭阳之情": {
-   "id": "cy-905",
-   "url": "https://ciju.diuci.com/chengyu/cy-905/"
-  },
-  "文过饰非": {
-   "id": "cy-906",
-   "url": "https://ciju.diuci.com/chengyu/cy-906/"
-  },
-  "文理俱惬": {
-   "id": "cy-907",
-   "url": "https://ciju.diuci.com/chengyu/cy-907/"
-  },
-  "乌合之众": {
-   "id": "cy-908",
-   "url": "https://ciju.diuci.com/chengyu/cy-908/"
-  },
-  "无可奈何": {
-   "id": "cy-909",
-   "url": "https://ciju.diuci.com/chengyu/cy-909/"
-  },
-  "无適无莫": {
-   "id": "cy-910",
-   "url": "https://ciju.diuci.com/chengyu/cy-910/"
-  },
-  "无以复加": {
-   "id": "cy-911",
-   "url": "https://ciju.diuci.com/chengyu/cy-911/"
-  },
-  "五里雾中": {
-   "id": "cy-912",
-   "url": "https://ciju.diuci.com/chengyu/cy-912/"
-  },
-  "五行并下": {
-   "id": "cy-913",
-   "url": "https://ciju.diuci.com/chengyu/cy-913/"
-  },
-  "五音六律": {
-   "id": "cy-914",
-   "url": "https://ciju.diuci.com/chengyu/cy-914/"
-  },
-  "项背相望": {
-   "id": "cy-915",
-   "url": "https://ciju.diuci.com/chengyu/cy-915/"
-  },
-  "胸有城府": {
-   "id": "cy-916",
-   "url": "https://ciju.diuci.com/chengyu/cy-916/"
-  },
-  "咽苦吐甘": {
-   "id": "cy-917",
-   "url": "https://ciju.diuci.com/chengyu/cy-917/"
-  },
-  "言无二价": {
-   "id": "cy-918",
-   "url": "https://ciju.diuci.com/chengyu/cy-918/"
-  },
-  "燕颔虎颈": {
-   "id": "cy-919",
-   "url": "https://ciju.diuci.com/chengyu/cy-919/"
-  },
-  "仰人鼻息": {
-   "id": "cy-920",
-   "url": "https://ciju.diuci.com/chengyu/cy-920/"
-  },
-  "养鹰飏去": {
-   "id": "cy-921",
-   "url": "https://ciju.diuci.com/chengyu/cy-921/"
-  },
-  "一晦一明": {
-   "id": "cy-922",
-   "url": "https://ciju.diuci.com/chengyu/cy-922/"
-  },
-  "一龙一蛇": {
-   "id": "cy-923",
-   "url": "https://ciju.diuci.com/chengyu/cy-923/"
-  },
-  "一丘一壑": {
-   "id": "cy-924",
-   "url": "https://ciju.diuci.com/chengyu/cy-924/"
-  },
-  "衣锦还乡": {
-   "id": "cy-925",
-   "url": "https://ciju.diuci.com/chengyu/cy-925/"
-  },
-  "以古为镜": {
-   "id": "cy-926",
-   "url": "https://ciju.diuci.com/chengyu/cy-926/"
-  },
-  "以养伤身": {
-   "id": "cy-927",
-   "url": "https://ciju.diuci.com/chengyu/cy-927/"
-  },
-  "议论纷纷": {
-   "id": "cy-928",
-   "url": "https://ciju.diuci.com/chengyu/cy-928/"
-  },
-  "忧形于色": {
-   "id": "cy-929",
-   "url": "https://ciju.diuci.com/chengyu/cy-929/"
-  },
-  "游手好闲": {
-   "id": "cy-930",
-   "url": "https://ciju.diuci.com/chengyu/cy-930/"
-  },
-  "有志无时": {
-   "id": "cy-931",
-   "url": "https://ciju.diuci.com/chengyu/cy-931/"
-  },
-  "鱼釜尘甑": {
-   "id": "cy-932",
-   "url": "https://ciju.diuci.com/chengyu/cy-932/"
-  },
-  "元恶大憝": {
-   "id": "cy-933",
-   "url": "https://ciju.diuci.com/chengyu/cy-933/"
-  },
-  "怨气满腹": {
-   "id": "cy-934",
-   "url": "https://ciju.diuci.com/chengyu/cy-934/"
+   "url": "https://ciju.diuci.com/chengyu/cy-901/",
+   "story": {
+    "slug": "wu-gang-fa-gui",
+    "title": "吴刚伐桂"
+   }
   },
   "约法三章": {
    "id": "cy-935",
@@ -14054,265 +12579,21 @@
     "title": "约法三章"
    }
   },
-  "月夕花朝": {
-   "id": "cy-936",
-   "url": "https://ciju.diuci.com/chengyu/cy-936/"
-  },
-  "云开见日": {
-   "id": "cy-937",
-   "url": "https://ciju.diuci.com/chengyu/cy-937/"
-  },
-  "云屯鸟散": {
-   "id": "cy-938",
-   "url": "https://ciju.diuci.com/chengyu/cy-938/"
-  },
-  "遭遇运会": {
-   "id": "cy-939",
-   "url": "https://ciju.diuci.com/chengyu/cy-939/"
-  },
-  "造化小儿": {
-   "id": "cy-940",
-   "url": "https://ciju.diuci.com/chengyu/cy-940/"
-  },
-  "仗马寒蝉": {
-   "id": "cy-941",
-   "url": "https://ciju.diuci.com/chengyu/cy-941/"
-  },
-  "折节读书": {
-   "id": "cy-942",
-   "url": "https://ciju.diuci.com/chengyu/cy-942/"
-  },
-  "贞不绝俗": {
-   "id": "cy-943",
-   "url": "https://ciju.diuci.com/chengyu/cy-943/"
-  },
-  "枕山栖谷": {
-   "id": "cy-944",
-   "url": "https://ciju.diuci.com/chengyu/cy-944/"
-  },
-  "正人君子": {
-   "id": "cy-945",
-   "url": "https://ciju.diuci.com/chengyu/cy-945/"
-  },
-  "正颜厉色": {
-   "id": "cy-946",
-   "url": "https://ciju.diuci.com/chengyu/cy-946/"
-  },
-  "指事类情": {
-   "id": "cy-947",
-   "url": "https://ciju.diuci.com/chengyu/cy-947/"
-  },
-  "指掌可取": {
-   "id": "cy-948",
-   "url": "https://ciju.diuci.com/chengyu/cy-948/"
-  },
-  "志美行厉": {
-   "id": "cy-949",
-   "url": "https://ciju.diuci.com/chengyu/cy-949/"
-  },
-  "栉沐风雨": {
-   "id": "cy-950",
-   "url": "https://ciju.diuci.com/chengyu/cy-950/"
-  },
-  "置水之情": {
-   "id": "cy-951",
-   "url": "https://ciju.diuci.com/chengyu/cy-951/"
-  },
   "忠言逆耳": {
    "id": "cy-952",
-   "url": "https://ciju.diuci.com/chengyu/cy-952/"
-  },
-  "终始不渝": {
-   "id": "cy-953",
-   "url": "https://ciju.diuci.com/chengyu/cy-953/"
-  },
-  "重熙累盛": {
-   "id": "cy-954",
-   "url": "https://ciju.diuci.com/chengyu/cy-954/"
-  },
-  "昼阴夜阳": {
-   "id": "cy-955",
-   "url": "https://ciju.diuci.com/chengyu/cy-955/"
-  },
-  "珠还合浦": {
-   "id": "cy-956",
-   "url": "https://ciju.diuci.com/chengyu/cy-956/"
-  },
-  "煮粥焚须": {
-   "id": "cy-957",
-   "url": "https://ciju.diuci.com/chengyu/cy-957/"
-  },
-  "专横跋扈": {
-   "id": "cy-958",
-   "url": "https://ciju.diuci.com/chengyu/cy-958/"
-  },
-  "椎髻布衣": {
-   "id": "cy-959",
-   "url": "https://ciju.diuci.com/chengyu/cy-959/"
-  },
-  "自以为是": {
-   "id": "cy-960",
-   "url": "https://ciju.diuci.com/chengyu/cy-960/"
-  },
-  "总角之交": {
-   "id": "cy-961",
-   "url": "https://ciju.diuci.com/chengyu/cy-961/"
-  },
-  "哀毁骨立": {
-   "id": "cy-962",
-   "url": "https://ciju.diuci.com/chengyu/cy-962/"
+   "url": "https://ciju.diuci.com/chengyu/cy-952/",
+   "story": {
+    "slug": "chao-cuo-xue-fan",
+    "title": "晁错削藩"
+   }
   },
   "安贫乐道": {
    "id": "cy-963",
-   "url": "https://ciju.diuci.com/chengyu/cy-963/"
-  },
-  "按兵不动": {
-   "id": "cy-964",
-   "url": "https://ciju.diuci.com/chengyu/cy-964/"
-  },
-  "拔宅飞升": {
-   "id": "cy-965",
-   "url": "https://ciju.diuci.com/chengyu/cy-965/"
-  },
-  "拔帜易帜": {
-   "id": "cy-966",
-   "url": "https://ciju.diuci.com/chengyu/cy-966/"
-  },
-  "百鬼众魅": {
-   "id": "cy-967",
-   "url": "https://ciju.diuci.com/chengyu/cy-967/"
-  },
-  "百舍重茧": {
-   "id": "cy-968",
-   "url": "https://ciju.diuci.com/chengyu/cy-968/"
-  },
-  "百无一堪": {
-   "id": "cy-969",
-   "url": "https://ciju.diuci.com/chengyu/cy-969/"
-  },
-  "败材伤锦": {
-   "id": "cy-970",
-   "url": "https://ciju.diuci.com/chengyu/cy-970/"
-  },
-  "抱柱之信": {
-   "id": "cy-971",
-   "url": "https://ciju.diuci.com/chengyu/cy-971/"
-  },
-  "北门之寄": {
-   "id": "cy-972",
-   "url": "https://ciju.diuci.com/chengyu/cy-972/"
-  },
-  "北叟失马": {
-   "id": "cy-973",
-   "url": "https://ciju.diuci.com/chengyu/cy-973/"
-  },
-  "闭口无言": {
-   "id": "cy-974",
-   "url": "https://ciju.diuci.com/chengyu/cy-974/"
-  },
-  "闭门不出": {
-   "id": "cy-975",
-   "url": "https://ciju.diuci.com/chengyu/cy-975/"
-  },
-  "避世绝俗": {
-   "id": "cy-976",
-   "url": "https://ciju.diuci.com/chengyu/cy-976/"
-  },
-  "兵强则灭": {
-   "id": "cy-977",
-   "url": "https://ciju.diuci.com/chengyu/cy-977/"
-  },
-  "秉节持重": {
-   "id": "cy-978",
-   "url": "https://ciju.diuci.com/chengyu/cy-978/"
-  },
-  "拨云见日": {
-   "id": "cy-979",
-   "url": "https://ciju.diuci.com/chengyu/cy-979/"
-  },
-  "博而不精": {
-   "id": "cy-980",
-   "url": "https://ciju.diuci.com/chengyu/cy-980/"
-  },
-  "博洽多闻": {
-   "id": "cy-981",
-   "url": "https://ciju.diuci.com/chengyu/cy-981/"
-  },
-  "不断如带": {
-   "id": "cy-982",
-   "url": "https://ciju.diuci.com/chengyu/cy-982/"
-  },
-  "不分轩轾": {
-   "id": "cy-983",
-   "url": "https://ciju.diuci.com/chengyu/cy-983/"
-  },
-  "不知所终": {
-   "id": "cy-984",
-   "url": "https://ciju.diuci.com/chengyu/cy-984/"
-  },
-  "不知头脑": {
-   "id": "cy-985",
-   "url": "https://ciju.diuci.com/chengyu/cy-985/"
-  },
-  "布被瓦器": {
-   "id": "cy-986",
-   "url": "https://ciju.diuci.com/chengyu/cy-986/"
-  },
-  "擦掌磨拳": {
-   "id": "cy-987",
-   "url": "https://ciju.diuci.com/chengyu/cy-987/"
-  },
-  "才兼文武": {
-   "id": "cy-988",
-   "url": "https://ciju.diuci.com/chengyu/cy-988/"
-  },
-  "才望高雅": {
-   "id": "cy-989",
-   "url": "https://ciju.diuci.com/chengyu/cy-989/"
-  },
-  "苍黄翻复": {
-   "id": "cy-990",
-   "url": "https://ciju.diuci.com/chengyu/cy-990/"
-  },
-  "柴毁骨立": {
-   "id": "cy-991",
-   "url": "https://ciju.diuci.com/chengyu/cy-991/"
-  },
-  "巢林一枝": {
-   "id": "cy-992",
-   "url": "https://ciju.diuci.com/chengyu/cy-992/"
-  },
-  "朝发暮至": {
-   "id": "cy-993",
-   "url": "https://ciju.diuci.com/chengyu/cy-993/"
-  },
-  "朝奏暮召": {
-   "id": "cy-994",
-   "url": "https://ciju.diuci.com/chengyu/cy-994/"
-  },
-  "成一家言": {
-   "id": "cy-995",
-   "url": "https://ciju.diuci.com/chengyu/cy-995/"
-  },
-  "出谋划策": {
-   "id": "cy-996",
-   "url": "https://ciju.diuci.com/chengyu/cy-996/"
-  },
-  "除恶务尽": {
-   "id": "cy-997",
-   "url": "https://ciju.diuci.com/chengyu/cy-997/"
-  },
-  "鄐诜高第": {
-   "id": "cy-998",
-   "url": "https://ciju.diuci.com/chengyu/cy-998/"
-  },
-  "词正理直": {
-   "id": "cy-999",
-   "url": "https://ciju.diuci.com/chengyu/cy-999/"
-  },
-  "刺股悬梁": {
-   "id": "cy-1000",
-   "url": "https://ciju.diuci.com/chengyu/cy-1000/"
+   "url": "https://ciju.diuci.com/chengyu/cy-963/",
+   "story": {
+    "slug": "yan-hui-an-pin-le-dao",
+    "title": "颜回安贫乐道"
+   }
   }
  }
 }
