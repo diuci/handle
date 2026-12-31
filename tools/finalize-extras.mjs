@@ -47,12 +47,12 @@ const cardsMain = `<section class="dc-container dc-page-in hc-page">
   <header class="dc-content-head hc-head">
     <span class="dc-kicker">汉兜 · 字词卡</span>
     <h1>字词卡</h1>
-    <p class="dc-deck">300 张高频多音字卡 + 200 组形近易错字卡。读音依据内容仓成语读音库，部件拆解依据 cjkvi-ids，辨析提示为站点整理。</p>
+    <p class="dc-deck">精选真正有多个读音的多音字卡，以及容易看混的形近字卡。多音字卡逐张核校读音、给出常见读音对照；形近字卡写清两字部件差别，不写套话。</p>
   </header>
   <div class="hc-toolbar">
     <div class="hc-tabs" role="tablist" aria-label="字词卡类型">
-      <button class="hc-tab" role="tab" aria-selected="true" id="tab-py" type="button">多音字卡 300</button>
-      <button class="hc-tab" role="tab" aria-selected="false" id="tab-xj" type="button">形近字卡 200</button>
+      <button class="hc-tab" role="tab" aria-selected="true" id="tab-py" type="button">多音字卡</button>
+      <button class="hc-tab" role="tab" aria-selected="false" id="tab-xj" type="button">形近字卡</button>
     </div>
     <input class="hc-search" type="search" id="q" placeholder="搜索字词、拼音或提示…" aria-label="搜索字词卡">
   </div>
@@ -86,7 +86,7 @@ document.getElementById('tab-py').addEventListener('click',()=>setTab('py'));
 document.getElementById('tab-xj').addEventListener('click',()=>setTab('xj'));
 search.addEventListener('input',()=>{q=search.value;limit=60;render()});
 more.addEventListener('click',()=>{limit+=100;render()});
-fetch('/hanzi-cards.json').then(r=>r.json()).then(d=>{data=d;render()}).catch(()=>{grid.innerHTML='<p>字词卡加载失败，请刷新重试。</p>'});
+fetch('/hanzi-cards.json').then(r=>r.json()).then(d=>{data=d;document.getElementById('tab-py').textContent='多音字卡 '+d.polyphoneCards.length;document.getElementById('tab-xj').textContent='形近字卡 '+d.shapeCards.length;render()}).catch(()=>{grid.innerHTML='<p>字词卡加载失败，请刷新重试。</p>'});
 </script>`
 
 const packsStyle = `<style>
@@ -128,7 +128,7 @@ function write(rel, html) {
 
 write('cards/index.html', renderStandalonePage({
   title: '字词卡 · 汉兜 | 丢词夺理',
-  description: '汉兜字词卡：300 张高频易错多音字卡与 200 组形近易错字卡，附读音、词例与辨析提示。',
+  description: '汉兜字词卡：精选多音字卡与形近易错字卡，附读音对照、词例与逐条部件辨析提示。',
   canonical: `${ORIGIN}/cards/`,
   type: 'article',
   jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: '汉兜 · 字词卡', url: `${ORIGIN}/cards/`, inLanguage: 'zh-CN', isPartOf: { '@type': 'WebSite', name: '丢词夺理', url: 'https://diuci.com/' } },
